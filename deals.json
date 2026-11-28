@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|880160372950|0",
+   "title": "Sony PlayStation 4 PS4 Original Console – 500GB Needs USB storage backing",
+   "label": "🔥 PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 37.94,
+   "value": 89.0,
+   "profit": 30.87,
+   "roi": 0.814,
+   "margin": 0.347,
+   "condition": "For parts or not working",
+   "seller_pct": 98.7,
+   "seller_score": 148,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £89"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880160372950?hash=itemcceda578d6:g:1Q8AAeSwiNBrC0oX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Original%20Console%20%20%20500GB%20Needs%20USB%20storage%20backing&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/1Q8AAeSwiNBrC0oX/s-l225.jpg",
+   "listed": "2026-11-28T21:40:20.000Z",
+   "sell_costs": 20.19,
+   "market_p25": 89.0,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-11-28T21:45:06+00:00"
+  },
+  {
    "id": "v1|128222453829|0",
    "title": "Sony PlayStation 4 PS4 Console 500GB Black CUH-1003A PAL 2013 1080p Wi-Fi",
    "label": "🔥 PS4 console",
@@ -8329,35 +8356,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-04T18:53:05+00:00"
-  },
-  {
-   "id": "v1|227598102364|0",
-   "title": "Pokèmon Go Raid Passes X60/FAST/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.46,
-   "value": 240,
-   "profit": 129.42,
-   "roi": 6.651,
-   "margin": 0.539,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 91,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227598102364?hash=item34fde76f5c:g:cuAAAeSwJFFqlqnK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A8mon%20Go%20Raid%20Passes%20X60%20FAST%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/cuAAAeSwJFFqlqnK/s-l225.jpg",
-   "listed": "2026-11-04T18:45:20.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-04T18:51:05+00:00"
   }
  ],
- "updated": "2026-11-28T21:35:06+00:00",
- "pushed": "2026-11-28T21:35:06+00:00"
+ "updated": "2026-11-28T21:45:06+00:00",
+ "pushed": "2026-11-28T21:45:06+00:00"
 }
