@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|128223707128|0",
+   "title": "Sony PlayStation 4 Slim Home Console for Sony PlayStation 4 - Black USB-A",
+   "label": "🔥 PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 41.27,
+   "value": 95.21,
+   "profit": 32.95,
+   "roi": 0.798,
+   "margin": 0.346,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 355,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £95"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128223707128?hash=item1ddaba7ff8:g:j8UAAeSwGQNrDD4T",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20for%20Sony%20PlayStation%204%20%20%20Black%20USB%20A&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/j8UAAeSwGQNrDD4T/s-l225.jpg",
+   "listed": "2026-11-29T15:05:04.000Z",
+   "sell_costs": 20.99,
+   "market_p25": 95.21,
+   "market_n": 16,
+   "offer_price": 30.65,
+   "platform": "ps4",
+   "time": "2026-11-29T15:09:06+00:00"
+  },
+  {
    "id": "v1|336922060920|0",
    "title": "Nintendo Switch Console 32gb - Tablet Only - Tested Working",
    "label": "🔥 Nintendo Switch console",
@@ -8327,36 +8355,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-04T20:31:05+00:00"
-  },
-  {
-   "id": "v1|128175428750|0",
-   "title": "37 x ZX Spectrum Games Job Lot Bundle inc Jungle Trouble Retro Untested",
-   "label": "📦 37-game bundle at £1.42/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.71,
-   "value": 148,
-   "profit": 27.45,
-   "roi": 0.521,
-   "margin": 0.185,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 818,
-   "flags": [
-    "⚠️ Bundle value is a guess (37 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128175428750?hash=item1dd7d9d48e:g:gKMAAeSwgSVq65Iy",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=37%20x%20ZX%20Spectrum%20Games%20Job%20Lot%20Bundle%20inc%20Jungle%20Trouble%20Retro%20Untested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/gKMAAeSwgSVq65Iy/s-l225.jpg",
-   "listed": "2026-11-04T20:22:01.000Z",
-   "sell_costs": 67.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 40.38,
-   "platform": "default",
-   "time": "2026-11-04T20:25:05+00:00"
   }
  ],
- "updated": "2026-11-29T15:05:06+00:00",
- "pushed": "2026-11-29T15:05:06+00:00"
+ "updated": "2026-11-29T15:09:06+00:00",
+ "pushed": "2026-11-29T15:09:06+00:00"
 }
