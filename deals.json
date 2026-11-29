@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|147704278379|0",
+   "title": "Nintendo Switch OLED Model Handheld Console with White Joy-Con & Dock",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 98.19,
+   "value": 165.99,
+   "profit": 37.75,
+   "roi": 0.384,
+   "margin": 0.227,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 55,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £166"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147704278379?hash=item2263dc6d6b:g:PNoAAeSw1wJrDJ0h",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20Handheld%20Console%20with%20White%20Joy%20Con%20%20%20Dock&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/PNoAAeSw1wJrDJ0h/s-l225.jpg",
+   "listed": "2026-11-29T21:48:27.000Z",
+   "sell_costs": 30.05,
+   "market_p25": 165.99,
+   "market_n": 21,
+   "offer_price": 80.16,
+   "platform": "switch",
+   "time": "2026-11-29T21:55:42+00:00"
+  },
+  {
    "id": "v1|257877901303|0",
    "title": "Nintendo Wii U 8GB White PAL Console WUP-001(03) - UNIT ONLY - Fully Working",
    "label": "🔥 Wii U console",
@@ -8327,36 +8355,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-05T13:43:06+00:00"
-  },
-  {
-   "id": "v1|377622082720|0",
-   "title": "PS3 Games Bundle Job Lot x35 Call of Duty Skyrim Batman Borderlands Mostly CIB",
-   "label": "📦 35-game bundle at £1.14/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.99,
-   "value": 140,
-   "profit": 34.19,
-   "roi": 0.855,
-   "margin": 0.244,
-   "condition": "Good",
-   "seller_pct": 97.7,
-   "seller_score": 1474,
-   "flags": [
-    "⚠️ Seller trust low (97.7% · 1474 reviews)",
-    "⚠️ Bundle value is a guess (35 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377622082720?hash=item57ec07b4a0:g:glwAAeSwVqBq65jk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS3%20Games%20Bundle%20Job%20Lot%20x35%20Call%20of%20Duty%20Skyrim%20Batman%20Borderlands%20Mostly%20CIB&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/glwAAeSwVqBq65jk/s-l225.jpg",
-   "listed": "2026-11-04T20:46:22.000Z",
-   "sell_costs": 65.82,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 33.99,
-   "platform": "ds",
-   "time": "2026-11-04T20:54:03+00:00"
   }
  ],
- "updated": "2026-11-29T21:49:04+00:00",
- "pushed": "2026-11-29T21:49:04+00:00"
+ "updated": "2026-11-29T21:55:42+00:00",
+ "pushed": "2026-11-29T21:55:42+00:00"
 }
