@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|336922060920|0",
+   "title": "Nintendo Switch Console 32gb - Tablet Only - Tested Working",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 47.85,
+   "value": 87.28,
+   "profit": 19.46,
+   "roi": 0.407,
+   "margin": 0.223,
+   "condition": "Used",
+   "seller_pct": 99.7,
+   "seller_score": 5422,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £87"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336922060920?hash=item4e721ea878:g:A9YAAeSweYtrDCvX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%2032gb%20%20%20Tablet%20Only%20%20%20Tested%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/A9YAAeSweYtrDCvX/s-l225.jpg",
+   "listed": "2026-11-29T13:44:47.000Z",
+   "sell_costs": 19.97,
+   "market_p25": 87.28,
+   "market_n": 17,
+   "offer_price": 40.67,
+   "platform": "switch",
+   "time": "2026-11-29T13:53:50+00:00"
+  },
+  {
    "id": "v1|137972608912|0",
    "title": "Xbox 360 Games Bundle x79 -  Joblot ",
    "label": "📦 79-game bundle at £1.12/game",
@@ -8327,37 +8355,8 @@
    "offer_price": 40.38,
    "platform": "default",
    "time": "2026-11-04T20:25:05+00:00"
-  },
-  {
-   "id": "v1|820316318241|0",
-   "title": "Sony PlayStation Vita Handheld System Console Black w/ Headphone Jack",
-   "label": "🔥 PS Vita console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 48.88,
-   "value": 110,
-   "profit": 38.24,
-   "roi": 0.782,
-   "margin": 0.348,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 275,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £120"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820316318241?hash=itembefea9aa21:g:Z0AAAeSwbehq64Pb",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20Handheld%20System%20Console%20Black%20w%20%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Z0AAAeSwbehq64Pb/s-l225.jpg",
-   "listed": "2026-11-04T19:13:50.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 119.61999999999999,
-   "market_n": 16,
-   "offer_price": 39.05,
-   "platform": "vita",
-   "time": "2026-11-04T19:19:09+00:00"
   }
  ],
- "updated": "2026-11-29T10:35:05+00:00",
- "pushed": "2026-11-29T10:35:05+00:00"
+ "updated": "2026-11-29T13:53:50+00:00",
+ "pushed": "2026-11-29T13:53:50+00:00"
 }
