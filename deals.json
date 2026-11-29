@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257877901303|0",
+   "title": "Nintendo Wii U 8GB White PAL Console WUP-001(03) - UNIT ONLY - Fully Working",
+   "label": "🔥 Wii U console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 31.95,
+   "value": 60,
+   "profit": 11.57,
+   "roi": 0.362,
+   "margin": 0.193,
+   "condition": "Used",
+   "seller_pct": 99.6,
+   "seller_score": 2676,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £76"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257877901303?hash=item3c0ab87ff7:g:eSsAAeSwPARrCuH1",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%208GB%20White%20PAL%20Console%20WUP%20001%2003%20%20%20%20UNIT%20ONLY%20%20%20Fully%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/eSsAAeSwPARrCuH1/s-l225.jpg",
+   "listed": "2026-11-29T17:29:16.000Z",
+   "sell_costs": 16.48,
+   "market_p25": 75.97999999999999,
+   "market_n": 14,
+   "offer_price": null,
+   "platform": "wii u",
+   "time": "2026-11-29T17:33:06+00:00"
+  },
+  {
    "id": "v1|128223707128|0",
    "title": "Sony PlayStation 4 Slim Home Console for Sony PlayStation 4 - Black USB-A",
    "label": "🔥 PS4 console",
@@ -8328,35 +8355,8 @@
    "offer_price": 33.99,
    "platform": "ds",
    "time": "2026-11-04T20:54:03+00:00"
-  },
-  {
-   "id": "v1|820316545017|0",
-   "title": "Nintendo Switch OLED Pokemon Scarlet Violet Tablet Console ONLY Region free",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟢 BUY",
-   "cost": 52.7,
-   "value": 140.0,
-   "profit": 60.58,
-   "roi": 1.15,
-   "margin": 0.433,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 150,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £140"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820316545017?hash=itembefead1ff9:g:gugAAeSwcAVq65TM",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Pokemon%20Scarlet%20Violet%20Tablet%20Console%20ONLY%20Region%20free&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/gugAAeSwcAVq65TM/s-l225.jpg",
-   "listed": "2026-11-04T20:26:37.000Z",
-   "sell_costs": 26.72,
-   "market_p25": 140.0,
-   "market_n": 26,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-04T20:31:05+00:00"
   }
  ],
- "updated": "2026-11-29T17:25:04+00:00",
- "pushed": "2026-11-29T17:25:04+00:00"
+ "updated": "2026-11-29T17:33:06+00:00",
+ "pushed": "2026-11-29T17:33:06+00:00"
 }
