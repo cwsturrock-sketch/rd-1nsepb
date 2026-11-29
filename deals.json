@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257877009176|0",
+   "title": "AT Games Sega Mega Drive Classic Console Only - 64 Games - Golden Axe, Sonic etc",
+   "label": "📦 64-game bundle at £0.28/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.93,
+   "value": 384,
+   "profit": 254.52,
+   "roi": 14.195,
+   "margin": 0.663,
+   "condition": "Used",
+   "seller_pct": 99.7,
+   "seller_score": 968,
+   "flags": [
+    "⚠️ Bundle value is a guess (64 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257877009176?hash=item3c0aaae318:g:2-wAAeSwynBrC3oB",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AT%20Games%20Sega%20Mega%20Drive%20Classic%20Console%20Only%20%20%2064%20Games%20%20%20Golden%20Axe%20%20Sonic%20etc&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/2-wAAeSwynBrC3oB/s-l225.jpg",
+   "listed": "2026-11-29T01:04:16.000Z",
+   "sell_costs": 111.55,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 12.74,
+   "platform": "megadrive",
+   "time": "2026-11-29T09:37:49+00:00"
+  },
+  {
    "id": "v1|880160372950|0",
    "title": "Sony PlayStation 4 PS4 Original Console – 500GB Needs USB storage backing",
    "label": "🔥 PS4 console",
@@ -8329,35 +8356,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-04T18:53:05+00:00"
-  },
-  {
-   "id": "v1|227598104114|0",
-   "title": "Pokèmon Go Premium Passes X60/FAST/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.46,
-   "value": 240,
-   "profit": 129.42,
-   "roi": 6.651,
-   "margin": 0.539,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 91,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227598104114?hash=item34fde77632:g:cuAAAeSwJFFqlqnK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A8mon%20Go%20Premium%20Passes%20X60%20FAST%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/cuAAAeSwJFFqlqnK/s-l225.jpg",
-   "listed": "2026-11-04T18:47:38.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-04T18:53:05+00:00"
   }
  ],
- "updated": "2026-11-28T22:07:06+00:00",
- "pushed": "2026-11-28T22:07:06+00:00"
+ "updated": "2026-11-29T09:37:49+00:00",
+ "pushed": "2026-11-29T09:37:49+00:00"
 }
