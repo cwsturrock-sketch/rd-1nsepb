@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|137972608912|0",
+   "title": "Xbox 360 Games Bundle x79 -  Joblot ",
+   "label": "📦 79-game bundle at £1.12/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 88.85,
+   "value": 316,
+   "profit": 116.8,
+   "roi": 1.315,
+   "margin": 0.37,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 391,
+   "flags": [
+    "⚠️ Bundle value is a guess (79 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/137972608912?hash=item201fceef90:g:4p4AAeSwuIJrC~RY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Games%20Bundle%20x79%20%20%20%20Joblot%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/4p4AAeSwuIJrC~RY/s-l225.jpg",
+   "listed": "2026-11-29T09:46:30.000Z",
+   "sell_costs": 110.35,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 70.43,
+   "platform": "xbox",
+   "time": "2026-11-29T09:51:05+00:00"
+  },
+  {
    "id": "v1|257877009176|0",
    "title": "AT Games Sega Mega Drive Classic Console Only - 64 Games - Golden Axe, Sonic etc",
    "label": "📦 64-game bundle at £0.28/game",
@@ -8329,35 +8356,8 @@
    "offer_price": 39.05,
    "platform": "vita",
    "time": "2026-11-04T19:19:09+00:00"
-  },
-  {
-   "id": "v1|227598104100|0",
-   "title": "Pokèmon Go Premium Raid Pass X60/FAST/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.46,
-   "value": 240,
-   "profit": 129.42,
-   "roi": 6.651,
-   "margin": 0.539,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 91,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227598104100?hash=item34fde77624:g:cuAAAeSwJFFqlqnK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A8mon%20Go%20Premium%20Raid%20Pass%20X60%20FAST%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/cuAAAeSwJFFqlqnK/s-l225.jpg",
-   "listed": "2026-11-04T18:47:38.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-04T18:53:05+00:00"
   }
  ],
- "updated": "2026-11-29T09:49:06+00:00",
- "pushed": "2026-11-29T09:49:06+00:00"
+ "updated": "2026-11-29T09:51:05+00:00",
+ "pushed": "2026-11-29T09:51:05+00:00"
 }
