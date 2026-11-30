@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|920202768862|0",
+   "title": "Nintendo Switch Handheld System Console Tablet Only, Black, USB-C",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 35.88,
+   "value": 98.0,
+   "profit": 40.78,
+   "roi": 1.136,
+   "margin": 0.416,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 12,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 12 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £98"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920202768862?hash=itemd6405bf1de:g:DqYAAeSwKl9rDeHg",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20System%20Console%20Tablet%20Only%20%20Black%20%20USB%20C&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DqYAAeSwKl9rDeHg/s-l225.jpg",
+   "listed": "2026-11-30T20:53:35.000Z",
+   "sell_costs": 21.34,
+   "market_p25": 98.0,
+   "market_n": 17,
+   "offer_price": 28.0,
+   "platform": "switch",
+   "time": "2026-11-30T20:57:05+00:00"
+  },
+  {
    "id": "v1|366850212803|0",
    "title": "R36S 128GB Handheld System  3.5in IPS 640x480 game pad 40,093 games listed",
    "label": "📦 93-game bundle at £0.30/game",
@@ -8341,35 +8370,8 @@
    "offer_price": null,
    "platform": "ps1",
    "time": "2026-11-06T17:01:05+00:00"
-  },
-  {
-   "id": "v1|137907966447|0",
-   "title": "AtGames Sega Mega Drive Classic Game Console Boxed 81 Games Built-In Tested",
-   "label": "📦 81-game bundle at £0.72/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 58.14,
-   "value": 486,
-   "profit": 294.75,
-   "roi": 5.07,
-   "margin": 0.606,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 989,
-   "flags": [
-    "⚠️ Bundle value is a guess (81 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137907966447?hash=item201bf491ef:g:FpIAAeSwBfJq7fDc",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Game%20Console%20Boxed%2081%20Games%20Built%20In%20Tested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/FpIAAeSwBfJq7fDc/s-l225.jpg",
-   "listed": "2026-11-06T15:24:34.000Z",
-   "sell_costs": 133.11,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 45.04,
-   "platform": "megadrive",
-   "time": "2026-11-06T15:49:07+00:00"
   }
  ],
- "updated": "2026-11-30T20:47:05+00:00",
- "pushed": "2026-11-30T20:47:05+00:00"
+ "updated": "2026-11-30T20:57:05+00:00",
+ "pushed": "2026-11-30T20:57:05+00:00"
 }
