@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|860190535690|0",
+   "title": "Sony PlayStation Vita PS Vita PCH-1103 Handheld Console Black Headphone Jack",
+   "label": "🔥 PS Vita console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 55.64,
+   "value": 110,
+   "profit": 31.48,
+   "roi": 0.566,
+   "margin": 0.286,
+   "condition": "For parts or not working",
+   "seller_pct": 99.9,
+   "seller_score": 1418,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860190535690?hash=itemc84759f00a:g:zJAAAeSwcKdrDYlZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20PS%20Vita%20PCH%201103%20Handheld%20Console%20Black%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zJAAAeSwcKdrDYlZ/s-l225.jpg",
+   "listed": "2026-11-30T14:35:14.000Z",
+   "sell_costs": 22.88,
+   "market_p25": 119.78999999999999,
+   "market_n": 16,
+   "offer_price": 44.8,
+   "platform": "vita",
+   "time": "2026-11-30T14:41:06+00:00"
+  },
+  {
    "id": "v1|257879075928|0",
    "title": "Pokémon Go Team Rocket Battles x50/Team Rocket Grunts/SEE DESCRIPTION",
    "label": "📦 50-game bundle at £0.11/game",
@@ -8332,35 +8360,8 @@
    "offer_price": null,
    "platform": "3ds",
    "time": "2026-11-05T16:47:06+00:00"
-  },
-  {
-   "id": "v1|267834461151|0",
-   "title": "Job Lot of 25 x Nintendo Wii Games inc Lego Indiana Jones Ref T25",
-   "label": "📦 25-game bundle at £0.84/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.0,
-   "value": 100,
-   "profit": 23.3,
-   "roi": 1.11,
-   "margin": 0.233,
-   "condition": "Acceptable",
-   "seller_pct": 99.9,
-   "seller_score": 62539,
-   "flags": [
-    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267834461151?hash=item3e5c2d8bdf:g:X0YAAeSwZbpq7KJv",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Job%20Lot%20of%2025%20x%20Nintendo%20Wii%20Games%20inc%20Lego%20Indiana%20Jones%20Ref%20T25&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/X0YAAeSwZbpq7KJv/s-l225.jpg",
-   "listed": "2026-11-05T15:38:00.000Z",
-   "sell_costs": 55.7,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "wii",
-   "time": "2026-11-05T15:41:05+00:00"
   }
  ],
- "updated": "2026-11-30T14:35:05+00:00",
- "pushed": "2026-11-30T14:35:05+00:00"
+ "updated": "2026-11-30T14:41:06+00:00",
+ "pushed": "2026-11-30T14:41:06+00:00"
 }
