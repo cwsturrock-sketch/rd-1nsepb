@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257879044881|0",
+   "title": "AtGames Sega Mega Drive Classic Home Console Black Wireless, 80 Games, RCA",
+   "label": "📦 80-game bundle at £0.38/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.08,
+   "value": 480,
+   "profit": 318.08,
+   "roi": 10.574,
+   "margin": 0.663,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 169,
+   "flags": [
+    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257879044881?hash=item3c0ac9f311:g:tewAAeSw-ltrDXqd",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Home%20Console%20Black%20Wireless%20%2080%20Games%20%20RCA&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/tewAAeSw-ltrDXqd/s-l225.jpg",
+   "listed": "2026-11-30T13:33:45.000Z",
+   "sell_costs": 131.84,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-11-30T13:37:06+00:00"
+  },
+  {
    "id": "v1|407399379664|0",
    "title": "SEGA Virtua Racing Deluxe - Sega Mega Drive 32X - PAL - Complete",
    "label": "📦 32-game bundle at £0.94/game",
@@ -8332,35 +8359,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-05T14:17:06+00:00"
-  },
-  {
-   "id": "v1|377623861542|0",
-   "title": "SONIC HELLFIRE SAGA - FULL GAME PLAYABLE ON THE 32X  - PAL -  BOXED - TESTED NEW",
-   "label": "📦 32-game bundle at £0.87/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 27.71,
-   "value": 128,
-   "profit": 37.51,
-   "roi": 1.354,
-   "margin": 0.293,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 588,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377623861542?hash=item57ec22d926:g:5WkAAeSwmJNqxQYm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SONIC%20HELLFIRE%20SAGA%20%20%20FULL%20GAME%20PLAYABLE%20ON%20THE%2032X%20%20%20%20PAL%20%20%20%20BOXED%20%20%20TESTED%20NEW&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/5WkAAeSwmJNqxQYm/s-l225.jpg",
-   "listed": "2026-11-05T14:10:00.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 21.24,
-   "platform": "default",
-   "time": "2026-11-05T14:13:05+00:00"
   }
  ],
- "updated": "2026-11-30T13:31:04+00:00",
- "pushed": "2026-11-30T13:31:04+00:00"
+ "updated": "2026-11-30T13:37:06+00:00",
+ "pushed": "2026-11-30T13:37:06+00:00"
 }
