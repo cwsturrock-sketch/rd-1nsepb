@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|128225505960|0",
+   "title": "Nintendo Switch Console Only - Model HAC-001 working",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 54.6,
+   "value": 98.0,
+   "profit": 22.06,
+   "roi": 0.404,
+   "margin": 0.225,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 3814,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £98"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128225505960?hash=item1ddad5f2a8:g:boMAAeSwynBrAgA3",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/boMAAeSwynBrAgA3/s-l225.jpg",
+   "listed": "2026-11-30T15:51:40.000Z",
+   "sell_costs": 21.34,
+   "market_p25": 98.0,
+   "market_n": 17,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-11-30T15:55:08+00:00"
+  },
+  {
    "id": "v1|377686598711|0",
    "title": "The Legend of Zelda: The Minish Cap Nintendo GBA PAL *Cartridge Only*",
    "label": "🔥 Zelda Minish Cap",
@@ -8335,35 +8363,8 @@
    "offer_price": 32.42,
    "platform": "ps4",
    "time": "2026-11-05T18:13:06+00:00"
-  },
-  {
-   "id": "v1|820320311290|0",
-   "title": "Commodore 64 Game Bundle jobLot 30 games Tapes only Star trek , hobbit & More ",
-   "label": "📦 30-game bundle at £0.84/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 25.2,
-   "value": 120,
-   "profit": 34.04,
-   "roi": 1.351,
-   "margin": 0.284,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 2313,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820320311290?hash=itembefee697fa:g:bmQAAeSwwilp9zLK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Commodore%2064%20Game%20Bundle%20jobLot%2030%20games%20Tapes%20only%20Star%20trek%20%20%20hobbit%20%20%20More%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/bmQAAeSwwilp9zLK/s-l225.jpg",
-   "listed": "2026-11-05T17:11:41.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-05T17:17:05+00:00"
   }
  ],
- "updated": "2026-11-30T15:47:06+00:00",
- "pushed": "2026-11-30T15:47:06+00:00"
+ "updated": "2026-11-30T15:55:08+00:00",
+ "pushed": "2026-11-30T15:55:08+00:00"
 }
