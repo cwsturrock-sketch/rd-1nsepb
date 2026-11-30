@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|237218035779|0",
+   "title": "Nintendo Switch OLED console Tablet Only HEG001  789045",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 88.65,
+   "value": 161.6,
+   "profit": 43.47,
+   "roi": 0.49,
+   "margin": 0.269,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 6982,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £162"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237218035779?hash=item373b4bf843:g:g7MAAeSwtvJrDc2o",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20console%20Tablet%20Only%20HEG001%20%20789045&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/g7MAAeSwtvJrDc2o/s-l225.jpg",
+   "listed": "2026-11-30T19:26:41.000Z",
+   "sell_costs": 29.48,
+   "market_p25": 161.6,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-11-30T19:31:07+00:00"
+  },
+  {
    "id": "v1|147705604150|0",
    "title": "The Spectrum Retro ZX 2024 Game Console 48 Games",
    "label": "📦 48-game bundle at £1.38/game",
@@ -8339,36 +8367,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-05T21:55:05+00:00"
-  },
-  {
-   "id": "v1|377624573479|0",
-   "title": "Xbox 360 Games Bundle Job Lot x76 FIFA Halo Call of Duty Battlefield Skyrim",
-   "label": "📦 76-game bundle at £0.57/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 42.99,
-   "value": 304,
-   "profit": 153.7,
-   "roi": 3.575,
-   "margin": 0.506,
-   "condition": "Acceptable",
-   "seller_pct": 97.7,
-   "seller_score": 1475,
-   "flags": [
-    "⚠️ Seller trust low (97.7% · 1475 reviews)",
-    "⚠️ Bundle value is a guess (76 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377624573479?hash=item57ec2db627:g:0x0AAeSwsNFq7Nr5",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Games%20Bundle%20Job%20Lot%20x76%20FIFA%20Halo%20Call%20of%20Duty%20Battlefield%20Skyrim&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/0x0AAeSwsNFq7Nr5/s-l225.jpg",
-   "listed": "2026-11-05T19:51:57.000Z",
-   "sell_costs": 107.31,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 36.54,
-   "platform": "xbox",
-   "time": "2026-11-05T19:55:05+00:00"
   }
  ],
- "updated": "2026-11-30T19:23:05+00:00",
- "pushed": "2026-11-30T19:23:05+00:00"
+ "updated": "2026-11-30T19:31:07+00:00",
+ "pushed": "2026-11-30T19:31:07+00:00"
 }
