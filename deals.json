@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307310595394|0",
+   "title": "Pokemon HeartGold (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon HeartGold",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.99,
+   "value": 59.49999999999999,
+   "profit": 25.59,
+   "roi": 1.164,
+   "margin": 0.43,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 120,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £92"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307310595394?hash=item478d238d42:g:mK4AAeSwUD9qSB-H",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20HeartGold%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mK4AAeSwUD9qSB-H/s-l225.jpg",
+   "listed": "2026-11-30T17:14:32.000Z",
+   "sell_costs": 11.92,
+   "market_p25": 92.47999999999999,
+   "market_n": 15,
+   "offer_price": 18.69,
+   "platform": "ds",
+   "time": "2026-11-30T17:19:06+00:00"
+  },
+  {
    "id": "v1|128225507340|0",
    "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
    "label": "🔥 Nintendo Switch console",
@@ -8336,36 +8365,8 @@
    "offer_price": null,
    "platform": "xbox",
    "time": "2026-11-05T18:51:05+00:00"
-  },
-  {
-   "id": "v1|128177406969|0",
-   "title": "Job Lot 54x ZX Spectrum C64 Amstrad Cassette Tapes Games Sinclair Crash Untested",
-   "label": "📦 54-game bundle at £0.98/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.71,
-   "value": 216,
-   "profit": 78.24,
-   "roi": 1.484,
-   "margin": 0.362,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 821,
-   "flags": [
-    "⚠️ Bundle value is a guess (54 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128177406969?hash=item1dd7f803f9:g:zAIAAeSwP6Zq7MWY",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Job%20Lot%2054x%20ZX%20Spectrum%20C64%20Amstrad%20Cassette%20Tapes%20Games%20Sinclair%20Crash%20Untested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zAIAAeSwP6Zq7MWY/s-l225.jpg",
-   "listed": "2026-11-05T18:11:34.000Z",
-   "sell_costs": 85.05,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-05T18:15:05+00:00"
   }
  ],
- "updated": "2026-11-30T17:13:06+00:00",
- "pushed": "2026-11-30T17:13:06+00:00"
+ "updated": "2026-11-30T17:19:06+00:00",
+ "pushed": "2026-11-30T17:19:06+00:00"
 }
