@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|366850212803|0",
+   "title": "R36S 128GB Handheld System  3.5in IPS 640x480 game pad 40,093 games listed",
+   "label": "📦 93-game bundle at £0.30/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 27.94,
+   "value": 372,
+   "profit": 219.54,
+   "roi": 7.858,
+   "margin": 0.59,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 15,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 15 reviews)",
+    "⚠️ Bundle value is a guess (93 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366850212803?hash=item5569fa03c3:g:P-kAAeSweZ9rDd4c",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=R36S%20128GB%20Handheld%20System%20%203%205in%20IPS%20640x480%20game%20pad%2040%20093%20games%20listed&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/P-kAAeSweZ9rDd4c/s-l225.jpg",
+   "listed": "2026-11-30T20:43:23.000Z",
+   "sell_costs": 124.52,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-11-30T20:47:05+00:00"
+  },
+  {
    "id": "v1|237218035779|0",
    "title": "Nintendo Switch OLED console Tablet Only HEG001  789045",
    "label": "🔥 Nintendo Switch OLED console",
@@ -8340,35 +8368,8 @@
    "offer_price": 45.04,
    "platform": "megadrive",
    "time": "2026-11-06T15:49:07+00:00"
-  },
-  {
-   "id": "v1|820321291958|0",
-   "title": "Atari Flashback 3 Home Console Black X60 Classic Games Built-In - RCA - NEW",
-   "label": "📦 60-game bundle at £0.75/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 44.99,
-   "value": 240,
-   "profit": 103.89,
-   "roi": 2.309,
-   "margin": 0.433,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 510,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820321291958?hash=itembefef58eb6:g:4c8AAeSwf6hq7Pol",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Atari%20Flashback%203%20Home%20Console%20Black%20X60%20Classic%20Games%20Built%20In%20%20%20RCA%20%20%20NEW&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/4c8AAeSwf6hq7Pol/s-l225.jpg",
-   "listed": "2026-11-05T21:51:12.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-05T21:55:05+00:00"
   }
  ],
- "updated": "2026-11-30T20:37:04+00:00",
- "pushed": "2026-11-30T20:37:04+00:00"
+ "updated": "2026-11-30T20:47:05+00:00",
+ "pushed": "2026-11-30T20:47:05+00:00"
 }
