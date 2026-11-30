@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|206737726500|0",
+   "title": "The Spectrum ZX Retro Games Console 48 Games HDMI - CRASH Magazine New Boxed",
+   "label": "📦 48-game bundle at £1.31/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 63.1,
+   "value": 192,
+   "profit": 49.92,
+   "roi": 0.791,
+   "margin": 0.26,
+   "condition": "Used",
+   "seller_pct": 99.8,
+   "seller_score": 1720,
+   "flags": [
+    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/206737726500?hash=item3022875c24:g:YGcAAeSwQrlrDeYA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20ZX%20Retro%20Games%20Console%2048%20Games%20HDMI%20%20%20CRASH%20Magazine%20New%20Boxed&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YGcAAeSwQrlrDeYA/s-l225.jpg",
+   "listed": "2026-11-30T21:10:38.000Z",
+   "sell_costs": 78.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-11-30T21:15:05+00:00"
+  },
+  {
    "id": "v1|168896646803|0",
    "title": "Block Party! 20 Games Nintendo Wii",
    "label": "📦 20-game bundle at £0.24/game",
@@ -8344,35 +8371,8 @@
    "offer_price": 143.16,
    "platform": "ps5",
    "time": "2026-11-06T19:33:07+00:00"
-  },
-  {
-   "id": "v1|900071001311|0",
-   "title": "Nintendo Switch 2017 Console",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 69.75,
-   "value": 130,
-   "profit": 34.81,
-   "roi": 0.499,
-   "margin": 0.268,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 73,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £150"
-   ],
-   "url": "https://www.ebay.co.uk/itm/900071001311?hash=itemd190698cdf:g:HtYAAeSwsNFq7gcZ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%202017%20Console&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/HtYAAeSwsNFq7gcZ/s-l225.jpg",
-   "listed": "2026-11-06T17:03:31.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 149.99,
-   "market_n": 15,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-06T17:07:05+00:00"
   }
  ],
- "updated": "2026-11-30T21:11:05+00:00",
- "pushed": "2026-11-30T21:11:05+00:00"
+ "updated": "2026-11-30T21:15:05+00:00",
+ "pushed": "2026-11-30T21:15:05+00:00"
 }
