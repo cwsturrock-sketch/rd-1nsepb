@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147705604150|0",
+   "title": "The Spectrum Retro ZX 2024 Game Console 48 Games",
+   "label": "📦 48-game bundle at £1.38/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.47,
+   "value": 192,
+   "profit": 46.55,
+   "roi": 0.7,
+   "margin": 0.242,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 271,
+   "flags": [
+    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147705604150?hash=item2263f0a836:g:gscAAeSwtvJrDct-",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20Retro%20ZX%202024%20Game%20Console%2048%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gscAAeSwtvJrDct-/s-l225.jpg",
+   "listed": "2026-11-30T19:18:02.000Z",
+   "sell_costs": 78.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 53.63,
+   "platform": "default",
+   "time": "2026-11-30T19:23:05+00:00"
+  },
+  {
    "id": "v1|800986129717|0",
    "title": "SEGA Mega Drive Ultimate Portable Game Player Handheld Boxed - with 80 games",
    "label": "📦 80-game bundle at £0.75/game",
@@ -8340,35 +8367,8 @@
    "offer_price": 36.54,
    "platform": "xbox",
    "time": "2026-11-05T19:55:05+00:00"
-  },
-  {
-   "id": "v1|307268617456|0",
-   "title": "Nintendo Game Boy Color Purple Handheld Console CGB-001 PAL 1998",
-   "label": "🔥 Game Boy Color console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 13.5,
-   "value": 40,
-   "profit": 12.58,
-   "roi": 0.932,
-   "margin": 0.314,
-   "condition": "For parts or not working",
-   "seller_pct": 99.7,
-   "seller_score": 7085,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £53"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307268617456?hash=item478aa304f0:g:PGMAAeSwvAdq7NTk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Game%20Boy%20Color%20Purple%20Handheld%20Console%20CGB%20001%20PAL%201998&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/PGMAAeSwvAdq7NTk/s-l225.jpg",
-   "listed": "2026-11-05T19:13:10.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 52.94,
-   "market_n": 20,
-   "offer_price": 9.18,
-   "platform": "gameboy",
-   "time": "2026-11-05T19:17:08+00:00"
   }
  ],
- "updated": "2026-11-30T19:21:04+00:00",
- "pushed": "2026-11-30T19:21:04+00:00"
+ "updated": "2026-11-30T19:23:05+00:00",
+ "pushed": "2026-11-30T19:23:05+00:00"
 }
