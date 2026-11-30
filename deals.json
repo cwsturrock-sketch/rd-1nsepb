@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|800985976818|657756839744",
+   "title": "NDS 3DS 2DS DS Game Card HeartGold SoulSilver Platinum Game UK",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.4,
+   "value": 76.2,
+   "profit": 42.75,
+   "roi": 2.203,
+   "margin": 0.561,
+   "condition": "New",
+   "seller_pct": 76.9,
+   "seller_score": 7,
+   "flags": [
+    "⚠️ Seller trust low (76.9% · 7 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £76"
+   ],
+   "url": "https://www.ebay.co.uk/itm/800985976818?hash=itemba7e7c0ff2:g:DvcAAeSwUfdrDa8J",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NDS%203DS%202DS%20DS%20Game%20Card%20HeartGold%20SoulSilver%20Platinum%20Game%20UK&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DvcAAeSwUfdrDa8J/s-l225.jpg",
+   "listed": "2026-11-30T17:34:55.000Z",
+   "sell_costs": 14.05,
+   "market_p25": 76.2,
+   "market_n": 22,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-11-30T17:39:06+00:00"
+  },
+  {
    "id": "v1|920202198988|0",
    "title": "Sony PlayStation 4 500GB Home Console - Jet Black",
    "label": "🔥 PS4 console",
@@ -8337,38 +8367,8 @@
    "offer_price": 32.42,
    "platform": "ps4",
    "time": "2026-11-05T19:17:08+00:00"
-  },
-  {
-   "id": "v1|147668037123|0",
-   "title": "Legend of Zelda Oracle of Seasons GBA Edition - Game Boy Advance GBA",
-   "label": "🔥 Zelda Oracle of Ages / Seasons",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.99,
-   "value": 40,
-   "profit": 13.59,
-   "roi": 0.8,
-   "margin": 0.34,
-   "condition": "Very Good",
-   "seller_pct": 99.6,
-   "seller_score": 1377,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 30 current UK listings start at £45"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147668037123?hash=item2261b36e03:g:ThoAAeSwv8xqdQsr",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Legend%20of%20Zelda%20Oracle%20of%20Seasons%20GBA%20Edition%20%20%20Game%20Boy%20Advance%20GBA&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ThoAAeSwv8xqdQsr/s-l225.jpg",
-   "listed": "2026-11-05T19:02:25.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 44.99,
-   "market_n": 30,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-05T19:07:06+00:00"
   }
  ],
- "updated": "2026-11-30T17:29:05+00:00",
- "pushed": "2026-11-30T17:29:05+00:00"
+ "updated": "2026-11-30T17:39:06+00:00",
+ "pushed": "2026-11-30T17:39:06+00:00"
 }
