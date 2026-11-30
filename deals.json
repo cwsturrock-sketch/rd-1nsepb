@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|377686598711|0",
+   "title": "The Legend of Zelda: The Minish Cap Nintendo GBA PAL *Cartridge Only*",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 15.1,
+   "value": 35.0,
+   "profit": 11.12,
+   "roi": 0.736,
+   "margin": 0.318,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 55,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £44"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377686598711?hash=item57efe02437:g:vSAAAeSw7ldrDDam",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo%20GBA%20PAL%20%20Cartridge%20Only%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/vSAAAeSw7ldrDDam/s-l225.jpg",
+   "listed": "2026-11-30T15:15:01.000Z",
+   "sell_costs": 8.78,
+   "market_p25": 43.940000000000005,
+   "market_n": 25,
+   "offer_price": 10.54,
+   "platform": "gameboy",
+   "time": "2026-11-30T15:15:06+00:00"
+  },
+  {
    "id": "v1|800985461986|0",
    "title": "Nintendo Super Mario 64 DS Nintendo DS PAL Game Cartridge NTR-ASMP-EUR Working ",
    "label": "🔥 Super Mario 64",
@@ -8332,36 +8362,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-05T17:17:05+00:00"
-  },
-  {
-   "id": "v1|287707366516|0",
-   "title": "Sony PlayStation 4 500GB Home Console - Jet Black",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 49.99,
-   "value": 88.58,
-   "profit": 18.45,
-   "roi": 0.369,
-   "margin": 0.208,
-   "condition": "For parts or not working",
-   "seller_pct": 99.8,
-   "seller_score": 17543,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287707366516?hash=item42fcb20474:g:X8IAAeSw3slq7LOS",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20500GB%20Home%20Console%20%20%20Jet%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/X8IAAeSw3slq7LOS/s-l225.jpg",
-   "listed": "2026-11-05T16:56:21.000Z",
-   "sell_costs": 20.14,
-   "market_p25": 88.58,
-   "market_n": 15,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-05T17:01:05+00:00"
   }
  ],
- "updated": "2026-11-30T15:13:04+00:00",
- "pushed": "2026-11-30T15:13:04+00:00"
+ "updated": "2026-11-30T15:15:06+00:00",
+ "pushed": "2026-11-30T15:15:06+00:00"
 }
