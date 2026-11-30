@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|800984367068|0",
+   "title": "Pokemon SoulSilver DS Game Cartridge EUR",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 40.86,
+   "value": 84.99,
+   "profit": 28.95,
+   "roi": 0.709,
+   "margin": 0.341,
+   "condition": "Very Good",
+   "seller_pct": 90.7,
+   "seller_score": 35,
+   "flags": [
+    "⚠️ Seller trust low (90.7% · 35 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £85"
+   ],
+   "url": "https://www.ebay.co.uk/itm/800984367068?hash=itemba7e637fdc:g:LAcAAeSwph5p71nD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20DS%20Game%20Cartridge%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/LAcAAeSwph5p71nD/s-l225.jpg",
+   "listed": "2026-11-30T09:10:27.000Z",
+   "sell_costs": 15.18,
+   "market_p25": 84.99,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "ds",
+   "time": "2026-11-30T10:10:05+00:00"
+  },
+  {
    "id": "v1|137973991363|0",
    "title": "Xbox one fifa 17 game bundle-gone through disc cleaner -untested",
    "label": "📦 17-game bundle at £0.25/game",
@@ -8329,35 +8359,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-05T14:05:05+00:00"
-  },
-  {
-   "id": "v1|377623842616|0",
-   "title": "WATER MARGIN A TALE OF CLOUDS & WIND  - PAL - FULL GAME ON 32X PCB - BOXED NEW",
-   "label": "📦 32-game bundle at £0.89/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.37,
-   "value": 128,
-   "profit": 36.85,
-   "roi": 1.299,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 588,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377623842616?hash=item57ec228f38:g:NH8AAeSwF9xq06FN",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WATER%20MARGIN%20A%20TALE%20OF%20CLOUDS%20%20%20WIND%20%20%20%20PAL%20%20%20FULL%20GAME%20ON%2032X%20PCB%20%20%20BOXED%20NEW&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/NH8AAeSwF9xq06FN/s-l225.jpg",
-   "listed": "2026-11-05T14:00:13.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-05T14:05:05+00:00"
   }
  ],
- "updated": "2026-11-29T22:23:04+00:00",
- "pushed": "2026-11-29T22:23:04+00:00"
+ "updated": "2026-11-30T10:10:05+00:00",
+ "pushed": "2026-11-30T10:10:05+00:00"
 }
