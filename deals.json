@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128227499270|0",
+   "title": "Amstrad CPC 464 Games Bundle Games Cassette 27 Games Dizzy Lord of Rings Amsoft",
+   "label": "📦 27-game bundle at £1.05/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 28.38,
+   "value": 108,
+   "profit": 21.9,
+   "roi": 0.772,
+   "margin": 0.203,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 24,
+   "flags": [
+    "⚠️ Bundle value is a guess (27 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128227499270?hash=item1ddaf45d06:g:aVQAAeSwP7Nq4g5d",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Amstrad%20CPC%20464%20Games%20Bundle%20Games%20Cassette%2027%20Games%20Dizzy%20Lord%20of%20Rings%20Amsoft&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aVQAAeSwP7Nq4g5d/s-l225.jpg",
+   "listed": "2026-12-01T15:44:19.000Z",
+   "sell_costs": 57.72,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 21.25,
+   "platform": "default",
+   "time": "2026-12-01T15:49:04+00:00"
+  },
+  {
    "id": "v1|880168636997|0",
    "title": "Nintendo Switch OLED Console Tablet Only - Tested - Fully Working",
    "label": "🔥 Nintendo Switch OLED console",
@@ -8342,36 +8369,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-07T20:49:08+00:00"
-  },
-  {
-   "id": "v1|820328672332|0",
-   "title": "15X untouched! Newborn muskrats great for megas or neons! Adopt me pets | cheap!",
-   "label": "📦 15-game bundle at £0.37/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 5.62,
-   "value": 60,
-   "profit": 8.8,
-   "roi": 1.566,
-   "margin": 0.147,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 4,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 4 reviews)",
-    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820328672332?hash=itembeff662c4c:g:TtcAAeSwA49q73z8",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=15X%20untouched%20%20Newborn%20muskrats%20great%20for%20megas%20or%20neons%20%20Adopt%20me%20pets%20%20%20cheap%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/TtcAAeSwA49q73z8/s-l225.jpg",
-   "listed": "2026-11-07T19:40:10.000Z",
-   "sell_costs": 45.58,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 1.9,
-   "platform": "default",
-   "time": "2026-11-07T19:45:05+00:00"
   }
  ],
- "updated": "2026-12-01T15:45:04+00:00",
- "pushed": "2026-12-01T15:45:04+00:00"
+ "updated": "2026-12-01T15:49:04+00:00",
+ "pushed": "2026-12-01T15:49:04+00:00"
 }
