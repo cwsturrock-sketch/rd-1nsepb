@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257881031257|0",
+   "title": "Pokémon Go Premium Passes X15/READ DESCRIPTION",
+   "label": "📦 15-game bundle at £0.44/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 6.62,
+   "value": 60,
+   "profit": 7.8,
+   "roi": 1.178,
+   "margin": 0.13,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257881031257?hash=item3c0ae84259:g:YgMAAeSwi01rDsJD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Passes%20X15%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
+   "listed": "2026-12-01T21:18:43.000Z",
+   "sell_costs": 45.58,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-01T21:25:05+00:00"
+  },
+  {
    "id": "v1|257881031251|0",
    "title": "Pokémon Go Premium Passes X90/READ DESCRIPTION",
    "label": "📦 90-game bundle at £0.34/game",
@@ -8345,35 +8372,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-08T17:05:06+00:00"
-  },
-  {
-   "id": "v1|820331210353|0",
-   "title": "Nintendo Switch HAC-001 Console Only - Grey",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 62.72,
-   "value": 123.46,
-   "profit": 36.14,
-   "roi": 0.576,
-   "margin": 0.293,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 336,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £123"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820331210353?hash=itembeff8ce671:g:3TMAAeSw1GNq8IYv",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Only%20%20%20Grey&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/3TMAAeSw1GNq8IYv/s-l225.jpg",
-   "listed": "2026-11-08T14:25:21.000Z",
-   "sell_costs": 24.6,
-   "market_p25": 123.46,
-   "market_n": 21,
-   "offer_price": 51.0,
-   "platform": "switch",
-   "time": "2026-11-08T14:29:05+00:00"
   }
  ],
- "updated": "2026-12-01T21:23:06+00:00",
- "pushed": "2026-12-01T21:23:06+00:00"
+ "updated": "2026-12-01T21:25:05+00:00",
+ "pushed": "2026-12-01T21:25:05+00:00"
 }
