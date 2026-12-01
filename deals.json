@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257881028663|0",
+   "title": "Pokémon Go Premium Raid Passes X15/READ DESCRIPTION",
+   "label": "📦 15-game bundle at £0.44/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 6.62,
+   "value": 60,
+   "profit": 7.8,
+   "roi": 1.178,
+   "margin": 0.13,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257881028663?hash=item3c0ae83837:g:YgMAAeSwi01rDsJD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X15%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
+   "listed": "2026-12-01T21:15:09.000Z",
+   "sell_costs": 45.58,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-01T21:21:05+00:00"
+  },
+  {
    "id": "v1|257881029650|0",
    "title": "Pokémon Go Premium Raid Passes X90/READ DESCRIPTION",
    "label": "📦 90-game bundle at £0.34/game",
@@ -8346,36 +8373,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-08T12:23:06+00:00"
-  },
-  {
-   "id": "v1|940075492272|0",
-   "title": "Sony PSP Handheld System Console Black, Sony PSP Platform, Headphone Jack",
-   "label": "🔥 PSP console",
-   "verdict": "🟢 BUY",
-   "cost": 18.02,
-   "value": 50,
-   "profit": 16.78,
-   "roi": 0.931,
-   "margin": 0.336,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 513,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £61"
-   ],
-   "url": "https://www.ebay.co.uk/itm/940075492272?hash=itemdae0dda3b0:g:PIsAAeSwYKZq8Gc~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%20Handheld%20System%20Console%20Black%20%20Sony%20PSP%20Platform%20%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/PIsAAeSwYKZq8Gc~/s-l225.jpg",
-   "listed": "2026-11-08T12:14:28.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 60.839999999999996,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "psp",
-   "time": "2026-11-08T12:19:06+00:00"
   }
  ],
- "updated": "2026-12-01T21:19:05+00:00",
- "pushed": "2026-12-01T21:19:05+00:00"
+ "updated": "2026-12-01T21:21:05+00:00",
+ "pushed": "2026-12-01T21:21:05+00:00"
 }
