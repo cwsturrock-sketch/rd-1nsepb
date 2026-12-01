@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|920206648539|0",
+   "title": "Yellow Nintendo Switch Lite Handheld Games Console - Good Condition ",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 42.94,
+   "value": 90.0,
+   "profit": 26.74,
+   "roi": 0.623,
+   "margin": 0.297,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 76,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920206648539?hash=itemd6409724db:g:07AAAeSwgiprDxnT",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Yellow%20Nintendo%20Switch%20Lite%20Handheld%20Games%20Console%20%20%20Good%20Condition%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/07AAAeSwgiprDxnT/s-l225.jpg",
+   "listed": "2026-12-01T19:05:06.000Z",
+   "sell_costs": 20.32,
+   "market_p25": 90.0,
+   "market_n": 26,
+   "offer_price": 34.0,
+   "platform": "switch",
+   "time": "2026-12-01T19:09:07+00:00"
+  },
+  {
    "id": "v1|168898556574|0",
    "title": "Nintendo Switch V1 Console Tablet only HAC-001 - XAJ4",
    "label": "🔥 Nintendo Switch console",
@@ -8343,35 +8371,8 @@
    "offer_price": 32.42,
    "platform": "ps3",
    "time": "2026-11-07T23:11:05+00:00"
-  },
-  {
-   "id": "v1|820328924453|0",
-   "title": "Arc Raiders 🔥 15x ARC Data Module 🔥 ( PS5 / Xbox /PC )",
-   "label": "📦 15-game bundle at £0.33/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 4.99,
-   "value": 60,
-   "profit": 9.43,
-   "roi": 1.89,
-   "margin": 0.157,
-   "condition": "New",
-   "seller_pct": 99.6,
-   "seller_score": 514,
-   "flags": [
-    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820328924453?hash=itembeff6a0525:g:nfoAAeSwY1hq75pV",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Arc%20Raiders%20%20%2015x%20ARC%20Data%20Module%20%20%20%20%20PS5%20%20%20Xbox%20%20PC%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/nfoAAeSwY1hq75pV/s-l225.jpg",
-   "listed": "2026-11-07T21:38:40.000Z",
-   "sell_costs": 45.58,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "ps5",
-   "time": "2026-11-07T21:43:05+00:00"
   }
  ],
- "updated": "2026-12-01T18:59:04+00:00",
- "pushed": "2026-12-01T18:59:04+00:00"
+ "updated": "2026-12-01T19:09:07+00:00",
+ "pushed": "2026-12-01T19:09:07+00:00"
 }
