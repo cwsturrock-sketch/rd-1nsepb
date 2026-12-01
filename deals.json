@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|920206956859|0",
+   "title": "Nintendo Switch Lite Grey Handheld System 32GB 720p HD USB-C Region Free",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 44.64,
+   "value": 90.0,
+   "profit": 25.04,
+   "roi": 0.561,
+   "margin": 0.278,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 16,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 16 reviews)",
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920206956859?hash=itemd6409bd93b:g:JEcAAeSwjCprDzWX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20System%2032GB%20720p%20HD%20USB%20C%20Region%20Free&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/JEcAAeSwjCprDzWX/s-l225.jpg",
+   "listed": "2026-12-01T21:01:43.000Z",
+   "sell_costs": 20.32,
+   "market_p25": 90.0,
+   "market_n": 26,
+   "offer_price": 35.07,
+   "platform": "switch",
+   "time": "2026-12-01T21:05:06+00:00"
+  },
+  {
    "id": "v1|206739867370|0",
    "title": "Sony PlayStation 2 PS2 Home Console, Black, USB Connectivity",
    "label": "🔥 PS2 console",
@@ -8346,35 +8374,8 @@
    "offer_price": 62.48,
    "platform": "default",
    "time": "2026-11-08T11:53:04+00:00"
-  },
-  {
-   "id": "v1|920118172580|0",
-   "title": "AtGames Sega Mega Drive Classic Console - 80 Games Built-In & Cartridge Slot",
-   "label": "📦 80-game bundle at £0.33/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 26.65,
-   "value": 480,
-   "profit": 321.51,
-   "roi": 12.064,
-   "margin": 0.67,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 135,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920118172580?hash=itemd63b511ba4:g:wMkAAeSw6Bhq8F-E",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Console%20%20%2080%20Games%20Built%20In%20%20%20Cartridge%20Slot&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wMkAAeSw6Bhq8F-E/s-l225.jpg",
-   "listed": "2026-11-08T11:44:00.000Z",
-   "sell_costs": 131.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 18.27,
-   "platform": "megadrive",
-   "time": "2026-11-08T11:49:04+00:00"
   }
  ],
- "updated": "2026-12-01T20:55:04+00:00",
- "pushed": "2026-12-01T20:55:04+00:00"
+ "updated": "2026-12-01T21:05:06+00:00",
+ "pushed": "2026-12-01T21:05:06+00:00"
 }
