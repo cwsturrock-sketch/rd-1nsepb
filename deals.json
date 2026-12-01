@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257880449719|0",
+   "title": "Pokémon Go Premium Raid Passes X60/READ DESCRIPTION",
+   "label": "📦 60-game bundle at £0.32/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.46,
+   "value": 240,
+   "profit": 129.42,
+   "roi": 6.651,
+   "margin": 0.539,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257880449719?hash=item3c0adf62b7:g:YgMAAeSwi01rDsJD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X60%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
+   "listed": "2026-12-01T12:52:55.000Z",
+   "sell_costs": 91.12,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-01T12:57:05+00:00"
+  },
+  {
    "id": "v1|257880446820|0",
    "title": "Pokémon Go Premium Raid Passes X30/READ DESCRIPTION",
    "label": "📦 30-game bundle at £0.36/game",
@@ -8343,36 +8370,8 @@
    "offer_price": 27.11,
    "platform": "dreamcast",
    "time": "2026-11-07T18:29:57+00:00"
-  },
-  {
-   "id": "v1|366791035401|0",
-   "title": "Nintendo Switch HAC-001 Console Black w/ Neon Red Joy-Con & Dock 32GB 1080p",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 76.88,
-   "value": 130,
-   "profit": 27.68,
-   "roi": 0.36,
-   "margin": 0.213,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 10,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 10 reviews)",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £150"
-   ],
-   "url": "https://www.ebay.co.uk/itm/366791035401?hash=item5566730a09:g:pfIAAeSw-hpq7j6O",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Black%20w%20%20Neon%20Red%20Joy%20Con%20%20%20Dock%2032GB%201080p&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/pfIAAeSw-hpq7j6O/s-l225.jpg",
-   "listed": "2026-11-06T20:55:58.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 149.99,
-   "market_n": 15,
-   "offer_price": 62.48,
-   "platform": "switch",
-   "time": "2026-11-06T20:59:05+00:00"
   }
  ],
- "updated": "2026-12-01T12:55:04+00:00",
- "pushed": "2026-12-01T12:55:04+00:00"
+ "updated": "2026-12-01T12:57:05+00:00",
+ "pushed": "2026-12-01T12:57:05+00:00"
 }
