@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|168898556574|0",
+   "title": "Nintendo Switch V1 Console Tablet only HAC-001 - XAJ4",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 52.94,
+   "value": 103.39,
+   "profit": 28.42,
+   "roi": 0.537,
+   "margin": 0.275,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 1 reviews)",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168898556574?hash=item275323729e:g:1eEAAeSwmxprDw3A",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20Tablet%20only%20HAC%20001%20%20%20XAJ4&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/1eEAAeSwmxprDw3A/s-l225.jpg",
+   "listed": "2026-12-01T18:12:31.000Z",
+   "sell_costs": 22.03,
+   "market_p25": 103.39,
+   "market_n": 21,
+   "offer_price": 42.5,
+   "platform": "switch",
+   "time": "2026-12-01T18:17:07+00:00"
+  },
+  {
    "id": "v1|307312640970|0",
    "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon SoulSilver",
@@ -8342,35 +8370,8 @@
    "offer_price": null,
    "platform": "ps5",
    "time": "2026-11-07T21:43:05+00:00"
-  },
-  {
-   "id": "v1|287712546494|0",
-   "title": "x29 Mixed Video Games Joblot (PS2, PS3, PS4, PC & Xbox 360)",
-   "label": "📦 29-game bundle at £1.37/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.7,
-   "value": 116,
-   "profit": 16.55,
-   "roi": 0.417,
-   "margin": 0.143,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 415,
-   "flags": [
-    "⚠️ Bundle value is a guess (29 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287712546494?hash=item42fd010ebe:g:macAAeSwRIhq75Le",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=x29%20Mixed%20Video%20Games%20Joblot%20%20PS2%20%20PS3%20%20PS4%20%20PC%20%20%20Xbox%20360%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/macAAeSwRIhq75Le/s-l225.jpg",
-   "listed": "2026-11-07T21:09:12.000Z",
-   "sell_costs": 59.75,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 33.75,
-   "platform": "ps4",
-   "time": "2026-11-07T21:13:07+00:00"
   }
  ],
- "updated": "2026-12-01T18:07:44+00:00",
- "pushed": "2026-12-01T18:07:44+00:00"
+ "updated": "2026-12-01T18:17:07+00:00",
+ "pushed": "2026-12-01T18:17:07+00:00"
 }
