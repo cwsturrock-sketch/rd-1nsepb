@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|840183320497|0",
+   "title": "Gaming Job Lot Console Games x 37 - Xbox, Ps3, Xbox 360, PS2, PS4 *Scratched*",
+   "label": "📦 37-game bundle at £1.42/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 52.69,
+   "value": 148,
+   "profit": 27.47,
+   "roi": 0.521,
+   "margin": 0.186,
+   "condition": "Acceptable",
+   "seller_pct": 100.0,
+   "seller_score": 3221,
+   "flags": [
+    "⚠️ Bundle value is a guess (37 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840183320497?hash=itemc39ed40fb1:g:FrcAAeSwjU9rDzuj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Gaming%20Job%20Lot%20Console%20Games%20x%2037%20%20%20Xbox%20%20Ps3%20%20Xbox%20360%20%20PS2%20%20PS4%20%20Scratched%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/FrcAAeSwjU9rDzuj/s-l225.jpg",
+   "listed": "2026-12-01T21:27:43.000Z",
+   "sell_costs": 67.84,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-12-01T21:33:05+00:00"
+  },
+  {
    "id": "v1|257881031257|0",
    "title": "Pokémon Go Premium Passes X15/READ DESCRIPTION",
    "label": "📦 15-game bundle at £0.44/game",
@@ -8343,37 +8370,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-08T17:07:06+00:00"
-  },
-  {
-   "id": "v1|307273003151|0",
-   "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 43.96,
-   "profit": 12.04,
-   "roi": 0.548,
-   "margin": 0.274,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 99,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £44"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307273003151?hash=item478ae5f08f:g:qd0AAeSw5YJqSWGm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qd0AAeSw5YJqSWGm/s-l225.jpg",
-   "listed": "2026-11-08T17:00:51.000Z",
-   "sell_costs": 9.93,
-   "market_p25": 43.96,
-   "market_n": 23,
-   "offer_price": 18.69,
-   "platform": "ds",
-   "time": "2026-11-08T17:05:06+00:00"
   }
  ],
- "updated": "2026-12-01T21:25:05+00:00",
- "pushed": "2026-12-01T21:25:05+00:00"
+ "updated": "2026-12-01T21:33:05+00:00",
+ "pushed": "2026-12-01T21:33:05+00:00"
 }
