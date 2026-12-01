@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307312636959|0",
+   "title": "Pokemon HeartGold (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon HeartGold",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.99,
+   "value": 59.49999999999999,
+   "profit": 25.59,
+   "roi": 1.164,
+   "margin": 0.43,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 120,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £76"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307312636959?hash=item478d42b41f:g:mK4AAeSwUD9qSB-H",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20HeartGold%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mK4AAeSwUD9qSB-H/s-l225.jpg",
+   "listed": "2026-12-01T17:27:46.000Z",
+   "sell_costs": 11.92,
+   "market_p25": 76.22,
+   "market_n": 15,
+   "offer_price": 18.69,
+   "platform": "ds",
+   "time": "2026-12-01T17:31:06+00:00"
+  },
+  {
    "id": "v1|128227499270|0",
    "title": "Amstrad CPC 464 Games Bundle Games Cassette 27 Games Dizzy Lord of Rings Amsoft",
    "label": "📦 27-game bundle at £1.05/game",
@@ -8340,37 +8369,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-07T20:57:07+00:00"
-  },
-  {
-   "id": "v1|307271872194|0",
-   "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 59.49999999999999,
-   "profit": 25.59,
-   "roi": 1.164,
-   "margin": 0.43,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 98,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £76"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307271872194?hash=item478ad4aec2:g:qd0AAeSw5YJqSWGm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qd0AAeSw5YJqSWGm/s-l225.jpg",
-   "listed": "2026-11-07T20:44:39.000Z",
-   "sell_costs": 11.92,
-   "market_p25": 76.2,
-   "market_n": 24,
-   "offer_price": 18.69,
-   "platform": "ds",
-   "time": "2026-11-07T20:49:08+00:00"
   }
  ],
- "updated": "2026-12-01T17:27:04+00:00",
- "pushed": "2026-12-01T17:27:04+00:00"
+ "updated": "2026-12-01T17:31:06+00:00",
+ "pushed": "2026-12-01T17:31:06+00:00"
 }
