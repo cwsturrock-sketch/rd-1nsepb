@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820422825221|0",
+   "title": "ELPTY BOX Sony PlayStation 4 PS4 500GB Console Wi-Fi HDMI FIFA 18 Bundle ",
+   "label": "📦 Bundle incl. PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 13.76,
+   "value": 95.21,
+   "profit": 60.46,
+   "roi": 4.394,
+   "margin": 0.635,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 221,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £95"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820422825221?hash=itembf0502d505:g:QlYAAeSwOFVrDyBb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ELPTY%20BOX%20Sony%20PlayStation%204%20PS4%20500GB%20Console%20Wi%20Fi%20HDMI%20FIFA%2018%20Bundle%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/QlYAAeSwOFVrDyBb/s-l225.jpg",
+   "listed": "2026-12-01T19:33:20.000Z",
+   "sell_costs": 20.99,
+   "market_p25": 95.21,
+   "market_n": 16,
+   "offer_price": 9.18,
+   "platform": "ps4",
+   "time": "2026-12-01T19:39:05+00:00"
+  },
+  {
    "id": "v1|117552690920|0",
    "title": "*SEALED* Chibi-Robo! Zip Lash 3DS",
    "label": "🔥 Chibi-Robo",
@@ -8345,35 +8373,8 @@
    "offer_price": 0.99,
    "platform": "default",
    "time": "2026-11-08T01:21:04+00:00"
-  },
-  {
-   "id": "v1|257841227881|0",
-   "title": "Nintendo Switch Lite Grey 32GB 720p Wi-Fi USB-C HDH-001 Handheld x2",
-   "label": "📦 Bundle incl. Nintendo Switch Lite",
-   "verdict": "🟢 BUY",
-   "cost": 24.43,
-   "value": 72.69,
-   "profit": 21.36,
-   "roi": 0.874,
-   "margin": 0.294,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 239,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £73"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257841227881?hash=item3c0888e869:g:uM0AAeSwKkpq77c7",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%2032GB%20720p%20Wi%20Fi%20USB%20C%20HDH%20001%20Handheld%20x2&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/uM0AAeSwKkpq77c7/s-l225.jpg",
-   "listed": "2026-11-07T23:44:50.000Z",
-   "sell_costs": 26.9,
-   "market_p25": 72.69,
-   "market_n": 31,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-07T23:49:05+00:00"
   }
  ],
- "updated": "2026-12-01T19:33:04+00:00",
- "pushed": "2026-12-01T19:33:04+00:00"
+ "updated": "2026-12-01T19:39:05+00:00",
+ "pushed": "2026-12-01T19:39:05+00:00"
 }
