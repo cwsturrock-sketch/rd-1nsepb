@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|117552690920|0",
+   "title": "*SEALED* Chibi-Robo! Zip Lash 3DS",
+   "label": "🔥 Chibi-Robo",
+   "verdict": "🟡 CONSIDER",
+   "cost": 18.85,
+   "value": 35,
+   "profit": 7.37,
+   "roi": 0.391,
+   "margin": 0.211,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 257,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 6 current UK listings start at £204"
+   ],
+   "url": "https://www.ebay.co.uk/itm/117552690920?hash=item1b5eafb6e8:g:K2YAAeSwKgprDxo0",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20SEALED%20%20Chibi%20Robo%20%20Zip%20Lash%203DS&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/K2YAAeSwKgprDxo0/s-l225.jpg",
+   "listed": "2026-12-01T19:06:25.000Z",
+   "sell_costs": 8.78,
+   "market_p25": 204.13,
+   "market_n": 6,
+   "offer_price": 13.73,
+   "platform": "3ds",
+   "time": "2026-12-01T19:11:05+00:00"
+  },
+  {
    "id": "v1|920206648539|0",
    "title": "Yellow Nintendo Switch Lite Handheld Games Console - Good Condition ",
    "label": "🔥 Nintendo Switch Lite",
@@ -8344,35 +8372,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-07T23:49:05+00:00"
-  },
-  {
-   "id": "v1|840105337692|0",
-   "title": "PS3 Games Bundle x34 Job Lot Gran Turismo 5 Call of Duty Assassins Creed FIFA",
-   "label": "📦 34-game bundle at £1.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 44.79,
-   "value": 136,
-   "profit": 26.4,
-   "roi": 0.589,
-   "margin": 0.194,
-   "condition": "Good",
-   "seller_pct": 99.7,
-   "seller_score": 896,
-   "flags": [
-    "⚠️ Bundle value is a guess (34 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840105337692?hash=itemc39a2e235c:g:59oAAeSwPddq7647",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS3%20Games%20Bundle%20x34%20Job%20Lot%20Gran%20Turismo%205%20Call%20of%20Duty%20Assassins%20Creed%20FIFA&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/59oAAeSwPddq7647/s-l225.jpg",
-   "listed": "2026-11-07T23:06:29.000Z",
-   "sell_costs": 64.81,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 32.42,
-   "platform": "ps3",
-   "time": "2026-11-07T23:11:05+00:00"
   }
  ],
- "updated": "2026-12-01T19:09:07+00:00",
- "pushed": "2026-12-01T19:09:07+00:00"
+ "updated": "2026-12-01T19:11:05+00:00",
+ "pushed": "2026-12-01T19:11:05+00:00"
 }
