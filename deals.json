@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|820426268031|0",
+   "title": "Modding SONY PSP and Nintendo 3DS, Does Not Include Console, (professionally)",
+   "label": "🔥 Nintendo 3DS console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.09,
+   "value": 70,
+   "profit": 33.15,
+   "roi": 1.737,
+   "margin": 0.474,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 17,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 17 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820426268031?hash=itembf05375d7f:g:DhsAAeSwrK1rEB4k",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Modding%20SONY%20PSP%20and%20Nintendo%203DS%20%20Does%20Not%20Include%20Console%20%20%20professionally%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DhsAAeSwrK1rEB4k/s-l225.jpg",
+   "listed": "2026-12-02T13:37:51.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 88.36999999999999,
+   "market_n": 8,
+   "offer_price": 13.73,
+   "platform": "3ds",
+   "time": "2026-12-02T13:43:07+00:00"
+  },
+  {
    "id": "v1|800993479949|0",
    "title": "Mega Xbox One & Xbox 360 Games Job Lot Bundle – 40 Games GTA 5 /Battlefield ECT.",
    "label": "📦 40-game bundle at £1.36/game",
@@ -8342,35 +8372,8 @@
    "offer_price": 58.05,
    "platform": "switch",
    "time": "2026-11-09T12:21:05+00:00"
-  },
-  {
-   "id": "v1|257843458915|0",
-   "title": "WORKING LOW FIRMWARE V11.0 PlayStation 500GB PS4 console CUH-1216A (2nd gen) PAL",
-   "label": "🔥 PS5 console",
-   "verdict": "🟢 BUY",
-   "cost": 95.09,
-   "value": 300,
-   "profit": 157.71,
-   "roi": 1.659,
-   "margin": 0.526,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 37,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £456"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257843458915?hash=item3c08aaf363:g:Nc4AAeSwnT1q8bHR",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WORKING%20LOW%20FIRMWARE%20V11%200%20PlayStation%20500GB%20PS4%20console%20CUH%201216A%20%202nd%20gen%20%20PAL&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Nc4AAeSwnT1q8bHR/s-l225.jpg",
-   "listed": "2026-11-09T11:43:40.000Z",
-   "sell_costs": 47.2,
-   "market_p25": 455.88,
-   "market_n": 19,
-   "offer_price": 75.73,
-   "platform": "ps5",
-   "time": "2026-11-09T11:47:06+00:00"
   }
  ],
- "updated": "2026-12-02T13:35:05+00:00",
- "pushed": "2026-12-02T13:35:05+00:00"
+ "updated": "2026-12-02T13:43:07+00:00",
+ "pushed": "2026-12-02T13:43:07+00:00"
 }
