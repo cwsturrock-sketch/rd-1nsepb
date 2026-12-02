@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|377695816738|0",
+   "title": "Sony PlayStation 4 Home Console Black, HDMI & USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 38.14,
+   "value": 79.14,
+   "profit": 22.07,
+   "roi": 0.579,
+   "margin": 0.279,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 4,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 4 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £79"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377695816738?hash=item57f06ccc22:g:tlIAAeSwjDxrEArl",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/tlIAAeSwjDxrEArl/s-l225.jpg",
+   "listed": "2026-12-02T12:20:29.000Z",
+   "sell_costs": 18.93,
+   "market_p25": 79.14,
+   "market_n": 15,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-12-02T12:25:05+00:00"
+  },
+  {
    "id": "v1|257881980128|0",
    "title": "Pokémon Go Legendary/Mythical Raids x100/READ DESCRIPTION",
    "label": "📦 100-game bundle at £0.40/game",
@@ -8344,35 +8373,8 @@
    "offer_price": 35.51,
    "platform": "ps4",
    "time": "2026-11-08T21:09:06+00:00"
-  },
-  {
-   "id": "v1|287714655733|0",
-   "title": "Mercury Flooring Wash&Clean Teppich, 40 x 60 cm, Rot, Schmutzfangm. ro (Mercury)",
-   "label": "📦 40-game bundle at £0.29/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.78,
-   "value": 160,
-   "profit": 77.34,
-   "roi": 6.565,
-   "margin": 0.483,
-   "condition": "New",
-   "seller_pct": 98.7,
-   "seller_score": 1736934,
-   "flags": [
-    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287714655733?hash=item42fd213df5:g:esMAAeSwthZq8OLL",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Mercury%20Flooring%20Wash%20Clean%20Teppich%20%2040%20x%2060%20cm%20%20Rot%20%20Schmutzfangm%20%20ro%20%20Mercury%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/esMAAeSwthZq8OLL/s-l225.jpg",
-   "listed": "2026-11-08T20:59:50.000Z",
-   "sell_costs": 70.88,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-08T21:03:06+00:00"
   }
  ],
- "updated": "2026-12-02T12:13:05+00:00",
- "pushed": "2026-12-02T12:13:05+00:00"
+ "updated": "2026-12-02T12:25:05+00:00",
+ "pushed": "2026-12-02T12:25:05+00:00"
 }
