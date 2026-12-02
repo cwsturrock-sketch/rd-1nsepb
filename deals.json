@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257881979825|0",
+   "title": "Pokémon Go Legendary/Mythical Raids x50/READ DESCRIPTION",
+   "label": "📦 50-game bundle at £0.43/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.6,
+   "value": 200,
+   "profit": 97.4,
+   "roi": 4.509,
+   "margin": 0.487,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (50 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257881979825?hash=item3c0af6bbb1:g:-J8AAeSwNJJrDzsz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Legendary%20Mythical%20Raids%20x50%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/-J8AAeSwNJJrDzsz/s-l225.jpg",
+   "listed": "2026-12-02T11:13:56.000Z",
+   "sell_costs": 81.0,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-02T11:17:05+00:00"
+  },
+  {
    "id": "v1|257881967496|0",
    "title": "Pokémon Go Legendary/Mythical Raids x20/READ DESCRIPTION",
    "label": "📦 20-game bundle at £0.49/game",
@@ -8344,35 +8371,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-08T21:03:06+00:00"
-  },
-  {
-   "id": "v1|287714650457|0",
-   "title": "Tesa 04671-00058-10 Gewebeklebeband tesa® 04671 Neongelb (L x B) 25m x 38 (tesa)",
-   "label": "📦 38-game bundle at £0.76/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.78,
-   "value": 152,
-   "profit": 54.36,
-   "roi": 1.889,
-   "margin": 0.358,
-   "condition": "New",
-   "seller_pct": 98.7,
-   "seller_score": 1736934,
-   "flags": [
-    "⚠️ Bundle value is a guess (38 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287714650457?hash=item42fd212959:g:5pMAAeSwJSVq8OJ~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Tesa%2004671%2000058%2010%20Gewebeklebeband%20tesa%20%2004671%20Neongelb%20%20L%20x%20B%20%2025m%20x%2038%20%20tesa%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/5pMAAeSwJSVq8OJ~/s-l225.jpg",
-   "listed": "2026-11-08T20:58:35.000Z",
-   "sell_costs": 68.86,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-08T21:03:06+00:00"
   }
  ],
- "updated": "2026-12-02T11:07:05+00:00",
- "pushed": "2026-12-02T11:07:05+00:00"
+ "updated": "2026-12-02T11:17:05+00:00",
+ "pushed": "2026-12-02T11:17:05+00:00"
 }
