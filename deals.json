@@ -1,6 +1,61 @@
 {
  "deals": [
   {
+   "id": "v1|237222871351|0",
+   "title": "The Spectrum Retro ZX 2024 Game Console 48 Games",
+   "label": "📦 48-game bundle at £1.49/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 71.68,
+   "value": 192,
+   "profit": 41.34,
+   "roi": 0.577,
+   "margin": 0.215,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 1278,
+   "flags": [
+    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237222871351?hash=item373b95c137:g:LxAAAeSw66xrEFOx",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20Retro%20ZX%202024%20Game%20Console%2048%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/LxAAAeSw66xrEFOx/s-l225.jpg",
+   "listed": "2026-12-02T17:25:30.000Z",
+   "sell_costs": 78.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 58.05,
+   "platform": "default",
+   "time": "2026-12-02T17:29:05+00:00"
+  },
+  {
+   "id": "v1|920210429066|0",
+   "title": "Nintendo Switch OLED Console Tablet Only - Black - Near Mint Very Good Condition",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 89.99,
+   "value": 156.7,
+   "profit": 37.85,
+   "roi": 0.421,
+   "margin": 0.242,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 3763,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £157"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920210429066?hash=itemd640d0d48a:g:QGsAAeSwEMxrD0zD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20Only%20%20%20Black%20%20%20Near%20Mint%20Very%20Good%20Condition&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/QGsAAeSwEMxrD0zD/s-l225.jpg",
+   "listed": "2026-12-02T17:23:22.000Z",
+   "sell_costs": 28.86,
+   "market_p25": 156.7,
+   "market_n": 18,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-02T17:29:05+00:00"
+  },
+  {
    "id": "v1|168900693215|0",
    "title": "Nintendo Switch HAC-001 32GB 720p HD Wi-Fi USB-C Console Neon Blue/Red Joy-Con",
    "label": "🔥 Nintendo Switch console",
@@ -8318,65 +8373,8 @@
    "offer_price": 35.95,
    "platform": "ps4",
    "time": "2026-11-09T16:45:05+00:00"
-  },
-  {
-   "id": "v1|377633239977|645903158186",
-   "title": "Metroid Fusion/Metroid: Zero Mission",
-   "label": "🔥 Metroid Fusion",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.1,
-   "value": 30,
-   "profit": 10.76,
-   "roi": 0.969,
-   "margin": 0.359,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 60,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 32 current UK listings start at £40"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377633239977?hash=item57ecb1f3a9:g:WycAAeSwMOVq8fU~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/WycAAeSwMOVq8fU~/s-l225.jpg",
-   "listed": "2026-11-09T16:39:32.000Z",
-   "sell_costs": 8.14,
-   "market_p25": 39.800000000000004,
-   "market_n": 32,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-09T16:43:06+00:00"
-  },
-  {
-   "id": "v1|920122208874|0",
-   "title": "Nintendo Switch HAC-001 Console Tablet Black + Red/Blue Joy-Con 32GB Wi-Fi USB-C",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.94,
-   "value": 130,
-   "profit": 51.62,
-   "roi": 0.975,
-   "margin": 0.397,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 15,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 15 reviews)",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £131"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920122208874?hash=itemd63b8eb26a:g:d4UAAeSw8nxq8fQk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Tablet%20Black%20%20%20Red%20Blue%20Joy%20Con%2032GB%20Wi%20Fi%20USB%20C&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/d4UAAeSw8nxq8fQk/s-l225.jpg",
-   "listed": "2026-11-09T16:29:44.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 130.7,
-   "market_n": 18,
-   "offer_price": 42.5,
-   "platform": "switch",
-   "time": "2026-11-09T16:33:06+00:00"
   }
  ],
- "updated": "2026-12-02T17:25:04+00:00",
- "pushed": "2026-12-02T17:25:04+00:00"
+ "updated": "2026-12-02T17:29:05+00:00",
+ "pushed": "2026-12-02T17:29:05+00:00"
 }
