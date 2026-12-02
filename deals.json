@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257881980128|0",
+   "title": "Pokémon Go Legendary/Mythical Raids x100/READ DESCRIPTION",
+   "label": "📦 100-game bundle at £0.40/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 39.82,
+   "value": 400,
+   "profit": 228.58,
+   "roi": 5.74,
+   "margin": 0.571,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257881980128?hash=item3c0af6bce0:g:-J8AAeSwNJJrDzsz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Legendary%20Mythical%20Raids%20x100%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/-J8AAeSwNJJrDzsz/s-l225.jpg",
+   "listed": "2026-12-02T11:14:29.000Z",
+   "sell_costs": 131.6,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-02T11:19:05+00:00"
+  },
+  {
    "id": "v1|257881979825|0",
    "title": "Pokémon Go Legendary/Mythical Raids x50/READ DESCRIPTION",
    "label": "📦 50-game bundle at £0.43/game",
@@ -8344,35 +8371,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-08T21:03:06+00:00"
-  },
-  {
-   "id": "v1|800893808706|0",
-   "title": "Lego - Technic 42137 Formula E Porsche 99X Electric - Construction bl - Q1823z",
-   "label": "📦 99-game bundle at £0.60/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 59.66,
-   "value": 396,
-   "profit": 205.75,
-   "roi": 3.449,
-   "margin": 0.52,
-   "condition": "New",
-   "seller_pct": 99.5,
-   "seller_score": 167347,
-   "flags": [
-    "⚠️ Bundle value is a guess (99 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800893808706?hash=itemba78fdb042:i:800893808706",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Lego%20%20%20Technic%2042137%20Formula%20E%20Porsche%2099X%20Electric%20%20%20Construction%20bl%20%20%20Q1823z&LH_Sold=1&LH_Complete=1",
-   "image": null,
-   "listed": "2026-11-08T20:58:47.000Z",
-   "sell_costs": 130.59,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-08T21:03:06+00:00"
   }
  ],
- "updated": "2026-12-02T11:17:05+00:00",
- "pushed": "2026-12-02T11:17:05+00:00"
+ "updated": "2026-12-02T11:19:05+00:00",
+ "pushed": "2026-12-02T11:19:05+00:00"
 }
