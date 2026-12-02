@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307314462609|0",
+   "title": "Pokemon HeartGold (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon HeartGold",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.99,
+   "value": 59.49999999999999,
+   "profit": 25.59,
+   "roi": 1.164,
+   "margin": 0.43,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 121,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £89"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307314462609?hash=item478d5e8f91:g:mK4AAeSwUD9qSB-H",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20HeartGold%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mK4AAeSwUD9qSB-H/s-l225.jpg",
+   "listed": "2026-12-02T15:40:59.000Z",
+   "sell_costs": 11.92,
+   "market_p25": 88.97999999999999,
+   "market_n": 16,
+   "offer_price": 18.69,
+   "platform": "ds",
+   "time": "2026-12-02T15:45:07+00:00"
+  },
+  {
    "id": "v1|800993864537|0",
    "title": "SEGA Mega Drive Ultimate Portable Handheld White/Black 80 Games, Jack",
    "label": "📦 80-game bundle at £1.35/game",
@@ -8345,35 +8374,8 @@
    "offer_price": 5.94,
    "platform": "gameboy",
    "time": "2026-11-09T15:29:06+00:00"
-  },
-  {
-   "id": "v1|307274422626|0",
-   "title": "Joblot of Xbox 360, PS2 and Wii games - scratched disc's x 27",
-   "label": "📦 27-game bundle at £0.79/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.36,
-   "value": 108,
-   "profit": 28.92,
-   "roi": 1.354,
-   "margin": 0.268,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 3806,
-   "flags": [
-    "⚠️ Bundle value is a guess (27 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307274422626?hash=item478afb9962:g:J1IAAeSw5Gxq8dBa",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Joblot%20of%20Xbox%20360%20%20PS2%20and%20Wii%20games%20%20%20scratched%20disc%20s%20x%2027&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/J1IAAeSw5Gxq8dBa/s-l225.jpg",
-   "listed": "2026-11-09T14:04:31.000Z",
-   "sell_costs": 57.72,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "wii",
-   "time": "2026-11-09T14:09:05+00:00"
   }
  ],
- "updated": "2026-12-02T15:35:05+00:00",
- "pushed": "2026-12-02T15:35:05+00:00"
+ "updated": "2026-12-02T15:45:07+00:00",
+ "pushed": "2026-12-02T15:45:07+00:00"
 }
