@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|800993864537|0",
+   "title": "SEGA Mega Drive Ultimate Portable Handheld White/Black 80 Games, Jack",
+   "label": "📦 80-game bundle at £1.35/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 108.08,
+   "value": 480,
+   "profit": 240.08,
+   "roi": 2.221,
+   "margin": 0.5,
+   "condition": "Used",
+   "seller_pct": 95.8,
+   "seller_score": 415,
+   "flags": [
+    "⚠️ Seller trust low (95.8% · 415 reviews)",
+    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/800993864537?hash=itemba7ef46b59:g:G50AAeSwC4FrEDlK",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Mega%20Drive%20Ultimate%20Portable%20Handheld%20White%20Black%2080%20Games%20%20Jack&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/G50AAeSwC4FrEDlK/s-l225.jpg",
+   "listed": "2026-12-02T15:29:46.000Z",
+   "sell_costs": 131.84,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 89.0,
+   "platform": "megadrive",
+   "time": "2026-12-02T15:35:05+00:00"
+  },
+  {
    "id": "v1|800993825479|0",
    "title": "Nintendo Game & Watch: Super Mario Bros (Nintendo Switch) Handheld Console New",
    "label": "🔥 Nintendo Switch console",
@@ -8344,35 +8372,8 @@
    "offer_price": null,
    "platform": "wii",
    "time": "2026-11-09T14:09:05+00:00"
-  },
-  {
-   "id": "v1|137915973615|0",
-   "title": "Nintendo Switch 32GB Black V2 - Console Only - Won't Dock",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 55.42,
-   "value": 130,
-   "profit": 49.14,
-   "roi": 0.887,
-   "margin": 0.378,
-   "condition": "Used",
-   "seller_pct": 99.2,
-   "seller_score": 470,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £131"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137915973615?hash=item201c6ebfef:g:JmAAAeSwI2NqTNZ8",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Black%20V2%20%20%20Console%20Only%20%20%20Won%20t%20Dock&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/JmAAAeSwI2NqTNZ8/s-l225.jpg",
-   "listed": "2026-11-09T13:20:57.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 130.7,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-09T13:25:06+00:00"
   }
  ],
- "updated": "2026-12-02T15:25:05+00:00",
- "pushed": "2026-12-02T15:25:05+00:00"
+ "updated": "2026-12-02T15:35:05+00:00",
+ "pushed": "2026-12-02T15:35:05+00:00"
 }
