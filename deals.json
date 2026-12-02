@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960265811466|0",
+   "title": "PS4 FIFA 14-19-20-21 GAMES  Bundle top TOP SELLER FREE FAST DELIVERY TOP 5*",
+   "label": "📦 21-game bundle at £0.90/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 18.99,
+   "value": 84,
+   "profit": 13.36,
+   "roi": 0.703,
+   "margin": 0.159,
+   "condition": "Very Good",
+   "seller_pct": 99.3,
+   "seller_score": 435,
+   "flags": [
+    "⚠️ Bundle value is a guess (21 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960265811466?hash=itemdf944d760a:g:TEgAAeSwXtdq7u~R",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS4%20FIFA%2014%2019%2020%2021%20GAMES%20%20Bundle%20top%20TOP%20SELLER%20FREE%20FAST%20DELIVERY%20TOP%205%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/TEgAAeSwXtdq7u~R/s-l225.jpg",
+   "listed": "2026-12-02T19:04:23.000Z",
+   "sell_costs": 51.65,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 16.14,
+   "platform": "ps4",
+   "time": "2026-12-02T19:09:05+00:00"
+  },
+  {
    "id": "v1|860197777361|0",
    "title": "Nintendo Gamecube Bundle - 60 Games Preinstalled. Wii System",
    "label": "📦 60-game bundle at £1.33/game",
@@ -8346,35 +8373,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-09T17:57:07+00:00"
-  },
-  {
-   "id": "v1|287716707941|0",
-   "title": "Job Lot x 27 Games PS3 Xbox 360 Wii PC - Mass Effect WWE 12 Plants vs Zombies",
-   "label": "📦 27-game bundle at £1.22/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 32.99,
-   "value": 108,
-   "profit": 17.29,
-   "roi": 0.524,
-   "margin": 0.16,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 2364,
-   "flags": [
-    "⚠️ Bundle value is a guess (27 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287716707941?hash=item42fd408e65:g:zwgAAeSwnvxq8fK0",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Job%20Lot%20x%2027%20Games%20PS3%20Xbox%20360%20Wii%20PC%20%20%20Mass%20Effect%20WWE%2012%20Plants%20vs%20Zombies&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zwgAAeSwnvxq8fK0/s-l225.jpg",
-   "listed": "2026-11-09T16:44:58.000Z",
-   "sell_costs": 57.72,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 28.04,
-   "platform": "wii",
-   "time": "2026-11-09T16:49:06+00:00"
   }
  ],
- "updated": "2026-12-02T19:05:06+00:00",
- "pushed": "2026-12-02T19:05:06+00:00"
+ "updated": "2026-12-02T19:09:05+00:00",
+ "pushed": "2026-12-02T19:09:05+00:00"
 }
