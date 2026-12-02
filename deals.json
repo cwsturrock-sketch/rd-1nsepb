@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336926138027|0",
+   "title": "Nintendo Switch Console DAMAGED BUT WORKING",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 53.38,
+   "value": 114.99,
+   "profit": 38.09,
+   "roi": 0.714,
+   "margin": 0.331,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 36,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £115"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336926138027?hash=item4e725cdeab:g:X9sAAeSwVmJrECJL",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20DAMAGED%20BUT%20WORKING&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/X9sAAeSwVmJrECJL/s-l225.jpg",
+   "listed": "2026-12-02T14:04:50.000Z",
+   "sell_costs": 23.52,
+   "market_p25": 114.99,
+   "market_n": 23,
+   "offer_price": 42.5,
+   "platform": "switch",
+   "time": "2026-12-02T14:09:06+00:00"
+  },
+  {
    "id": "v1|820426268031|0",
    "title": "Modding SONY PSP and Nintendo 3DS, Does Not Include Console, (professionally)",
    "label": "🔥 Nintendo 3DS console",
@@ -8344,36 +8371,8 @@
    "offer_price": 2.81,
    "platform": "xbox",
    "time": "2026-11-09T13:01:04+00:00"
-  },
-  {
-   "id": "v1|257843507279|0",
-   "title": "Nintendo Switch Console Neon Blue/Neon Red Joy-Con",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.3,
-   "value": 130,
-   "profit": 36.26,
-   "roi": 0.531,
-   "margin": 0.279,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 246,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £131"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257843507279?hash=item3c08abb04f:g:8DkAAeSwydhq8bkq",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Neon%20Blue%20Neon%20Red%20Joy%20Con&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8DkAAeSwydhq8bkq/s-l225.jpg",
-   "listed": "2026-11-09T12:16:22.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 130.7,
-   "market_n": 18,
-   "offer_price": 58.05,
-   "platform": "switch",
-   "time": "2026-11-09T12:21:05+00:00"
   }
  ],
- "updated": "2026-12-02T14:07:05+00:00",
- "pushed": "2026-12-02T14:07:05+00:00"
+ "updated": "2026-12-02T14:09:06+00:00",
+ "pushed": "2026-12-02T14:09:06+00:00"
 }
