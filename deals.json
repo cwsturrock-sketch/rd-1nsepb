@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|860197777361|0",
+   "title": "Nintendo Gamecube Bundle - 60 Games Preinstalled. Wii System",
+   "label": "📦 60-game bundle at £1.33/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 80.0,
+   "value": 360,
+   "profit": 173.52,
+   "roi": 2.169,
+   "margin": 0.482,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 95,
+   "flags": [
+    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860197777361?hash=itemc847c86fd1:g:93cAAeSwCm5rEGmK",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gamecube%20Bundle%20%20%2060%20Games%20Preinstalled%20%20Wii%20System&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/93cAAeSwCm5rEGmK/s-l225.jpg",
+   "listed": "2026-12-02T19:00:26.000Z",
+   "sell_costs": 106.48,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "gamecube",
+   "time": "2026-12-02T19:05:06+00:00"
+  },
+  {
    "id": "v1|237222871351|0",
    "title": "The Spectrum Retro ZX 2024 Game Console 48 Games",
    "label": "📦 48-game bundle at £1.49/game",
@@ -8346,35 +8373,8 @@
    "offer_price": 28.04,
    "platform": "wii",
    "time": "2026-11-09T16:49:06+00:00"
-  },
-  {
-   "id": "v1|117512762464|0",
-   "title": "Sony PlayStation 4 Slim Black Console",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 47.51,
-   "value": 86.97999999999999,
-   "profit": 19.54,
-   "roi": 0.411,
-   "margin": 0.225,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 154,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £87"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117512762464?hash=item1b5c4e7460:g:V1gAAeSwJM1q8fcA",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Black%20Console&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/V1gAAeSwJM1q8fcA/s-l225.jpg",
-   "listed": "2026-11-09T16:40:19.000Z",
-   "sell_costs": 19.93,
-   "market_p25": 86.97999999999999,
-   "market_n": 15,
-   "offer_price": 35.95,
-   "platform": "ps4",
-   "time": "2026-11-09T16:45:05+00:00"
   }
  ],
- "updated": "2026-12-02T18:59:04+00:00",
- "pushed": "2026-12-02T18:59:04+00:00"
+ "updated": "2026-12-02T19:05:06+00:00",
+ "pushed": "2026-12-02T19:05:06+00:00"
 }
