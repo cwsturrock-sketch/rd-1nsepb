@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307313799031|0",
+   "title": "Sony PlayStation 4 Home Console - Black, HDMI & USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 39.71,
+   "value": 79.14,
+   "profit": 20.5,
+   "roi": 0.516,
+   "margin": 0.259,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 86,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £79"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307313799031?hash=item478d546f77:g:S98AAeSwckNrD-Vj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20%20%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/S98AAeSwckNrD-Vj/s-l225.jpg",
+   "listed": "2026-12-02T09:31:49.000Z",
+   "sell_costs": 18.93,
+   "market_p25": 79.14,
+   "market_n": 15,
+   "offer_price": 29.32,
+   "platform": "ps4",
+   "time": "2026-12-02T09:37:06+00:00"
+  },
+  {
    "id": "v1|880169602443|0",
    "title": "Nintendo Switch Lite Grey Handheld Console 32GB 720p HD 2019 HDH-001",
    "label": "Nintendo Switch Lite",
@@ -8343,35 +8372,8 @@
    "offer_price": 32.86,
    "platform": "default",
    "time": "2026-11-08T19:23:05+00:00"
-  },
-  {
-   "id": "v1|840107970264|0",
-   "title": "Nintendo Switch Console HAC-001 with Pink and Green Joy-Cons",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.3,
-   "value": 123.46,
-   "profit": 30.56,
-   "roi": 0.447,
-   "margin": 0.248,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 298,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £123"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840107970264?hash=itemc39a564ed8:g:AE4AAeSwsUlq8Lbo",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20HAC%20001%20with%20Pink%20and%20Green%20Joy%20Cons&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/AE4AAeSwsUlq8Lbo/s-l225.jpg",
-   "listed": "2026-11-08T17:58:13.000Z",
-   "sell_costs": 24.6,
-   "market_p25": 123.46,
-   "market_n": 21,
-   "offer_price": 58.05,
-   "platform": "switch",
-   "time": "2026-11-08T18:01:05+00:00"
   }
  ],
- "updated": "2026-12-02T09:29:04+00:00",
- "pushed": "2026-12-02T09:29:04+00:00"
+ "updated": "2026-12-02T09:37:06+00:00",
+ "pushed": "2026-12-02T09:37:06+00:00"
 }
