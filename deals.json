@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257882135135|0",
+   "title": "Pokémon Go Raid Dynamax/Gigantamax Raids x20/READ DESCRIPTION",
+   "label": "📦 20-game bundle at £1.08/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.6,
+   "value": 80,
+   "profit": 7.76,
+   "roi": 0.359,
+   "margin": 0.097,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 2203,
+   "flags": [
+    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257882135135?hash=item3c0af91a5f:g:ynwAAeSwdHFrEBm7",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Raid%20Dynamax%20Gigantamax%20Raids%20x20%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ynwAAeSwdHFrEBm7/s-l225.jpg",
+   "listed": "2026-12-02T13:15:15.000Z",
+   "sell_costs": 50.64,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-02T13:19:11+00:00"
+  },
+  {
    "id": "v1|377695816738|0",
    "title": "Sony PlayStation 4 Home Console Black, HDMI & USB-A Connectivity",
    "label": "🔥 PS4 console",
@@ -8345,36 +8372,8 @@
    "offer_price": 16.46,
    "platform": "psp",
    "time": "2026-11-08T21:29:06+00:00"
-  },
-  {
-   "id": "v1|860125730068|0",
-   "title": "Sony PlayStation 4 Slim Home Console Black USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 46.99,
-   "value": 88.83999999999999,
-   "profit": 21.68,
-   "roi": 0.461,
-   "margin": 0.244,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1235,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860125730068?hash=itemc8437d1514:g:Iv4AAeSwnvxq8OPa",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20Black%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Iv4AAeSwnvxq8OPa/s-l225.jpg",
-   "listed": "2026-11-08T21:05:31.000Z",
-   "sell_costs": 20.17,
-   "market_p25": 88.83999999999999,
-   "market_n": 14,
-   "offer_price": 35.51,
-   "platform": "ps4",
-   "time": "2026-11-08T21:09:06+00:00"
   }
  ],
- "updated": "2026-12-02T13:10:29+00:00",
- "pushed": "2026-12-02T13:10:29+00:00"
+ "updated": "2026-12-02T13:19:11+00:00",
+ "pushed": "2026-12-02T13:19:11+00:00"
 }
