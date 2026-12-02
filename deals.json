@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|128229927397|0",
+   "title": "Nintendo Switch OLED Model HEG-001 Handheld Console - 64GB - White",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 53.6,
+   "value": 156.7,
+   "profit": 74.24,
+   "roi": 1.385,
+   "margin": 0.474,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 199,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £157"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128229927397?hash=item1ddb1969e5:g:Tt4AAeSwhDZrEIc2",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20HEG%20001%20Handheld%20Console%20%20%2064GB%20%20%20White&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Tt4AAeSwhDZrEIc2/s-l225.jpg",
+   "listed": "2026-12-02T21:04:00.000Z",
+   "sell_costs": 28.86,
+   "market_p25": 156.7,
+   "market_n": 18,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-02T21:11:49+00:00"
+  },
+  {
    "id": "v1|960265811466|0",
    "title": "PS4 FIFA 14-19-20-21 GAMES  Bundle top TOP SELLER FREE FAST DELIVERY TOP 5*",
    "label": "📦 21-game bundle at £0.90/game",
@@ -8345,36 +8374,8 @@
    "offer_price": 42.49,
    "platform": "switch",
    "time": "2026-11-09T18:01:05+00:00"
-  },
-  {
-   "id": "v1|960175349049|0",
-   "title": "Nintendo Switch Console Black with Red/Blue Joy-Con & Extra joy con green spla",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.65,
-   "value": 130,
-   "profit": 35.91,
-   "roi": 0.523,
-   "margin": 0.276,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 381,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £150"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960175349049?hash=itemdf8ee91d39:g:H2gAAeSwTmRq5yWz",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Black%20with%20Red%20Blue%20Joy%20Con%20%20%20Extra%20joy%20con%20green%20spla&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/H2gAAeSwTmRq5yWz/s-l225.jpg",
-   "listed": "2026-11-09T17:53:20.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 149.95,
-   "market_n": 22,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-09T17:57:07+00:00"
   }
  ],
- "updated": "2026-12-02T20:55:04+00:00",
- "pushed": "2026-12-02T20:55:04+00:00"
+ "updated": "2026-12-02T21:11:49+00:00",
+ "pushed": "2026-12-02T21:11:49+00:00"
 }
