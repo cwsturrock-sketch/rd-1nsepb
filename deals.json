@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|366857478091|0",
+   "title": "Ultra MEGA XTRA Party Challenge SWITCH 100 Games CARTRIDGE VERSION NEW SEALED",
+   "label": "📦 100-game bundle at £0.20/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.99,
+   "value": 400,
+   "profit": 248.41,
+   "roi": 12.427,
+   "margin": 0.621,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 17441,
+   "flags": [
+    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366857478091?hash=item556a68dfcb:g:gzUAAeSw~cRrEc4K",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Ultra%20MEGA%20XTRA%20Party%20Challenge%20SWITCH%20100%20Games%20CARTRIDGE%20VERSION%20NEW%20SEALED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gzUAAeSw~cRrEc4K/s-l225.jpg",
+   "listed": "2026-12-03T20:17:57.000Z",
+   "sell_costs": 131.6,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-03T20:21:05+00:00"
+  },
+  {
    "id": "v1|407408693141|0",
    "title": "Nintendo Switch 1 Console ",
    "label": "🔥 Nintendo Switch console",
@@ -8356,36 +8383,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-12T11:59:06+00:00"
-  },
-  {
-   "id": "v1|257848924599|0",
-   "title": "Nintendo Switch lite",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.99,
-   "value": 76.46,
-   "profit": 17.88,
-   "roi": 0.447,
-   "margin": 0.234,
-   "condition": "For parts or not working",
-   "seller_pct": 99.8,
-   "seller_score": 7909,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 32 current UK listings start at £76"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257848924599?hash=item3c08fe59b7:g:sPkAAeSw9LZq9afw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20lite&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/sPkAAeSw9LZq9afw/s-l225.jpg",
-   "listed": "2026-11-12T11:50:02.000Z",
-   "sell_costs": 18.59,
-   "market_p25": 76.46,
-   "market_n": 32,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-12T11:53:07+00:00"
   }
  ],
- "updated": "2026-12-03T20:09:06+00:00",
- "pushed": "2026-12-03T20:09:06+00:00"
+ "updated": "2026-12-03T20:21:05+00:00",
+ "pushed": "2026-12-03T20:21:05+00:00"
 }
