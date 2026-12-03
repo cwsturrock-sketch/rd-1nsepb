@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|287776504121|0",
+   "title": "Sony PS Vita PCH-1003 Handheld Console Black Wi-Fi for PlayStation Vita",
+   "label": "🔥 PS Vita console",
+   "verdict": "🟢 BUY",
+   "cost": 27.94,
+   "value": 103.36999999999999,
+   "profit": 53.4,
+   "roi": 1.911,
+   "margin": 0.517,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 154,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287776504121?hash=item4300d0f939:g:OZ4AAeSw40drEU0R",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS%20Vita%20PCH%201003%20Handheld%20Console%20Black%20Wi%20Fi%20for%20PlayStation%20Vita&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OZ4AAeSw40drEU0R/s-l225.jpg",
+   "listed": "2026-12-03T11:06:30.000Z",
+   "sell_costs": 22.03,
+   "market_p25": 103.36999999999999,
+   "market_n": 13,
+   "offer_price": 21.25,
+   "platform": "vita",
+   "time": "2026-12-03T11:11:06+00:00"
+  },
+  {
    "id": "v1|287776479035|0",
    "title": "Nintendo Pokémon HeartGold Version Nintendo DS",
    "label": "🔥 Pokemon HeartGold",
@@ -8354,36 +8382,8 @@
    "platform": "ds",
    "source": "sweep",
    "time": "2026-11-10T16:29:58+00:00"
-  },
-  {
-   "id": "v1|198784083301|0",
-   "title": "Sony PlayStation 4 PS4 Home Console, Black, HDMI Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 34.51,
-   "value": 86.97999999999999,
-   "profit": 32.54,
-   "roi": 0.943,
-   "margin": 0.374,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 23,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £87"
-   ],
-   "url": "https://www.ebay.co.uk/itm/198784083301?hash=item2e48746565:g:oeAAAeSwamJq8j~b",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Home%20Console%20%20Black%20%20HDMI%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/oeAAAeSwamJq8j~b/s-l225.jpg",
-   "listed": "2026-11-09T21:49:54.000Z",
-   "sell_costs": 19.93,
-   "market_p25": 86.97999999999999,
-   "market_n": 15,
-   "offer_price": 24.91,
-   "platform": "ps4",
-   "time": "2026-11-09T21:53:05+00:00"
   }
  ],
- "updated": "2026-12-03T11:05:04+00:00",
- "pushed": "2026-12-03T11:05:04+00:00"
+ "updated": "2026-12-03T11:11:06+00:00",
+ "pushed": "2026-12-03T11:11:06+00:00"
 }
