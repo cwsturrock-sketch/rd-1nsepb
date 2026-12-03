@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147712571112|0",
+   "title": "Nintendo Mario Party N64 Game Pak Cartridge PAL 1999 Party & Compilation",
+   "label": "🔥 Mario Party (N64)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 22.83,
+   "value": 42.3,
+   "profit": 9.76,
+   "roi": 0.427,
+   "margin": 0.231,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 192,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 30 current UK listings start at £42"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147712571112?hash=item22645af6e8:g:T8sAAeSwAQ5rEaPL",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Mario%20Party%20N64%20Game%20Pak%20Cartridge%20PAL%201999%20Party%20%20%20Compilation&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/T8sAAeSwAQ5rEaPL/s-l225.jpg",
+   "listed": "2026-12-03T17:16:21.000Z",
+   "sell_costs": 9.71,
+   "market_p25": 42.3,
+   "market_n": 30,
+   "offer_price": 16.91,
+   "platform": "n64",
+   "time": "2026-12-03T17:21:06+00:00"
+  },
+  {
    "id": "v1|267862379116|0",
    "title": "Nintendo Switch HAC-001 Black Handheld Console 32GB 720p Wi-Fi USB-C 2017",
    "label": "🔥 Nintendo Switch console",
@@ -8360,36 +8387,8 @@
    "offer_price": 17.0,
    "platform": "gameboy",
    "time": "2026-11-11T14:49:06+00:00"
-  },
-  {
-   "id": "v1|227609568444|0",
-   "title": "Sony PSP Handheld Console PSP-1003/PSP-3003 Black Wi-Fi Headphone Jack",
-   "label": "🔥 PSP console",
-   "verdict": "🟢 BUY",
-   "cost": 18.85,
-   "value": 50,
-   "profit": 15.95,
-   "roi": 0.846,
-   "margin": 0.319,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 1787,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £50"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227609568444?hash=item34fe9664bc:g:QOoAAeSwBXNq9HE6",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%20Handheld%20Console%20PSP%201003%20PSP%203003%20Black%20Wi%20Fi%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/QOoAAeSwBXNq9HE6/s-l225.jpg",
-   "listed": "2026-11-11T13:50:31.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 50.44,
-   "market_n": 11,
-   "offer_price": 13.73,
-   "platform": "psp",
-   "time": "2026-11-11T13:55:07+00:00"
   }
  ],
- "updated": "2026-12-03T17:15:47+00:00",
- "pushed": "2026-12-03T17:15:47+00:00"
+ "updated": "2026-12-03T17:21:06+00:00",
+ "pushed": "2026-12-03T17:21:06+00:00"
 }
