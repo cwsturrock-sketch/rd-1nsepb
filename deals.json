@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|198785771582|497684672380",
+   "title": "Metroid Fusion/Metroid: Zero Mission",
+   "label": "Metroid Zero Mission",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.0,
+   "value": 29.4,
+   "profit": 10.34,
+   "roi": 0.94,
+   "margin": 0.352,
+   "condition": "New",
+   "seller_pct": 97.3,
+   "seller_score": 270,
+   "flags": [
+    "⚠️ Seller trust low (97.3% · 270 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £29"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198785771582?_skw=Metroid+Zero+Mission&hash=item2e488e283e:g:IGIAAeSw-hpq8zzX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/IGIAAeSw-hpq8zzX/s-l225.jpg",
+   "listed": "2026-11-10T15:56:23.000Z",
+   "sell_costs": 8.06,
+   "market_p25": 29.4,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-03T13:13:46+00:00"
+  },
+  {
    "id": "v1|307316307604|0",
    "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon SoulSilver",
@@ -8355,35 +8386,8 @@
    "offer_price": 4.62,
    "platform": "ds",
    "time": "2026-11-10T20:03:06+00:00"
-  },
-  {
-   "id": "v1|820339556633|0",
-   "title": "AtGames Sega Mega Drive Classic Game Console Boxed 81 Games Built-In Tested",
-   "label": "📦 81-game bundle at £0.66/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 53.71,
-   "value": 486,
-   "profit": 299.18,
-   "roi": 5.57,
-   "margin": 0.616,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 697,
-   "flags": [
-    "⚠️ Bundle value is a guess (81 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820339556633?hash=itembf000c4119:g:T4oAAeSww~1q8yh2",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Game%20Console%20Boxed%2081%20Games%20Built%20In%20Tested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/T4oAAeSww~1q8yh2/s-l225.jpg",
-   "listed": "2026-11-10T19:26:47.000Z",
-   "sell_costs": 133.11,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "megadrive",
-   "time": "2026-11-10T19:31:05+00:00"
   }
  ],
- "updated": "2026-12-03T12:59:06+00:00",
- "pushed": "2026-12-03T12:59:06+00:00"
+ "updated": "2026-12-03T13:13:46+00:00",
+ "pushed": "2026-12-03T13:13:46+00:00"
 }
