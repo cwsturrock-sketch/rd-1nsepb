@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|407408693141|0",
+   "title": "Nintendo Switch 1 Console ",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 73.4,
+   "value": 127.53999999999999,
+   "profit": 29.01,
+   "roi": 0.395,
+   "margin": 0.227,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 183,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £128"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407408693141?hash=item5edb734f95:g:hGgAAeSwjzFrEciA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%201%20Console%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/hGgAAeSwjzFrEciA/s-l225.jpg",
+   "listed": "2026-12-03T19:53:11.000Z",
+   "sell_costs": 25.13,
+   "market_p25": 127.53999999999999,
+   "market_n": 22,
+   "offer_price": 58.94,
+   "platform": "switch",
+   "time": "2026-12-03T19:57:06+00:00"
+  },
+  {
    "id": "v1|336927895076|0",
    "title": "Nintendo Switch HAC-001 Console Tablet with Neon Red/Blue Joy-Con",
    "label": "🔥 Nintendo Switch console",
@@ -8357,35 +8384,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-12T11:53:07+00:00"
-  },
-  {
-   "id": "v1|227610795301|0",
-   "title": "AtGames Sega Mega Drive Classic Game Console -80 Games Built-In & Cartridge Slot",
-   "label": "📦 80-game bundle at £0.35/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.09,
-   "value": 480,
-   "profit": 320.07,
-   "roi": 11.394,
-   "margin": 0.667,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3893,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227610795301?hash=item34fea91d25:g:Wt4AAeSw5OJq9XtJ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Game%20Console%20%2080%20Games%20Built%20In%20%20%20Cartridge%20Slot&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Wt4AAeSw5OJq9XtJ/s-l225.jpg",
-   "listed": "2026-11-12T09:15:25.000Z",
-   "sell_costs": 131.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "megadrive",
-   "time": "2026-11-12T09:37:51+00:00"
   }
  ],
- "updated": "2026-12-03T19:49:05+00:00",
- "pushed": "2026-12-03T19:49:05+00:00"
+ "updated": "2026-12-03T19:57:06+00:00",
+ "pushed": "2026-12-03T19:57:06+00:00"
 }
