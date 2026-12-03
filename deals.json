@@ -1,6 +1,64 @@
 {
  "deals": [
   {
+   "id": "v1|840187776186|0",
+   "title": "Pokemon Silver Version Gameboy Color GBC Cartridge Only",
+   "label": "🔥 Pokemon Gold / Silver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.99,
+   "value": 28.0,
+   "profit": 8.13,
+   "roi": 0.678,
+   "margin": 0.29,
+   "condition": "New",
+   "seller_pct": 95.4,
+   "seller_score": 274,
+   "flags": [
+    "⚠️ Seller trust low (95.4% · 274 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840187776186?hash=itemc39f180cba:g:mGoAAeSwBj9rESIY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Silver%20Version%20Gameboy%20Color%20GBC%20Cartridge%20Only&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mGoAAeSwBj9rESIY/s-l225.jpg",
+   "listed": "2026-12-03T08:03:42.000Z",
+   "sell_costs": 7.88,
+   "market_p25": null,
+   "market_n": 4,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-03T09:11:51+00:00"
+  },
+  {
+   "id": "v1|117555041477|0",
+   "title": "AtGames Sega Mega Drive Flashback Console HDMI 720p 2 Wireless Pads 85 Games",
+   "label": "📦 85-game bundle at £0.80/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 68.3,
+   "value": 510,
+   "profit": 303.52,
+   "roi": 4.444,
+   "margin": 0.595,
+   "condition": "Used",
+   "seller_pct": 99.2,
+   "seller_score": 2136,
+   "flags": [
+    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/117555041477?hash=item1b5ed394c5:g:mTEAAeSwxxhrESGN",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Flashback%20Console%20HDMI%20720p%202%20Wireless%20Pads%2085%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mTEAAeSwxxhrESGN/s-l225.jpg",
+   "listed": "2026-12-03T08:05:39.000Z",
+   "sell_costs": 138.18,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-12-03T09:11:51+00:00"
+  },
+  {
    "id": "v1|237223383714|0",
    "title": "60x Pet Eggs Adopt Me!",
    "label": "📦 60-game bundle at £0.03/game",
@@ -8322,62 +8380,8 @@
    "offer_price": null,
    "platform": "ps5",
    "time": "2026-11-09T21:39:06+00:00"
-  },
-  {
-   "id": "v1|840111882871|0",
-   "title": "Wii Carnival Funfair Games - Over 25 Games. Unused.",
-   "label": "📦 25-game bundle at £0.25/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 6.2,
-   "value": 100,
-   "profit": 38.1,
-   "roi": 6.145,
-   "margin": 0.381,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 115,
-   "flags": [
-    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840111882871?hash=itemc39a920277:g:r8AAAeSwHD5q8jDH",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Wii%20Carnival%20Funfair%20Games%20%20%20Over%2025%20Games%20%20Unused%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/r8AAAeSwHD5q8jDH/s-l225.jpg",
-   "listed": "2026-11-09T20:46:48.000Z",
-   "sell_costs": 55.7,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 2.98,
-   "platform": "wii",
-   "time": "2026-11-09T20:51:05+00:00"
-  },
-  {
-   "id": "v1|198783978722|0",
-   "title": "Roblox Virtual Pet In-Game Item/Resource Icon x48 Blue - PC - Unbranded",
-   "label": "📦 48-game bundle at £0.25/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.93,
-   "value": 192,
-   "profit": 101.09,
-   "roi": 8.474,
-   "margin": 0.527,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 21,
-   "flags": [
-    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/198783978722?hash=item2e4872cce2:g:fxcAAeSwAxRq8izk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Roblox%20Virtual%20Pet%20In%20Game%20Item%20Resource%20Icon%20x48%20Blue%20%20%20PC%20%20%20Unbranded&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/fxcAAeSwAxRq8izk/s-l225.jpg",
-   "listed": "2026-11-09T20:32:00.000Z",
-   "sell_costs": 78.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 7.64,
-   "platform": "default",
-   "time": "2026-11-09T20:37:06+00:00"
   }
  ],
- "updated": "2026-12-02T22:35:05+00:00",
- "pushed": "2026-12-02T22:35:05+00:00"
+ "updated": "2026-12-03T09:11:51+00:00",
+ "pushed": "2026-12-03T09:11:51+00:00"
 }
