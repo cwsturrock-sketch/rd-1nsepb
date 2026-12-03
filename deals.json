@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307316307604|0",
+   "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.99,
+   "value": 59.49999999999999,
+   "profit": 25.59,
+   "roi": 1.164,
+   "margin": 0.43,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 125,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £85"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307316307604?hash=item478d7ab694:g:qd0AAeSw5YJqSWGm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/qd0AAeSw5YJqSWGm/s-l225.jpg",
+   "listed": "2026-12-03T12:54:12.000Z",
+   "sell_costs": 11.92,
+   "market_p25": 84.99,
+   "market_n": 24,
+   "offer_price": 18.69,
+   "platform": "ds",
+   "time": "2026-12-03T12:59:06+00:00"
+  },
+  {
    "id": "v1|137983406926|0",
    "title": "FIFA 23 Legacy Edition & EA Sports FC 24 games",
    "label": "📦 24-game bundle at £0.66/game",
@@ -8353,35 +8382,8 @@
    "offer_price": null,
    "platform": "megadrive",
    "time": "2026-11-10T19:31:05+00:00"
-  },
-  {
-   "id": "v1|960178242583|0",
-   "title": "Sony PSP 1003 Series Handheld Game Console - Black - Doesn't Turn On ",
-   "label": "🔥 PSP console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 25.64,
-   "value": 50,
-   "profit": 9.16,
-   "roi": 0.357,
-   "margin": 0.183,
-   "condition": "For parts or not working",
-   "seller_pct": 99.8,
-   "seller_score": 1179,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £50"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960178242583?hash=itemdf8f154417:g:jJ4AAeSwZlxq8vdC",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%201003%20Series%20Handheld%20Game%20Console%20%20%20Black%20%20%20Doesn%20t%20Turn%20On%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/jJ4AAeSwZlxq8vdC/s-l225.jpg",
-   "listed": "2026-11-10T19:00:01.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 50.44,
-   "market_n": 9,
-   "offer_price": null,
-   "platform": "psp",
-   "time": "2026-11-10T19:01:10+00:00"
   }
  ],
- "updated": "2026-12-03T12:49:05+00:00",
- "pushed": "2026-12-03T12:49:05+00:00"
+ "updated": "2026-12-03T12:59:06+00:00",
+ "pushed": "2026-12-03T12:59:06+00:00"
 }
