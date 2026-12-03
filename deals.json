@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|267862379116|0",
+   "title": "Nintendo Switch HAC-001 Black Handheld Console 32GB 720p Wi-Fi USB-C 2017",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 52.96,
+   "value": 129.99,
+   "profit": 51.59,
+   "roi": 0.974,
+   "margin": 0.397,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2089,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267862379116?hash=item3e5dd78a6c:g:bn0AAeSwrK1rEYf4",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Black%20Handheld%20Console%2032GB%20720p%20Wi%20Fi%20USB%20C%202017&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/bn0AAeSwrK1rEYf4/s-l225.jpg",
+   "listed": "2026-12-03T15:21:08.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 25,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-03T15:25:05+00:00"
+  },
+  {
    "id": "v1|168902503519|0",
    "title": "Nintendo Switch Console Tablet Only - Black",
    "label": "🔥 Nintendo Switch console",
@@ -8361,36 +8388,8 @@
    "offer_price": 13.73,
    "platform": "psp",
    "time": "2026-11-11T13:55:07+00:00"
-  },
-  {
-   "id": "v1|287721434386|0",
-   "title": "Sony PSP-1003 PlayStation Portable Black Handheld System Console",
-   "label": "🔥 PSP console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 24.99,
-   "value": 50,
-   "profit": 9.81,
-   "roi": 0.393,
-   "margin": 0.196,
-   "condition": "For parts or not working",
-   "seller_pct": 99.8,
-   "seller_score": 17587,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £50"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287721434386?hash=item42fd88ad12:g:kx4AAeSwzHBq9GXj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%201003%20PlayStation%20Portable%20Black%20Handheld%20System%20Console&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/kx4AAeSwzHBq9GXj/s-l225.jpg",
-   "listed": "2026-11-11T12:58:30.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 50.44,
-   "market_n": 11,
-   "offer_price": null,
-   "platform": "psp",
-   "time": "2026-11-11T13:03:06+00:00"
   }
  ],
- "updated": "2026-12-03T15:15:04+00:00",
- "pushed": "2026-12-03T15:15:04+00:00"
+ "updated": "2026-12-03T15:25:05+00:00",
+ "pushed": "2026-12-03T15:25:05+00:00"
 }
