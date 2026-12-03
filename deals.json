@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|820430319754|0",
+   "title": "Nintendo Switch Lite Grey Handheld System HDH-001 32GB PAL 2020",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 27.93,
+   "value": 87.99,
+   "profit": 40.0,
+   "roi": 1.432,
+   "margin": 0.455,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 315,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 30 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820430319754?hash=itembf0575308a:g:0ecAAeSwyLNrEWLq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20System%20HDH%20001%2032GB%20PAL%202020&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/0ecAAeSwyLNrEWLq/s-l225.jpg",
+   "listed": "2026-12-03T12:40:52.000Z",
+   "sell_costs": 20.06,
+   "market_p25": 87.99,
+   "market_n": 30,
+   "offer_price": 21.24,
+   "platform": "switch",
+   "time": "2026-12-03T12:45:06+00:00"
+  },
+  {
    "id": "v1|860200233705|0",
    "title": "Nintendo Switch V2 HAC-001 32GB Console Only Tested Working Black FAST SHIPPING",
    "label": "🔥 Nintendo Switch console",
@@ -8352,35 +8379,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-10T18:01:06+00:00"
-  },
-  {
-   "id": "v1|267839809067|0",
-   "title": "Roblox Adopt X20 Crystal Eggs",
-   "label": "📦 20-game bundle at £0.38/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 7.5,
-   "value": 80,
-   "profit": 21.86,
-   "roi": 2.915,
-   "margin": 0.273,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 209,
-   "flags": [
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267839809067?hash=item3e5c7f262b:g:tAEAAeSwgjFq80zB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Roblox%20Adopt%20X20%20Crystal%20Eggs&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/tAEAAeSwgjFq80zB/s-l225.jpg",
-   "listed": "2026-11-10T16:58:12.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-10T17:01:06+00:00"
   }
  ],
- "updated": "2026-12-03T12:41:06+00:00",
- "pushed": "2026-12-03T12:41:06+00:00"
+ "updated": "2026-12-03T12:45:06+00:00",
+ "pushed": "2026-12-03T12:45:06+00:00"
 }
