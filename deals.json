@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|287776479035|0",
+   "title": "Nintendo Pokémon HeartGold Version Nintendo DS",
+   "label": "🔥 Pokemon HeartGold",
+   "verdict": "🟡 CONSIDER",
+   "cost": 32.94,
+   "value": 85,
+   "profit": 36.88,
+   "roi": 1.12,
+   "margin": 0.434,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 154,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £89"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287776479035?hash=item4300d0973b:g:8UAAAeSwaSRrEUhn",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pok%C3%A9mon%20HeartGold%20Version%20Nintendo%20DS&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/8UAAAeSwaSRrEUhn/s-l225.jpg",
+   "listed": "2026-12-03T10:47:03.000Z",
+   "sell_costs": 15.18,
+   "market_p25": 88.97999999999999,
+   "market_n": 16,
+   "offer_price": 25.5,
+   "platform": "ds",
+   "time": "2026-12-03T10:53:06+00:00"
+  },
+  {
    "id": "v1|407407647803|0",
    "title": "Sudoku Puzzle Book Spiral Bound 500+ Puzzles 18 x 22cm Travel Brain Teasers",
    "label": "📦 18-game bundle at £0.47/game",
@@ -8353,35 +8382,8 @@
    "offer_price": 24.91,
    "platform": "ps4",
    "time": "2026-11-09T21:53:05+00:00"
-  },
-  {
-   "id": "v1|820336313241|0",
-   "title": "DIGITUS monitor wall mount - for screens up to 32\" - VESA 75x75 & 100x (Digitus)",
-   "label": "📦 100-game bundle at £0.34/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 33.69,
-   "value": 400,
-   "profit": 234.71,
-   "roi": 6.967,
-   "margin": 0.587,
-   "condition": "New",
-   "seller_pct": 98.7,
-   "seller_score": 1738222,
-   "flags": [
-    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820336313241?hash=itembeffdac399:g:IJ4AAeSw3R9q8j8N",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=DIGITUS%20monitor%20wall%20mount%20%20%20for%20screens%20up%20to%2032%20%20%20%20VESA%2075x75%20%20%20100x%20%20Digitus%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/IJ4AAeSw3R9q8j8N/s-l225.jpg",
-   "listed": "2026-11-09T21:45:44.000Z",
-   "sell_costs": 131.6,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-09T21:49:06+00:00"
   }
  ],
- "updated": "2026-12-03T10:41:05+00:00",
- "pushed": "2026-12-03T10:41:05+00:00"
+ "updated": "2026-12-03T10:53:06+00:00",
+ "pushed": "2026-12-03T10:53:06+00:00"
 }
