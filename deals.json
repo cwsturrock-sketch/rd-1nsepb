@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|336927895076|0",
+   "title": "Nintendo Switch HAC-001 Console Tablet with Neon Red/Blue Joy-Con",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 55.64,
+   "value": 127.53999999999999,
+   "profit": 46.77,
+   "roi": 0.841,
+   "margin": 0.367,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 5,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 5 reviews)",
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £128"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336927895076?hash=item4e7277ae24:g:gvAAAeSwvm5rEbyF",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Tablet%20with%20Neon%20Red%20Blue%20Joy%20Con&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gvAAAeSwvm5rEbyF/s-l225.jpg",
+   "listed": "2026-12-03T19:02:59.000Z",
+   "sell_costs": 25.13,
+   "market_p25": 127.53999999999999,
+   "market_n": 22,
+   "offer_price": 44.8,
+   "platform": "switch",
+   "time": "2026-12-03T19:07:06+00:00"
+  },
+  {
    "id": "v1|820431552455|0",
    "title": "Sony PlayStation PS one Console White PAL Region SCPH-102 Sony PlayStation 1",
    "label": "🔥 PS1 console",
@@ -8356,35 +8384,8 @@
    "offer_price": null,
    "platform": "megadrive",
    "time": "2026-11-12T09:37:51+00:00"
-  },
-  {
-   "id": "v1|137922354687|0",
-   "title": "Sony PlayStation 5 PS5 GOW Ragnarok Edition Game and Box NO CONSOLE ",
-   "label": "🔥 PS5 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 163.46,
-   "value": 300,
-   "profit": 89.34,
-   "roi": 0.547,
-   "margin": 0.298,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 287,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 33 current UK listings start at £454"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137922354687?hash=item201cd01dff:g:OdkAAeSwob5q9K6d",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%205%20PS5%20GOW%20Ragnarok%20Edition%20Game%20and%20Box%20NO%20CONSOLE%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/OdkAAeSwob5q9K6d/s-l225.jpg",
-   "listed": "2026-11-11T18:09:06.000Z",
-   "sell_costs": 47.2,
-   "market_p25": 453.95,
-   "market_n": 33,
-   "offer_price": 133.19,
-   "platform": "ps5",
-   "time": "2026-11-11T18:13:05+00:00"
   }
  ],
- "updated": "2026-12-03T19:05:06+00:00",
- "pushed": "2026-12-03T19:05:06+00:00"
+ "updated": "2026-12-03T19:07:06+00:00",
+ "pushed": "2026-12-03T19:07:06+00:00"
 }
