@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|860201193764|0",
+   "title": "Sony PlayStation 4 PS4 Console 500GB Black CUH-1003A Wi-Fi 1080p RF",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.31,
+   "value": 79.99,
+   "profit": 18.64,
+   "roi": 0.441,
+   "margin": 0.233,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 1 reviews)",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £80"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860201193764?hash=itemc847fc9124:g:xoIAAeSw5rZrEdHj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20CUH%201003A%20Wi%20Fi%201080p%20RF&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xoIAAeSw5rZrEdHj/s-l225.jpg",
+   "listed": "2026-12-03T20:37:00.000Z",
+   "sell_costs": 19.04,
+   "market_p25": 79.99,
+   "market_n": 16,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-03T20:41:06+00:00"
+  },
+  {
    "id": "v1|366857478091|0",
    "title": "Ultra MEGA XTRA Party Challenge SWITCH 100 Games CARTRIDGE VERSION NEW SEALED",
    "label": "📦 100-game bundle at £0.20/game",
@@ -8354,37 +8382,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-12T12:01:06+00:00"
-  },
-  {
-   "id": "v1|307278992613|0",
-   "title": "Pokemon HeartGold (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon HeartGold",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 57.72,
-   "profit": 24.04,
-   "roi": 1.093,
-   "margin": 0.417,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 100,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £58"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307278992613?hash=item478b4154e5:g:mK4AAeSwUD9qSB-H",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20HeartGold%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mK4AAeSwUD9qSB-H/s-l225.jpg",
-   "listed": "2026-11-12T11:54:48.000Z",
-   "sell_costs": 11.69,
-   "market_p25": 57.72,
-   "market_n": 13,
-   "offer_price": 18.69,
-   "platform": "ds",
-   "time": "2026-11-12T11:59:06+00:00"
   }
  ],
- "updated": "2026-12-03T20:33:05+00:00",
- "pushed": "2026-12-03T20:33:05+00:00"
+ "updated": "2026-12-03T20:41:06+00:00",
+ "pushed": "2026-12-03T20:41:06+00:00"
 }
