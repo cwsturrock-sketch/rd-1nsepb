@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|407408017790|0",
+   "title": "Nintendo Switch Handheld System Console Tablet, Grey, USB-C Connectivity",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 39.0,
+   "value": 129.99,
+   "profit": 65.55,
+   "roi": 1.681,
+   "margin": 0.504,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 14,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 14 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407408017790?hash=item5edb69017e:g:chQAAeSwE6drEW-e",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20System%20Console%20Tablet%20%20Grey%20%20USB%20C%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/chQAAeSwE6drEW-e/s-l225.jpg",
+   "listed": "2026-12-03T13:35:07.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 25,
+   "offer_price": 30.65,
+   "platform": "switch",
+   "time": "2026-12-03T13:41:06+00:00"
+  },
+  {
    "id": "v1|198785771582|497684672380",
    "title": "Metroid Fusion/Metroid: Zero Mission",
    "label": "Metroid Zero Mission",
@@ -8359,35 +8389,8 @@
    "offer_price": 22.7,
    "platform": "switch",
    "time": "2026-11-11T12:15:05+00:00"
-  },
-  {
-   "id": "v1|257846033797|0",
-   "title": "Nintendo DS Lite USG-003 Handheld Gaming Console Genuine Batteries Tested VGC",
-   "label": "🔥 Nintendo DS Lite console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 8.38,
-   "value": 30,
-   "profit": 8.98,
-   "roi": 1.072,
-   "margin": 0.299,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 537,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £39"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257846033797?hash=item3c08d23d85:g:wlsAAeSwsA5q83Wi",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20DS%20Lite%20USG%20003%20Handheld%20Gaming%20Console%20Genuine%20Batteries%20Tested%20VGC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wlsAAeSwsA5q83Wi/s-l225.jpg",
-   "listed": "2026-11-10T19:57:59.000Z",
-   "sell_costs": 12.64,
-   "market_p25": 38.74,
-   "market_n": 9,
-   "offer_price": 4.62,
-   "platform": "ds",
-   "time": "2026-11-10T20:03:06+00:00"
   }
  ],
- "updated": "2026-12-03T13:37:05+00:00",
- "pushed": "2026-12-03T13:37:05+00:00"
+ "updated": "2026-12-03T13:41:06+00:00",
+ "pushed": "2026-12-03T13:41:06+00:00"
 }
