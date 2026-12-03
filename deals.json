@@ -1,6 +1,62 @@
 {
  "deals": [
   {
+   "id": "v1|206743830607|0",
+   "title": "40 x Xbox 360 Games Job Lot Bundle Free P&P Grear Choice Of Games!! Xx",
+   "label": "📦 40-game bundle at £1.00/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 39.99,
+   "value": 160,
+   "profit": 49.13,
+   "roi": 1.229,
+   "margin": 0.307,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 16121,
+   "flags": [
+    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/206743830607?hash=item3022e4804f:g:zJ4AAOSwQa9lG~k9",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=40%20x%20Xbox%20360%20Games%20Job%20Lot%20Bundle%20Free%20P%20P%20Grear%20Choice%20Of%20Games%20%20%20Xx&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zJ4AAOSwQa9lG~k9/s-l225.jpg",
+   "listed": "2026-12-03T11:54:47.000Z",
+   "sell_costs": 70.88,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 33.99,
+   "platform": "xbox",
+   "time": "2026-12-03T11:59:06+00:00"
+  },
+  {
+   "id": "v1|287776575704|0",
+   "title": "Nintendo Switch Console Handheld System w/ Neon Red/Blue Joy-Con and dock",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 63.38,
+   "value": 129.99,
+   "profit": 41.17,
+   "roi": 0.65,
+   "margin": 0.317,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 154,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287776575704?hash=item4300d210d8:g:kCoAAeSwQ8prEViC",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Handheld%20System%20w%20%20Neon%20Red%20Blue%20Joy%20Con%20and%20dock&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/kCoAAeSwQ8prEViC/s-l225.jpg",
+   "listed": "2026-12-03T11:55:57.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 25,
+   "offer_price": 51.0,
+   "platform": "switch",
+   "time": "2026-12-03T11:59:06+00:00"
+  },
+  {
    "id": "v1|237224893593|0",
    "title": "Sony PS2 PlayStation 2 Home Console Black/Blue Sony PlayStation 2 Model",
    "label": "🔥 PS2 console",
@@ -8326,63 +8382,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-10T16:29:58+00:00"
-  },
-  {
-   "id": "v1|820338975414|0",
-   "title": "Playstation 2, PS2 Slim Black - Console And Wires Only",
-   "label": "🔥 PS2 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 17.54,
-   "value": 40,
-   "profit": 8.54,
-   "roi": 0.487,
-   "margin": 0.213,
-   "condition": "For parts or not working",
-   "seller_pct": 99.9,
-   "seller_score": 908,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £79"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820338975414?hash=itembf000362b6:g:UE8AAeSwsNFq8fHw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Playstation%202%20%20PS2%20Slim%20Black%20%20%20Console%20And%20Wires%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/UE8AAeSwsNFq8fHw/s-l225.jpg",
-   "listed": "2026-11-10T16:05:30.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 78.71,
-   "market_n": 9,
-   "offer_price": 13.59,
-   "platform": "ps2",
-   "time": "2026-11-10T16:29:58+00:00"
-  },
-  {
-   "id": "v1|307276019543|0",
-   "title": "Sega dreamcast console (Broken, potential project)",
-   "label": "🔥 Dreamcast console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 38.54,
-   "value": 70,
-   "profit": 13.7,
-   "roi": 0.355,
-   "margin": 0.196,
-   "condition": "For parts or not working",
-   "seller_pct": 99.9,
-   "seller_score": 2088,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307276019543?hash=item478b13f757:g:i2AAAeSwVr1q8ymj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sega%20dreamcast%20console%20%20Broken%20%20potential%20project%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/i2AAAeSwVr1q8ymj/s-l225.jpg",
-   "listed": "2026-11-10T15:08:40.000Z",
-   "sell_costs": 17.76,
-   "market_p25": 79.99,
-   "market_n": 13,
-   "offer_price": null,
-   "platform": "dreamcast",
-   "time": "2026-11-10T16:29:58+00:00"
   }
  ],
- "updated": "2026-12-03T11:55:04+00:00",
- "pushed": "2026-12-03T11:55:04+00:00"
+ "updated": "2026-12-03T11:59:06+00:00",
+ "pushed": "2026-12-03T11:59:06+00:00"
 }
