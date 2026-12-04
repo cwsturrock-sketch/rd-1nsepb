@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307319016744|0",
+   "title": "Nintendo Gameboy Advance GBA Game Cart Zelda Four Swords Tested & Working",
+   "label": "🔥 Zelda Four Swords Adventures",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.0,
+   "value": 40,
+   "profit": 9.58,
+   "roi": 0.456,
+   "margin": 0.239,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 6218,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £86"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307319016744?hash=item478da40d28:g:GlYAAeSwVH1rEDuI",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gameboy%20Advance%20GBA%20Game%20Cart%20Zelda%20Four%20Swords%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/GlYAAeSwVH1rEDuI/s-l225.jpg",
+   "listed": "2026-12-04T23:14:16.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 85.99,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-04T23:19:05+00:00"
+  },
+  {
    "id": "v1|147714250609|0",
    "title": "25 PS3 Games Bundle Job Lot",
    "label": "📦 25-game bundle at £1.29/game",
@@ -8364,36 +8393,8 @@
    "offer_price": 101.99,
    "platform": "ps4",
    "time": "2026-11-12T15:25:05+00:00"
-  },
-  {
-   "id": "v1|800908084908|0",
-   "title": "Nintendo 3DS Red PAL Handheld Console 3D Capable 2GB CTR-001(EUR)",
-   "label": "🔥 Nintendo 3DS console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.6,
-   "value": 70,
-   "profit": 23.64,
-   "roi": 0.827,
-   "margin": 0.338,
-   "condition": "For parts or not working",
-   "seller_pct": 80.0,
-   "seller_score": 4,
-   "flags": [
-    "⚠️ Seller trust low (80.0% · 4 reviews)",
-    "ℹ️ Market check: cheapest quarter of 6 current UK listings start at £124"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800908084908?hash=itemba79d786ac:g:RzEAAeSwTZNq9c95",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%203DS%20Red%20PAL%20Handheld%20Console%203D%20Capable%202GB%20CTR%20001%20EUR%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/RzEAAeSwTZNq9c95/s-l225.jpg",
-   "listed": "2026-11-12T14:39:24.000Z",
-   "sell_costs": 17.76,
-   "market_p25": 124.28,
-   "market_n": 6,
-   "offer_price": 21.81,
-   "platform": "3ds",
-   "time": "2026-11-12T14:43:06+00:00"
   }
  ],
- "updated": "2026-12-04T23:13:04+00:00",
- "pushed": "2026-12-04T23:13:04+00:00"
+ "updated": "2026-12-04T23:19:05+00:00",
+ "pushed": "2026-12-04T23:19:05+00:00"
 }
