@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407412721842|0",
+   "title": "Sony PlayStation 4 PS4 Console Black Only ! UNTESTED !",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.31,
+   "value": 85.35000000000001,
+   "profit": 23.32,
+   "roi": 0.551,
+   "margin": 0.273,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 155,
+   "flags": [
+    "⚠️ Untested",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £85"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407412721842?hash=item5edbb0c8b2:g:7-YAAeSwLolrE~s6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20Black%20Only%20%20%20UNTESTED%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/7-YAAeSwLolrE~s6/s-l225.jpg",
+   "listed": "2026-12-05T11:54:58.000Z",
+   "sell_costs": 19.72,
+   "market_p25": 85.35000000000001,
+   "market_n": 13,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-05T11:59:06+00:00"
+  },
+  {
    "id": "v1|336930125658|0",
    "title": "The Legend of Zelda: The Minish Cap Nintendo Game Boy Advance GBA PAL Genuine",
    "label": "🔥 Zelda Minish Cap",
@@ -8358,38 +8386,8 @@
    "offer_price": 4.63,
    "platform": "3ds",
    "time": "2026-11-12T18:43:06+00:00"
-  },
-  {
-   "id": "v1|147677826826|0",
-   "title": "Legend of Zelda Oracle of Ages GBA Edition - Game Boy Advance GBA",
-   "label": "🔥 Zelda Oracle of Ages / Seasons",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.99,
-   "value": 40,
-   "profit": 13.59,
-   "roi": 0.8,
-   "margin": 0.34,
-   "condition": "Very Good",
-   "seller_pct": 99.6,
-   "seller_score": 1401,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 33 current UK listings start at £45"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147677826826?hash=item226248cf0a:g:yoMAAeSwms5qb2zn",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Legend%20of%20Zelda%20Oracle%20of%20Ages%20GBA%20Edition%20%20%20Game%20Boy%20Advance%20GBA&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/yoMAAeSwms5qb2zn/s-l225.jpg",
-   "listed": "2026-11-12T18:15:09.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 45.0,
-   "market_n": 33,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-12T18:19:06+00:00"
   }
  ],
- "updated": "2026-12-05T11:51:05+00:00",
- "pushed": "2026-12-05T11:51:05+00:00"
+ "updated": "2026-12-05T11:59:06+00:00",
+ "pushed": "2026-12-05T11:59:06+00:00"
 }
