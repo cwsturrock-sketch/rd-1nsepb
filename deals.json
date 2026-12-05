@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801007826191|0",
+   "title": "Advent Calendar 25 Games Multiplayer (PAL) PEGI 3 Nintendo Switch 2021",
+   "label": "📦 25-game bundle at £0.44/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 10.91,
+   "value": 100,
+   "profit": 33.39,
+   "roi": 3.06,
+   "margin": 0.334,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 478,
+   "flags": [
+    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801007826191?hash=itemba7fc9750f:g:LawAAeSwz7ZrFIaB",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Advent%20Calendar%2025%20Games%20Multiplayer%20%20PAL%20%20PEGI%203%20Nintendo%20Switch%202021&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/LawAAeSwz7ZrFIaB/s-l225.jpg",
+   "listed": "2026-12-05T21:48:37.000Z",
+   "sell_costs": 55.7,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-05T21:53:05+00:00"
+  },
+  {
    "id": "v1|227648019232|0",
    "title": "megadrive 32x Shell",
    "label": "📦 32-game bundle at £1.43/game",
@@ -8358,36 +8385,8 @@
    "offer_price": 6.45,
    "platform": "switch",
    "time": "2026-11-12T21:51:05+00:00"
-  },
-  {
-   "id": "v1|407358742538|0",
-   "title": "Super Smash Bros. (Nintendo 64, 2002) - European Version",
-   "label": "🔥 Super Smash Bros (N64)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.23,
-   "value": 45,
-   "profit": 13.71,
-   "roi": 0.646,
-   "margin": 0.305,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 1279,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £47"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407358742538?hash=item5ed879200a:g:nl8AAeSwB8Bq9hli",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Super%20Smash%20Bros%20%20%20Nintendo%2064%20%202002%20%20%20%20European%20Version&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/nl8AAeSwB8Bq9hli/s-l225.jpg",
-   "listed": "2026-11-12T19:54:46.000Z",
-   "sell_costs": 10.06,
-   "market_p25": 47.080000000000005,
-   "market_n": 19,
-   "offer_price": 15.55,
-   "platform": "n64",
-   "time": "2026-11-12T19:59:09+00:00"
   }
  ],
- "updated": "2026-12-05T21:45:05+00:00",
- "pushed": "2026-12-05T21:45:05+00:00"
+ "updated": "2026-12-05T21:53:05+00:00",
+ "pushed": "2026-12-05T21:53:05+00:00"
 }
