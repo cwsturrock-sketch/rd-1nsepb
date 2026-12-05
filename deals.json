@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|227648019232|0",
+   "title": "megadrive 32x Shell",
+   "label": "📦 32-game bundle at £1.43/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 45.67,
+   "value": 192,
+   "profit": 75.35,
+   "roi": 1.65,
+   "margin": 0.392,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 1065,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227648019232?hash=item3500e11b20:g:8sEAAeSwoG9rE~0G",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=megadrive%2032x%20Shell&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/8sEAAeSwoG9rE~0G/s-l225.jpg",
+   "listed": "2026-12-05T12:02:54.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 35.95,
+   "platform": "megadrive",
+   "time": "2026-12-05T12:07:07+00:00"
+  },
+  {
    "id": "v1|407412721842|0",
    "title": "Sony PlayStation 4 PS4 Console Black Only ! UNTESTED !",
    "label": "🔥 PS4 console",
@@ -8359,35 +8386,8 @@
    "offer_price": 15.55,
    "platform": "n64",
    "time": "2026-11-12T19:59:09+00:00"
-  },
-  {
-   "id": "v1|206695942419|0",
-   "title": "Chibi-Robo! Zip Lash - New & sealed Nintendo 3DS game",
-   "label": "🔥 Chibi-Robo",
-   "verdict": "🟢 BUY",
-   "cost": 8.39,
-   "value": 35,
-   "profit": 17.83,
-   "roi": 2.125,
-   "margin": 0.509,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 9907,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 6 current UK listings start at £194"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206695942419?hash=item302009c913:g:FcgAAeSwphZq6icV",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Chibi%20Robo%20%20Zip%20Lash%20%20%20New%20%20%20sealed%20Nintendo%203DS%20game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/FcgAAeSwphZq6icV/s-l225.jpg",
-   "listed": "2026-11-12T18:37:16.000Z",
-   "sell_costs": 8.78,
-   "market_p25": 193.70000000000002,
-   "market_n": 6,
-   "offer_price": 4.63,
-   "platform": "3ds",
-   "time": "2026-11-12T18:43:06+00:00"
   }
  ],
- "updated": "2026-12-05T11:59:06+00:00",
- "pushed": "2026-12-05T11:59:06+00:00"
+ "updated": "2026-12-05T12:07:07+00:00",
+ "pushed": "2026-12-05T12:07:07+00:00"
 }
