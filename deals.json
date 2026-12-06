@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960281419666|0",
+   "title": "New Nintendo 3Ds XL",
+   "label": "🔥 New Nintendo 3DS XL",
+   "verdict": "🟡 CONSIDER",
+   "cost": 87.28,
+   "value": 160,
+   "profit": 43.44,
+   "roi": 0.498,
+   "margin": 0.271,
+   "condition": "For parts or not working",
+   "seller_pct": 99.0,
+   "seller_score": 1368,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £214"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960281419666?hash=itemdf953b9f92:g:jW0AAeSwiNBrFcuQ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=New%20Nintendo%203Ds%20XL&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jW0AAeSwiNBrFcuQ/s-l225.jpg",
+   "listed": "2026-12-06T20:55:05.000Z",
+   "sell_costs": 29.28,
+   "market_p25": 214.5,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-12-06T21:01:07+00:00"
+  },
+  {
    "id": "v1|287783786246|0",
    "title": "Konami Silent Hill 3 Sony PlayStation 2 PS2 PEGI 15 READ DESCRIPTION!!!",
    "label": "🔥 Silent Hill 3",
@@ -8366,35 +8393,8 @@
    "offer_price": 39.13,
    "platform": "switch",
    "time": "2026-11-13T20:29:06+00:00"
-  },
-  {
-   "id": "v1|267842803207|0",
-   "title": "Nintendo Switch V1 Console Tablet ONLY – Tested & Working",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 44.99,
-   "value": 84.99,
-   "profit": 20.32,
-   "roi": 0.452,
-   "margin": 0.239,
-   "condition": "Used",
-   "seller_pct": 99.5,
-   "seller_score": 1196,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267842803207?hash=item3e5cacd607:g:93UAAeSwDYBq93Dj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20Tablet%20ONLY%20%20%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/93UAAeSwDYBq93Dj/s-l225.jpg",
-   "listed": "2026-11-13T20:20:19.000Z",
-   "sell_costs": 19.68,
-   "market_p25": 84.99,
-   "market_n": 18,
-   "offer_price": 38.24,
-   "platform": "switch",
-   "time": "2026-11-13T20:25:05+00:00"
   }
  ],
- "updated": "2026-12-06T20:59:06+00:00",
- "pushed": "2026-12-06T20:59:06+00:00"
+ "updated": "2026-12-06T21:01:07+00:00",
+ "pushed": "2026-12-06T21:01:07+00:00"
 }
