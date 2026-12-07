@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|940151705314|0",
+   "title": "Sony PlayStation 4 PS4 Black Home Console with DualShock, HDMI & USB-A",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 36.07,
+   "value": 94.30999999999999,
+   "profit": 37.37,
+   "roi": 1.036,
+   "margin": 0.396,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 165,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £94"
+   ],
+   "url": "https://www.ebay.co.uk/itm/940151705314?hash=itemdae5688ee2:g:iI4AAeSwqANrFsGZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Black%20Home%20Console%20with%20DualShock%20%20HDMI%20%20%20USB%20A&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/iI4AAeSwqANrFsGZ/s-l225.jpg",
+   "listed": "2026-12-07T14:24:59.000Z",
+   "sell_costs": 20.87,
+   "market_p25": 94.30999999999999,
+   "market_n": 13,
+   "offer_price": 26.23,
+   "platform": "ps4",
+   "time": "2026-12-07T14:29:05+00:00"
+  },
+  {
    "id": "v1|960281419666|0",
    "title": "New Nintendo 3Ds XL",
    "label": "🔥 New Nintendo 3DS XL",
@@ -8366,35 +8395,8 @@
    "offer_price": 27.11,
    "platform": "switch",
    "time": "2026-11-14T10:19:05+00:00"
-  },
-  {
-   "id": "v1|267842804989|0",
-   "title": "Nintendo Switch V1 Console Tablet ONLY – Tested & Working",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 46.03,
-   "value": 84.99,
-   "profit": 19.28,
-   "roi": 0.419,
-   "margin": 0.227,
-   "condition": "Used",
-   "seller_pct": 99.5,
-   "seller_score": 1196,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267842804989?hash=item3e5cacdcfd:g:~SAAAeSwOdBq93F3",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20Tablet%20ONLY%20%20%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/~SAAAeSwOdBq93F3/s-l225.jpg",
-   "listed": "2026-11-13T20:23:14.000Z",
-   "sell_costs": 19.68,
-   "market_p25": 84.99,
-   "market_n": 18,
-   "offer_price": 39.13,
-   "platform": "switch",
-   "time": "2026-11-13T20:29:06+00:00"
   }
  ],
- "updated": "2026-12-07T14:23:04+00:00",
- "pushed": "2026-12-07T14:23:04+00:00"
+ "updated": "2026-12-07T14:29:05+00:00",
+ "pushed": "2026-12-07T14:29:05+00:00"
 }
