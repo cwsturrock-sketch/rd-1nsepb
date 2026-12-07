@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128238990198|0",
+   "title": "Nintendo Switch Lite Blue Handheld Console 32GB 720p Wi-Fi USB-C HDH-001",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 47.84,
+   "value": 88.38,
+   "profit": 20.43,
+   "roi": 0.427,
+   "margin": 0.231,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 71,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128238990198?hash=item1ddba3b376:g:0BkAAeSwauVrFyCj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20Handheld%20Console%2032GB%20720p%20Wi%20Fi%20USB%20C%20HDH%20001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/0BkAAeSwauVrFyCj/s-l225.jpg",
+   "listed": "2026-12-07T21:11:14.000Z",
+   "sell_costs": 20.11,
+   "market_p25": 88.38,
+   "market_n": 20,
+   "offer_price": 38.16,
+   "platform": "switch",
+   "time": "2026-12-07T21:15:06+00:00"
+  },
+  {
    "id": "v1|227651480243|0",
    "title": "Nintendo Switch HAC-001(-01) Console 32GB 720p 2019 PLEASE READ DESC",
    "label": "🔥 Nintendo Switch console",
@@ -8378,35 +8405,8 @@
    "offer_price": 6.45,
    "platform": "xbox",
    "time": "2026-11-16T15:17:05+00:00"
-  },
-  {
-   "id": "v1|336900251794|0",
-   "title": "Sony PlayStation 2 Black Console (SCPH-30003 R)",
-   "label": "🔥 PS2 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.01,
-   "value": 40,
-   "profit": 10.07,
-   "roi": 0.629,
-   "margin": 0.252,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 640,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 10 current UK listings start at £48"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336900251794?hash=item4e70d1e092:g:78oAAeSwzixq-wS7",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%202%20Black%20Console%20%20SCPH%2030003%20R%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/78oAAeSwzixq-wS7/s-l225.jpg",
-   "listed": "2026-11-16T13:29:50.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 47.51,
-   "market_n": 10,
-   "offer_price": null,
-   "platform": "ps2",
-   "time": "2026-11-16T13:33:05+00:00"
   }
  ],
- "updated": "2026-12-07T21:11:04+00:00",
- "pushed": "2026-12-07T21:11:04+00:00"
+ "updated": "2026-12-07T21:15:06+00:00",
+ "pushed": "2026-12-07T21:15:06+00:00"
 }
