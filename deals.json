@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128238996734|0",
+   "title": "Nintendo Switch Console 32GB 1080p Wi-Fi USB-C Neon Red/Green Joy-Con HAC-001",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 48.8,
+   "value": 99.95,
+   "profit": 29.56,
+   "roi": 0.606,
+   "margin": 0.296,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 71,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £100"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128238996734?hash=item1ddba3ccfe:g:V6MAAeSwasFrFyIX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%2032GB%201080p%20Wi%20Fi%20USB%20C%20Neon%20Red%20Green%20Joy%20Con%20HAC%20001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/V6MAAeSwasFrFyIX/s-l225.jpg",
+   "listed": "2026-12-07T21:17:45.000Z",
+   "sell_costs": 21.59,
+   "market_p25": 99.95,
+   "market_n": 23,
+   "offer_price": 38.61,
+   "platform": "switch",
+   "time": "2026-12-07T21:23:05+00:00"
+  },
+  {
    "id": "v1|128238990198|0",
    "title": "Nintendo Switch Lite Blue Handheld Console 32GB 720p Wi-Fi USB-C HDH-001",
    "label": "🔥 Nintendo Switch Lite",
@@ -8378,35 +8405,8 @@
    "offer_price": 27.11,
    "platform": "ps4",
    "time": "2026-11-16T16:41:07+00:00"
-  },
-  {
-   "id": "v1|377650649167|0",
-   "title": "Microsoft Studios Rare Replay Xbox One (30 Games) PEGI 16 (2015)",
-   "label": "📦 30-game bundle at £0.34/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.29,
-   "value": 120,
-   "profit": 48.95,
-   "roi": 4.757,
-   "margin": 0.408,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 63,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377650649167?hash=item57edbb984f:g:wwgAAeSw6ENq-x0s",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Studios%20Rare%20Replay%20Xbox%20One%20%2030%20Games%20%20PEGI%2016%20%202015%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wwgAAeSw6ENq-x0s/s-l225.jpg",
-   "listed": "2026-11-16T15:12:21.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 6.45,
-   "platform": "xbox",
-   "time": "2026-11-16T15:17:05+00:00"
   }
  ],
- "updated": "2026-12-07T21:15:06+00:00",
- "pushed": "2026-12-07T21:15:06+00:00"
+ "updated": "2026-12-07T21:23:05+00:00",
+ "pushed": "2026-12-07T21:23:05+00:00"
 }
