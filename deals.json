@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|801015795786|0",
+   "title": "Pokemon Emerald Gameboy Advance - NO RTC",
+   "label": "🔥 Pokemon Emerald",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.33,
+   "value": 45.0,
+   "profit": 13.61,
+   "roi": 0.638,
+   "margin": 0.302,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 11,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 11 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801015795786?hash=itemba8043104a:g:zFMAAeSwoqlrFvgO",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Emerald%20Gameboy%20Advance%20%20%20NO%20RTC&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zFMAAeSwoqlrFvgO/s-l225.jpg",
+   "listed": "2026-12-07T18:17:52.000Z",
+   "sell_costs": 10.06,
+   "market_p25": 45.0,
+   "market_n": 13,
+   "offer_price": 17.36,
+   "platform": "gameboy",
+   "time": "2026-12-07T18:21:06+00:00"
+  },
+  {
    "id": "v1|307323167926|0",
    "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon SoulSilver",
@@ -8366,35 +8396,8 @@
    "offer_price": 6.9,
    "platform": "ps4",
    "time": "2026-11-16T11:02:34+00:00"
-  },
-  {
-   "id": "v1|117524392806|0",
-   "title": "Nintendo Wii Console white Console Only  gamecube playable tested working - GR1",
-   "label": "🔥 GameCube console",
-   "verdict": "🟢 BUY",
-   "cost": 13.5,
-   "value": 60,
-   "profit": 30.02,
-   "roi": 2.224,
-   "margin": 0.5,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 9504,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 10 current UK listings start at £61"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117524392806?hash=item1b5cffeb66:g:DW0AAeSw~7pqjsNH",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20Console%20white%20Console%20Only%20%20gamecube%20playable%20tested%20working%20%20%20GR1&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/DW0AAeSw~7pqjsNH/s-l225.jpg",
-   "listed": "2026-11-16T10:32:09.000Z",
-   "sell_costs": 16.48,
-   "market_p25": 61.28,
-   "market_n": 10,
-   "offer_price": 11.47,
-   "platform": "gamecube",
-   "time": "2026-11-16T11:02:34+00:00"
   }
  ],
- "updated": "2026-12-07T18:11:05+00:00",
- "pushed": "2026-12-07T18:11:05+00:00"
+ "updated": "2026-12-07T18:21:06+00:00",
+ "pushed": "2026-12-07T18:21:06+00:00"
 }
