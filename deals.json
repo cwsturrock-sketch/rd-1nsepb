@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|257889488264|0",
+   "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - (12)",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 29.0,
+   "value": 59.49999999999999,
+   "profit": 18.58,
+   "roi": 0.641,
+   "margin": 0.312,
+   "condition": "Very Good",
+   "seller_pct": 99.3,
+   "seller_score": 5386,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £71"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257889488264?hash=item3c0b694d88:g:3TkAAeSwSr1rFxSe",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20%2012%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/3TkAAeSwSr1rFxSe/s-l225.jpg",
+   "listed": "2026-12-07T20:19:38.000Z",
+   "sell_costs": 11.92,
+   "market_p25": 71.0,
+   "market_n": 19,
+   "offer_price": 21.25,
+   "platform": "ds",
+   "time": "2026-12-07T20:23:06+00:00"
+  },
+  {
    "id": "v1|801015850685|0",
    "title": "Pokemon Emerald Gameboy Advance - NO RTC",
    "label": "🔥 Pokemon Emerald",
@@ -8377,35 +8406,8 @@
    "offer_price": 30.59,
    "platform": "switch",
    "time": "2026-11-16T13:21:05+00:00"
-  },
-  {
-   "id": "v1|920148805949|0",
-   "title": "Nintendo 3DS DS Bundle 32 Games Various Titles Good Condition Cartridge ",
-   "label": "📦 32-game bundle at £1.41/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.02,
-   "value": 128,
-   "profit": 20.2,
-   "roi": 0.449,
-   "margin": 0.158,
-   "condition": "Good",
-   "seller_pct": 99.2,
-   "seller_score": 2803,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920148805949?hash=itemd63d24893d:g:s9EAAeSwmYZqz6Wu",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%203DS%20DS%20Bundle%2032%20Games%20Various%20Titles%20Good%20Condition%20Cartridge%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/s9EAAeSwmYZqz6Wu/s-l225.jpg",
-   "listed": "2026-11-16T12:50:40.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 35.95,
-   "platform": "3ds",
-   "time": "2026-11-16T12:55:04+00:00"
   }
  ],
- "updated": "2026-12-07T20:13:05+00:00",
- "pushed": "2026-12-07T20:13:05+00:00"
+ "updated": "2026-12-07T20:23:06+00:00",
+ "pushed": "2026-12-07T20:23:06+00:00"
 }
