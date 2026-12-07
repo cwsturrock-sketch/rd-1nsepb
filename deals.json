@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377712348325|0",
+   "title": "Nintendo Switch HAC-001 Console Tablet Only - Read Description",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 45.68,
+   "value": 85.0,
+   "profit": 19.64,
+   "roi": 0.43,
+   "margin": 0.231,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 23,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £85"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377712348325?hash=item57f1690ca5:g:U1MAAeSwlZ9rFsSZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Tablet%20Only%20%20%20Read%20Description&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/U1MAAeSwlZ9rFsSZ/s-l225.jpg",
+   "listed": "2026-12-07T14:52:10.000Z",
+   "sell_costs": 19.68,
+   "market_p25": 85.0,
+   "market_n": 22,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-07T14:57:05+00:00"
+  },
+  {
    "id": "v1|940151705314|0",
    "title": "Sony PlayStation 4 PS4 Black Home Console with DualShock, HDMI & USB-A",
    "label": "🔥 PS4 console",
@@ -8367,36 +8394,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-11-15T20:40:02+00:00"
-  },
-  {
-   "id": "v1|800915440794|0",
-   "title": "Nintendo Switch  Handheld Console Black/Grey NOT RESET AND HAS AN UNKNOWN PIN",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 35.28,
-   "value": 84.99,
-   "profit": 30.03,
-   "roi": 0.851,
-   "margin": 0.353,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 54,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800915440794?hash=itemba7a47c49a:g:TNwAAeSwzopq-DO4",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20%20Handheld%20Console%20Black%20Grey%20NOT%20RESET%20AND%20HAS%20AN%20UNKNOWN%20PIN&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/TNwAAeSwzopq-DO4/s-l225.jpg",
-   "listed": "2026-11-14T10:13:40.000Z",
-   "sell_costs": 19.68,
-   "market_p25": 84.99,
-   "market_n": 27,
-   "offer_price": 27.11,
-   "platform": "switch",
-   "time": "2026-11-14T10:19:05+00:00"
   }
  ],
- "updated": "2026-12-07T14:51:04+00:00",
- "pushed": "2026-12-07T14:51:04+00:00"
+ "updated": "2026-12-07T14:57:05+00:00",
+ "pushed": "2026-12-07T14:57:05+00:00"
 }
