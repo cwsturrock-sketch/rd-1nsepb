@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860215408399|0",
+   "title": "Nintendo Switch Console Tablet HAC-001 Black Console Only 2017 Headphone Jack",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.08,
+   "value": 129.99,
+   "profit": 74.47,
+   "roi": 2.476,
+   "margin": 0.573,
+   "condition": "For parts or not working",
+   "seller_pct": 0.0,
+   "seller_score": 22,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 22 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860215408399?hash=itemc848d5770f:g:szAAAeSwDnlrGAFq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Tablet%20HAC%20001%20Black%20Console%20Only%202017%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/szAAAeSwDnlrGAFq/s-l225.jpg",
+   "listed": "2026-12-08T13:09:25.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 21,
+   "offer_price": 22.7,
+   "platform": "switch",
+   "time": "2026-12-08T13:17:48+00:00"
+  },
+  {
    "id": "v1|407419335770|0",
    "title": "Nintendo Switch Console Black with Green & Blue Joy-Con, AC Power Adapter",
    "label": "🔥 Nintendo Switch console",
@@ -8375,38 +8404,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-11-16T19:04:15+00:00"
-  },
-  {
-   "id": "v1|178498214557|0",
-   "title": "(DISC ONLY) Shin Megami Tensei III: Lucifer's Call / Nocturne PS2",
-   "label": "Shin Megami Tensei Lucifer's Call",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.71,
-   "value": 34.6,
-   "profit": 9.16,
-   "roi": 0.548,
-   "margin": 0.265,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 17,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 17 reviews)",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £35"
-   ],
-   "url": "https://www.ebay.co.uk/itm/178498214557?_skw=Shin+Megami+Tensei+Lucifer%27s+Call&hash=item298f529a9d:g:rpwAAeSwsKFqqRCb",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20DISC%20ONLY%20%20Shin%20Megami%20Tensei%20III%20%20Lucifer%20s%20Call%20%20%20Nocturne%20PS2&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/rpwAAeSwsKFqqRCb/s-l225.jpg",
-   "listed": "2026-09-15T09:41:11.000Z",
-   "sell_costs": 8.73,
-   "market_p25": 34.6,
-   "market_n": 20,
-   "offer_price": 11.91,
-   "platform": "ps2",
-   "source": "sweep",
-   "time": "2026-11-16T19:04:15+00:00"
   }
  ],
- "updated": "2026-12-08T13:13:05+00:00",
- "pushed": "2026-12-08T13:13:05+00:00"
+ "updated": "2026-12-08T13:17:48+00:00",
+ "pushed": "2026-12-08T13:17:48+00:00"
 }
