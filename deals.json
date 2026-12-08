@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147719517330|0",
+   "title": "NINTENDO SWITCH CONSOLE, 32GB , GREAT WORKING CONDITION. Blue and Red",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 75.99,
+   "value": 129.99,
+   "profit": 28.56,
+   "roi": 0.376,
+   "margin": 0.22,
+   "condition": "Used",
+   "seller_pct": 99.8,
+   "seller_score": 22311,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147719517330?hash=item2264c4f492:g:9h0AAeSw6axrF9qw",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NINTENDO%20SWITCH%20CONSOLE%20%2032GB%20%20%20GREAT%20WORKING%20CONDITION%20%20Blue%20and%20Red&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/9h0AAeSw6axrF9qw/s-l225.jpg",
+   "listed": "2026-12-08T10:23:59.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-08T10:29:05+00:00"
+  },
+  {
    "id": "v1|366802863960|636433371373",
    "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
    "label": "Pokemon Ruby / Sapphire",
@@ -8380,36 +8407,8 @@
    "offer_price": null,
    "platform": "3ds",
    "time": "2026-11-16T18:49:06+00:00"
-  },
-  {
-   "id": "v1|960204476165|0",
-   "title": "Nintendo Switch Lite",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 34.84,
-   "value": 66.48,
-   "profit": 14.33,
-   "roi": 0.411,
-   "margin": 0.216,
-   "condition": "For parts or not working",
-   "seller_pct": 92.9,
-   "seller_score": 192,
-   "flags": [
-    "⚠️ Seller trust low (92.9% · 192 reviews)",
-    "ℹ️ Market check: cheapest quarter of 30 current UK listings start at £66"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960204476165?hash=itemdf90a58f05:g:EegAAeSw2VZq-0za",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EegAAeSw2VZq-0za/s-l225.jpg",
-   "listed": "2026-11-16T18:34:03.000Z",
-   "sell_costs": 17.31,
-   "market_p25": 66.48,
-   "market_n": 30,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-16T18:39:05+00:00"
   }
  ],
- "updated": "2026-12-08T10:19:04+00:00",
- "pushed": "2026-12-08T10:19:04+00:00"
+ "updated": "2026-12-08T10:29:05+00:00",
+ "pushed": "2026-12-08T10:29:05+00:00"
 }
