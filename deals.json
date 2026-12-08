@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|227652603960|0",
+   "title": "Nintendo Switch V2 HAC-001 Handheld Console",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 76.88,
+   "value": 129.99,
+   "profit": 27.67,
+   "roi": 0.36,
+   "margin": 0.213,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 206,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227652603960?hash=item3501271038:g:A~kAAeSw76JrGAJw",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20HAC%20001%20Handheld%20Console&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/A~kAAeSw76JrGAJw/s-l225.jpg",
+   "listed": "2026-12-08T13:15:00.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 21,
+   "offer_price": 62.48,
+   "platform": "switch",
+   "time": "2026-12-08T13:21:06+00:00"
+  },
+  {
    "id": "v1|860215408399|0",
    "title": "Nintendo Switch Console Tablet HAC-001 Black Console Only 2017 Headphone Jack",
    "label": "🔥 Nintendo Switch console",
@@ -8375,37 +8403,8 @@
    "offer_price": null,
    "platform": "wii u",
    "time": "2026-11-16T19:21:08+00:00"
-  },
-  {
-   "id": "v1|820220398341|627026806934",
-   "title": "Metroid Fusion/Metroid: Zero Mission",
-   "label": "Metroid Zero Mission",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.49,
-   "value": 35,
-   "profit": 14.73,
-   "roi": 1.282,
-   "margin": 0.421,
-   "condition": "New",
-   "seller_pct": 99.2,
-   "seller_score": 327,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Market check: cheapest quarter of 28 current UK listings start at £99"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820220398341?_skw=Metroid+Zero+Mission&hash=itembef8f20b05:g:v-MAAeSwrTNqyNco",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/v-MAAeSwrTNqyNco/s-l225.jpg",
-   "listed": "2026-10-09T12:06:05.000Z",
-   "sell_costs": 8.78,
-   "market_p25": 99.0,
-   "market_n": 28,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-11-16T19:04:15+00:00"
   }
  ],
- "updated": "2026-12-08T13:17:48+00:00",
- "pushed": "2026-12-08T13:17:48+00:00"
+ "updated": "2026-12-08T13:21:06+00:00",
+ "pushed": "2026-12-08T13:21:06+00:00"
 }
