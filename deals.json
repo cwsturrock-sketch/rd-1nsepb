@@ -1,6 +1,61 @@
 {
  "deals": [
   {
+   "id": "v1|147720076441|0",
+   "title": "Cassette 50 Games Sinclair Video Game 48K 128K ZX Spectrum Cascade 1983 RETRO",
+   "label": "📦 50-game bundle at £0.10/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 4.89,
+   "value": 200,
+   "profit": 114.11,
+   "roi": 23.335,
+   "margin": 0.571,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 1212,
+   "flags": [
+    "⚠️ Bundle value is a guess (50 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147720076441?hash=item2264cd7c99:g:bqEAAeSwx99ojiB8",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Cassette%2050%20Games%20Sinclair%20Video%20Game%2048K%20128K%20ZX%20Spectrum%20Cascade%201983%20RETRO&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/bqEAAeSwx99ojiB8/s-l225.jpg",
+   "listed": "2026-12-08T18:34:00.000Z",
+   "sell_costs": 81.0,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-08T18:35:04+00:00"
+  },
+  {
+   "id": "v1|407420125200|0",
+   "title": "job lot xbox 360 29 games",
+   "label": "📦 29-game bundle at £0.82/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 23.87,
+   "value": 116,
+   "profit": 32.38,
+   "roi": 1.357,
+   "margin": 0.279,
+   "condition": "Very Good",
+   "seller_pct": 94.0,
+   "seller_score": 44,
+   "flags": [
+    "⚠️ Seller trust low (94.0% · 44 reviews)",
+    "⚠️ Bundle value is a guess (29 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407420125200?hash=item5edc21c010:g:t3oAAeSw~21rGEv7",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=job%20lot%20xbox%20360%2029%20games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/t3oAAeSw~21rGEv7/s-l225.jpg",
+   "listed": "2026-12-08T18:31:03.000Z",
+   "sell_costs": 59.75,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 14.64,
+   "platform": "xbox",
+   "time": "2026-12-08T18:35:04+00:00"
+  },
+  {
    "id": "v1|366868568184|0",
    "title": "Nintendo Wii Block Party! 20 Games - Pegi 7+ - Used - Very Good Condition",
    "label": "📦 20-game bundle at £0.30/game",
@@ -8339,69 +8394,8 @@
    "offer_price": null,
    "platform": "wii u",
    "time": "2026-11-17T11:43:06+00:00"
-  },
-  {
-   "id": "v1|397295058431|665686726527",
-   "title": "Etrian Odyssey/Etrian Odyssey II: Heroes of Lagaard DS Video Game",
-   "label": "Etrian Odyssey (DS)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 13.98,
-   "value": 30,
-   "profit": 7.88,
-   "roi": 0.564,
-   "margin": 0.263,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 831,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 7 current UK listings start at £32"
-   ],
-   "url": "https://www.ebay.co.uk/itm/397295058431?_skw=Etrian+Odyssey++&hash=item5c80a17dff:g:1KoAAeSw40ZpHtBh",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Etrian%20Odyssey%20Etrian%20Odyssey%20II%20%20Heroes%20of%20Lagaard%20DS%20Video%20Game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1KoAAeSw40ZpHtBh/s-l225.jpg",
-   "listed": "2025-11-20T07:55:14.000Z",
-   "sell_costs": 8.14,
-   "market_p25": 32.0,
-   "market_n": 7,
-   "offer_price": null,
-   "platform": "ds",
-   "source": "sweep",
-   "time": "2026-11-17T10:14:10+00:00"
-  },
-  {
-   "id": "v1|820340048653|0",
-   "title": "Nintendo The Legend of Zelda: The Minish Cap - Game Boy Advance (PAL)",
-   "label": "Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 27.99,
-   "value": 50,
-   "profit": 11.31,
-   "roi": 0.404,
-   "margin": 0.226,
-   "condition": "Good",
-   "seller_pct": 80.0,
-   "seller_score": 6,
-   "flags": [
-    "⚠️ Seller trust low (80.0% · 6 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £50"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820340048653?_skw=Zelda+Minish+Cap&hash=itembf0013c30d:g:2y0AAeSw~iRq85s~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20%20%20Game%20Boy%20Advance%20%20PAL%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2y0AAeSw~iRq85s~/s-l225.jpg",
-   "listed": "2026-11-10T22:32:22.000Z",
-   "sell_costs": 10.7,
-   "market_p25": 50.190000000000005,
-   "market_n": 24,
-   "offer_price": 23.79,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-11-17T10:14:10+00:00"
   }
  ],
- "updated": "2026-12-08T18:31:04+00:00",
- "pushed": "2026-12-08T18:31:04+00:00"
+ "updated": "2026-12-08T18:35:04+00:00",
+ "pushed": "2026-12-08T18:35:04+00:00"
 }
