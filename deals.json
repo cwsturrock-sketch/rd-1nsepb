@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|128240967425|0",
+   "title": "Pokemon Ruby GBA Cartridge Gameboy Game",
+   "label": "🔥 Pokemon Ruby / Sapphire",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.99,
+   "value": 40,
+   "profit": 15.59,
+   "roi": 1.04,
+   "margin": 0.39,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 206,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128240967425?hash=item1ddbc1df01:g:MjIAAeSwlEZrGIkd",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Ruby%20GBA%20Cartridge%20Gameboy%20Game&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/MjIAAeSwlEZrGIkd/s-l225.jpg",
+   "listed": "2026-12-08T22:48:30.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 45.0,
+   "market_n": 13,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-08T22:53:06+00:00"
+  },
+  {
    "id": "v1|128240966424|0",
    "title": "Pokemon Sapphire GBA Cartridge Gameboy Game",
    "label": "🔥 Pokemon Ruby / Sapphire",
@@ -8374,36 +8403,8 @@
    "offer_price": 18.27,
    "platform": "psp",
    "time": "2026-11-17T17:39:07+00:00"
-  },
-  {
-   "id": "v1|237188361712|0",
-   "title": "Pokémon GO 30x Hundo Catch Service 100% IV Random Wild Hundo Pokémon",
-   "label": "📦 30-game bundle at £0.92/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 27.69,
-   "value": 120,
-   "profit": 31.55,
-   "roi": 1.139,
-   "margin": 0.263,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 3,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 3 reviews)",
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237188361712?hash=item3739872df0:g:ubYAAeSwvmBq~Ina",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20GO%2030x%20Hundo%20Catch%20Service%20100%20%20IV%20Random%20Wild%20Hundo%20Pok%C3%A9mon&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ubYAAeSwvmBq~Ina/s-l225.jpg",
-   "listed": "2026-11-17T17:09:14.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-17T17:13:06+00:00"
   }
  ],
- "updated": "2026-12-08T22:51:06+00:00",
- "pushed": "2026-12-08T22:51:06+00:00"
+ "updated": "2026-12-08T22:53:06+00:00",
+ "pushed": "2026-12-08T22:53:06+00:00"
 }
