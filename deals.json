@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407419335770|0",
+   "title": "Nintendo Switch Console Black with Green & Blue Joy-Con, AC Power Adapter",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 71.68,
+   "value": 129.99,
+   "profit": 32.87,
+   "roi": 0.459,
+   "margin": 0.253,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 43,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407419335770?hash=item5edc15b45a:g:DDUAAeSw-iJrF-Ro",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Black%20with%20Green%20%20%20Blue%20Joy%20Con%20%20AC%20Power%20Adapter&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DDUAAeSw-iJrF-Ro/s-l225.jpg",
+   "listed": "2026-12-08T11:09:29.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 129.99,
+   "market_n": 21,
+   "offer_price": 58.05,
+   "platform": "switch",
+   "time": "2026-12-08T11:13:05+00:00"
+  },
+  {
    "id": "v1|147719517330|0",
    "title": "NINTENDO SWITCH CONSOLE, 32GB , GREAT WORKING CONDITION. Blue and Red",
    "label": "🔥 Nintendo Switch console",
@@ -8377,38 +8405,8 @@
    "platform": "ps2",
    "source": "sweep",
    "time": "2026-11-16T19:04:15+00:00"
-  },
-  {
-   "id": "v1|880123724126|478051561814",
-   "title": "NDS 3DS 2DS DS Game Card HeartGold SoulSilver Platinum Game UK",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 23.99,
-   "value": 43.96,
-   "profit": 10.04,
-   "roi": 0.419,
-   "margin": 0.228,
-   "condition": "New",
-   "seller_pct": 96.6,
-   "seller_score": 492,
-   "flags": [
-    "⚠️ Seller trust low (96.6% · 492 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £44"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880123724126?hash=itemcceb76415e:g:yQ4AAeSwmjdq-0v6",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NDS%203DS%202DS%20DS%20Game%20Card%20HeartGold%20SoulSilver%20Platinum%20Game%20UK&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/yQ4AAeSwmjdq-0v6/s-l225.jpg",
-   "listed": "2026-11-16T18:45:00.000Z",
-   "sell_costs": 9.93,
-   "market_p25": 43.96,
-   "market_n": 20,
-   "offer_price": null,
-   "platform": "3ds",
-   "time": "2026-11-16T18:49:06+00:00"
   }
  ],
- "updated": "2026-12-08T11:11:04+00:00",
- "pushed": "2026-12-08T11:11:04+00:00"
+ "updated": "2026-12-08T11:13:05+00:00",
+ "pushed": "2026-12-08T11:13:05+00:00"
 }
