@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|128240966424|0",
+   "title": "Pokemon Sapphire GBA Cartridge Gameboy Game",
+   "label": "🔥 Pokemon Ruby / Sapphire",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.99,
+   "value": 40,
+   "profit": 15.59,
+   "roi": 1.04,
+   "margin": 0.39,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 206,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128240966424?hash=item1ddbc1db18:g:ZNEAAeSwaZ1rGIib",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Sapphire%20GBA%20Cartridge%20Gameboy%20Game&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ZNEAAeSwaZ1rGIib/s-l225.jpg",
+   "listed": "2026-12-08T22:46:57.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 45.0,
+   "market_n": 13,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-08T22:51:06+00:00"
+  },
+  {
    "id": "v1|128240963938|0",
    "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA AGB-BZMP-EUR Cart Only",
    "label": "🔥 Zelda Minish Cap",
@@ -8373,35 +8402,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-17T17:13:06+00:00"
-  },
-  {
-   "id": "v1|137939445494|0",
-   "title": "AtGames Sega Mega Drive Classic Game Console Boxed 81 Games Built-In Tested",
-   "label": "📦 81-game bundle at £0.70/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 56.37,
-   "value": 486,
-   "profit": 296.52,
-   "roi": 5.26,
-   "margin": 0.61,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1083,
-   "flags": [
-    "⚠️ Bundle value is a guess (81 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137939445494?hash=item201dd4e6f6:g:7mQAAeSwgW5q~G6Q",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Classic%20Game%20Console%20Boxed%2081%20Games%20Built%20In%20Tested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/7mQAAeSwgW5q~G6Q/s-l225.jpg",
-   "listed": "2026-11-17T15:11:19.000Z",
-   "sell_costs": 133.11,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 45.04,
-   "platform": "megadrive",
-   "time": "2026-11-17T15:17:05+00:00"
   }
  ],
- "updated": "2026-12-08T22:47:06+00:00",
- "pushed": "2026-12-08T22:47:06+00:00"
+ "updated": "2026-12-08T22:51:06+00:00",
+ "pushed": "2026-12-08T22:51:06+00:00"
 }
