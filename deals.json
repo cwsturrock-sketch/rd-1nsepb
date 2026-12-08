@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|227652787351|0",
+   "title": "Sony PS Vita Handheld System Console, Black, ANALOGUE STICK PROBLEM",
+   "label": "🔥 PS Vita console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 62.0,
+   "value": 110,
+   "profit": 25.12,
+   "roi": 0.405,
+   "margin": 0.228,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 67,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £113"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227652787351?hash=item350129dc97:g:vQsAAeSwWcVrGCvE",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS%20Vita%20Handheld%20System%20Console%20%20Black%20%20ANALOGUE%20STICK%20PROBLEM&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/vQsAAeSwWcVrGCvE/s-l225.jpg",
+   "listed": "2026-12-08T16:21:40.000Z",
+   "sell_costs": 22.88,
+   "market_p25": 113.49,
+   "market_n": 17,
+   "offer_price": 52.7,
+   "platform": "vita",
+   "time": "2026-12-08T16:27:06+00:00"
+  },
+  {
    "id": "v1|227652603960|0",
    "title": "Nintendo Switch V2 HAC-001 Handheld Console",
    "label": "🔥 Nintendo Switch console",
@@ -8374,37 +8402,8 @@
    "offer_price": 11.0,
    "platform": "gameboy",
    "time": "2026-11-16T20:05:06+00:00"
-  },
-  {
-   "id": "v1|860149841697|0",
-   "title": "Nintendo Wii U Gamepad WUP-010 Handheld Gaming Console Black Untested",
-   "label": "🔥 Wii U console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 25.0,
-   "value": 52.71,
-   "profit": 12.16,
-   "roi": 0.487,
-   "margin": 0.231,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 9364,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £53"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860149841697?hash=itemc844ecff21:g:qPIAAeSwUs9q-1ZU",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%20Gamepad%20WUP%20010%20Handheld%20Gaming%20Console%20Black%20Untested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qPIAAeSwUs9q-1ZU/s-l225.jpg",
-   "listed": "2026-11-16T19:17:15.000Z",
-   "sell_costs": 15.55,
-   "market_p25": 52.71,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "wii u",
-   "time": "2026-11-16T19:21:08+00:00"
   }
  ],
- "updated": "2026-12-08T16:17:04+00:00",
- "pushed": "2026-12-08T16:17:04+00:00"
+ "updated": "2026-12-08T16:27:06+00:00",
+ "pushed": "2026-12-08T16:27:06+00:00"
 }
