@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147721591198|0",
+   "title": "40 Best Windows '95 Games",
+   "label": "📦 95-game bundle at £0.07/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 6.24,
+   "value": 380,
+   "profit": 247.22,
+   "roi": 39.619,
+   "margin": 0.651,
+   "condition": "Good",
+   "seller_pct": 99.8,
+   "seller_score": 344526,
+   "flags": [
+    "⚠️ Bundle value is a guess (95 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147721591198?hash=item2264e4999e:g:ZUQAAeSwcEtrGaDe",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=40%20Best%20Windows%20%2095%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ZUQAAeSwcEtrGaDe/s-l225.jpg",
+   "listed": "2026-12-09T18:41:31.000Z",
+   "sell_costs": 126.54,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-09T18:45:05+00:00"
+  },
+  {
    "id": "v1|257891922984|0",
    "title": "AtGames Sega Mega Drive Flashback 2018 85 Games HDMI Console Tested Working",
    "label": "📦 85-game bundle at £0.75/game",
@@ -8367,36 +8394,8 @@
    "offer_price": 27.11,
    "platform": "ps4",
    "time": "2026-11-18T16:35:05+00:00"
-  },
-  {
-   "id": "v1|820369707361|0",
-   "title": "Nintendo Switch Console 2019 V2 Model, Fully Working, Good Condition ",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 49.99,
-   "value": 87.79,
-   "profit": 17.76,
-   "roi": 0.355,
-   "margin": 0.202,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 664,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820369707361?hash=itembf01d85161:g:upcAAeSwgd9q~c5k",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%202019%20V2%20Model%20%20Fully%20Working%20%20Good%20Condition%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/upcAAeSwgd9q~c5k/s-l225.jpg",
-   "listed": "2026-11-18T16:14:09.000Z",
-   "sell_costs": 20.04,
-   "market_p25": 87.79,
-   "market_n": 18,
-   "offer_price": 42.49,
-   "platform": "switch",
-   "time": "2026-11-18T16:19:05+00:00"
   }
  ],
- "updated": "2026-12-09T18:37:05+00:00",
- "pushed": "2026-12-09T18:37:05+00:00"
+ "updated": "2026-12-09T18:45:05+00:00",
+ "pushed": "2026-12-09T18:45:05+00:00"
 }
