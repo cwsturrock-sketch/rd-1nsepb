@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801023422771|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - AVP ALIEN VS PREDATOR - MARINE CAMPAIGN",
+   "label": "📦 32-game bundle at £0.73/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 23.49,
+   "value": 192,
+   "profit": 97.53,
+   "roi": 4.152,
+   "margin": 0.508,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1804,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801023422771?hash=itemba80b77133:g:MkgAAeSwB1ZrGXKJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20AVP%20ALIEN%20VS%20PREDATOR%20%20%20MARINE%20CAMPAIGN&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/MkgAAeSwB1ZrGXKJ/s-l225.jpg",
+   "listed": "2026-12-09T15:24:16.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 18.27,
+   "platform": "megadrive",
+   "time": "2026-12-09T15:29:05+00:00"
+  },
+  {
    "id": "v1|801023420636|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - ROAD RASH",
    "label": "📦 32-game bundle at £0.73/game",
@@ -8368,36 +8395,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-17T20:55:05+00:00"
-  },
-  {
-   "id": "v1|128201205133|0",
-   "title": "Amstrad tape bundle x50 untested various condition",
-   "label": "📦 50-game bundle at £1.16/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 57.91,
-   "value": 200,
-   "profit": 61.09,
-   "roi": 1.055,
-   "margin": 0.305,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 815,
-   "flags": [
-    "⚠️ Bundle value is a guess (50 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128201205133?hash=item1dd963258d:g:G2AAAeSw7Rdq~LCg",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Amstrad%20tape%20bundle%20x50%20untested%20various%20condition&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/G2AAAeSw7Rdq~LCg/s-l225.jpg",
-   "listed": "2026-11-17T19:55:56.000Z",
-   "sell_costs": 81.0,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 44.8,
-   "platform": "default",
-   "time": "2026-11-17T19:59:05+00:00"
   }
  ],
- "updated": "2026-12-09T15:27:04+00:00",
- "pushed": "2026-12-09T15:27:04+00:00"
+ "updated": "2026-12-09T15:29:05+00:00",
+ "pushed": "2026-12-09T15:29:05+00:00"
 }
