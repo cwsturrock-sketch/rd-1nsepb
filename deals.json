@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257891912260|0",
+   "title": "ATGames Sega Mega Drive Flashback HD 2017 85 Games Boxed Tested Working",
+   "label": "📦 85-game bundle at £1.11/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 93.98,
+   "value": 510,
+   "profit": 277.84,
+   "roi": 2.956,
+   "margin": 0.545,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1770,
+   "flags": [
+    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257891912260?hash=item3c0b8e4a44:g:H4AAAeSwRC5rGZzx",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ATGames%20Sega%20Mega%20Drive%20Flashback%20HD%202017%2085%20Games%20Boxed%20Tested%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/H4AAAeSwRC5rGZzx/s-l225.jpg",
+   "listed": "2026-12-09T18:26:23.000Z",
+   "sell_costs": 138.18,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-12-09T18:31:05+00:00"
+  },
+  {
    "id": "v1|257891907690|0",
    "title": "ATGames Sega Mega Drive Flashback HD 2017 85 Games Boxed Tested Working",
    "label": "📦 85-game bundle at £0.99/game",
@@ -8368,37 +8395,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-18T16:15:08+00:00"
-  },
-  {
-   "id": "v1|168871337963|0",
-   "title": "Sony PlayStation 4 Slim Home Console - Black, HDMI RJ-45 USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.33,
-   "value": 80.15,
-   "profit": 32.76,
-   "roi": 1.156,
-   "margin": 0.409,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 5,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 5 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168871337963?hash=item2751841feb:g:XooAAeSwvMtq~cye",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20%20%20Black%20%20HDMI%20RJ%2045%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/XooAAeSwvMtq~cye/s-l225.jpg",
-   "listed": "2026-11-18T16:11:43.000Z",
-   "sell_costs": 19.06,
-   "market_p25": 80.15,
-   "market_n": 15,
-   "offer_price": 20.93,
-   "platform": "ps4",
-   "time": "2026-11-18T16:15:08+00:00"
   }
  ],
- "updated": "2026-12-09T18:23:05+00:00",
- "pushed": "2026-12-09T18:23:05+00:00"
+ "updated": "2026-12-09T18:31:05+00:00",
+ "pushed": "2026-12-09T18:31:05+00:00"
 }
