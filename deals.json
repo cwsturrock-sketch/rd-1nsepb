@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168915347897|0",
+   "title": "Sony PlayStation 4 PS4 Console Black CUH-1115A Wi‑Fi 1080p",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.31,
+   "value": 79.99,
+   "profit": 18.64,
+   "roi": 0.441,
+   "margin": 0.233,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 73,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £80"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168915347897?hash=item275423a9b9:g:IYUAAeSwAt5rGTQL",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20Black%20CUH%201115A%20Wi%20Fi%201080p&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/IYUAAeSwAt5rGTQL/s-l225.jpg",
+   "listed": "2026-12-09T11:04:52.000Z",
+   "sell_costs": 19.04,
+   "market_p25": 79.99,
+   "market_n": 15,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-09T11:09:06+00:00"
+  },
+  {
    "id": "v1|257891427823|0",
    "title": "ATGames Sega Mega Drive Flashback HD 2018 Version 85 Games Boxed SD Slot",
    "label": "📦 85-game bundle at £1.22/game",
@@ -8375,35 +8402,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-11-17T18:53:06+00:00"
-  },
-  {
-   "id": "v1|128201049421|0",
-   "title": "Nintendo Ds Games Bundle 42 Games  Mario Kart , Super Mario Assorted Games",
-   "label": "📦 42-game bundle at £1.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.64,
-   "value": 168,
-   "profit": 39.46,
-   "roi": 0.709,
-   "margin": 0.235,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 181,
-   "flags": [
-    "⚠️ Bundle value is a guess (42 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128201049421?hash=item1dd960c54d:g:brgAAeSwrcdq~JN1",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Ds%20Games%20Bundle%2042%20Games%20%20Mario%20Kart%20%20%20Super%20Mario%20Assorted%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/brgAAeSwrcdq~JN1/s-l225.jpg",
-   "listed": "2026-11-17T17:53:49.000Z",
-   "sell_costs": 72.9,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 44.8,
-   "platform": "ds",
-   "time": "2026-11-17T17:59:07+00:00"
   }
  ],
- "updated": "2026-12-09T11:07:05+00:00",
- "pushed": "2026-12-09T11:07:05+00:00"
+ "updated": "2026-12-09T11:09:06+00:00",
+ "pushed": "2026-12-09T11:09:06+00:00"
 }
