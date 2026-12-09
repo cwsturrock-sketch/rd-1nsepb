@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257891907690|0",
+   "title": "ATGames Sega Mega Drive Flashback HD 2017 85 Games Boxed Tested Working",
+   "label": "📦 85-game bundle at £0.99/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 83.98,
+   "value": 510,
+   "profit": 287.84,
+   "roi": 3.427,
+   "margin": 0.564,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1770,
+   "flags": [
+    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257891907690?hash=item3c0b8e386a:g:IHIAAeSw9IFrGZri",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ATGames%20Sega%20Mega%20Drive%20Flashback%20HD%202017%2085%20Games%20Boxed%20Tested%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/IHIAAeSw9IFrGZri/s-l225.jpg",
+   "listed": "2026-12-09T18:19:16.000Z",
+   "sell_costs": 138.18,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-12-09T18:23:05+00:00"
+  },
+  {
    "id": "v1|840206514921|0",
    "title": "Sony PlayStation 4 Slim Home Console Black HDMI USB Connectivity",
    "label": "🔥 PS4 console",
@@ -8370,35 +8397,8 @@
    "offer_price": 20.93,
    "platform": "ps4",
    "time": "2026-11-18T16:15:08+00:00"
-  },
-  {
-   "id": "v1|147686686293|0",
-   "title": "Metroid Prime Trilogy - Collector's Edition (Nintendo Wii)",
-   "label": "🔥 Metroid Prime Trilogy",
-   "verdict": "🟢 BUY",
-   "cost": 24.88,
-   "value": 60,
-   "profit": 23.14,
-   "roi": 0.93,
-   "margin": 0.386,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 76,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147686686293?hash=item2262cffe55:g:XrkAAeSwzSZq~cZ3",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Prime%20Trilogy%20%20%20Collector%20s%20Edition%20%20Nintendo%20Wii%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/XrkAAeSwzSZq~cZ3/s-l225.jpg",
-   "listed": "2026-11-18T15:50:19.000Z",
-   "sell_costs": 11.98,
-   "market_p25": 85.0,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "wii",
-   "time": "2026-11-18T15:55:06+00:00"
   }
  ],
- "updated": "2026-12-09T18:19:06+00:00",
- "pushed": "2026-12-09T18:19:06+00:00"
+ "updated": "2026-12-09T18:23:05+00:00",
+ "pushed": "2026-12-09T18:23:05+00:00"
 }
