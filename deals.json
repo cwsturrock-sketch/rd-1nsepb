@@ -1,6 +1,61 @@
 {
  "deals": [
   {
+   "id": "v1|801023426189|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - CRASH BANDICOOT",
+   "label": "📦 32-game bundle at £0.73/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 23.49,
+   "value": 192,
+   "profit": 97.53,
+   "roi": 4.152,
+   "margin": 0.508,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1804,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801023426189?hash=itemba80b77e8d:g:3~QAAeSw0R1rGXLs",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20CRASH%20BANDICOOT&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/3~QAAeSw0R1rGXLs/s-l225.jpg",
+   "listed": "2026-12-09T15:25:57.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 18.27,
+   "platform": "megadrive",
+   "time": "2026-12-09T15:31:06+00:00"
+  },
+  {
+   "id": "v1|840206190298|0",
+   "title": "Official Nintendo Wii U 32GB Black Console Only WUP-101(03) PAL UK Untested",
+   "label": "🔥 Wii U console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.08,
+   "value": 60,
+   "profit": 13.44,
+   "roi": 0.447,
+   "margin": 0.224,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 36,
+   "flags": [
+    "⚠️ Untested",
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840206190298?hash=itemc3a03106da:g:EQ8AAeSw~WRrGXKB",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Official%20Nintendo%20Wii%20U%2032GB%20Black%20Console%20Only%20WUP%20101%2003%20%20PAL%20UK%20Untested&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/EQ8AAeSw~WRrGXKB/s-l225.jpg",
+   "listed": "2026-12-09T15:26:22.000Z",
+   "sell_costs": 16.48,
+   "market_p25": 87.63,
+   "market_n": 17,
+   "offer_price": 22.7,
+   "platform": "wii u",
+   "time": "2026-12-09T15:31:06+00:00"
+  },
+  {
    "id": "v1|801023422771|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - AVP ALIEN VS PREDATOR - MARINE CAMPAIGN",
    "label": "📦 32-game bundle at £0.73/game",
@@ -8340,63 +8395,8 @@
    "offer_price": 18.72,
    "platform": "ps4",
    "time": "2026-11-18T11:03:08+00:00"
-  },
-  {
-   "id": "v1|128201285841|0",
-   "title": "Amstrad tapes bundle various assorted. Untested.  X38",
-   "label": "📦 38-game bundle at £1.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 50.21,
-   "value": 152,
-   "profit": 32.93,
-   "roi": 0.656,
-   "margin": 0.217,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 815,
-   "flags": [
-    "⚠️ Bundle value is a guess (38 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128201285841?hash=item1dd96460d1:g:LYwAAeSwjotq~L8J",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Amstrad%20tapes%20bundle%20various%20assorted%20%20Untested%20%20%20X38&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/LYwAAeSwjotq~L8J/s-l225.jpg",
-   "listed": "2026-11-17T20:57:02.000Z",
-   "sell_costs": 68.86,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 38.25,
-   "platform": "default",
-   "time": "2026-11-17T21:01:06+00:00"
-  },
-  {
-   "id": "v1|227619093641|0",
-   "title": "X80 Handheld Games Console 7 Inch Screen Black USB 2.0 (Over 21000 Games) Boxed",
-   "label": "📦 80-game bundle at £0.50/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.99,
-   "value": 320,
-   "profit": 168.65,
-   "roi": 4.217,
-   "margin": 0.527,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 310,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227619093641?hash=item34ff27bc89:g:G1QAAeSwOpJq~Ltv",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=X80%20Handheld%20Games%20Console%207%20Inch%20Screen%20Black%20USB%202%200%20%20Over%2021000%20Games%20%20Boxed&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/G1QAAeSwOpJq~Ltv/s-l225.jpg",
-   "listed": "2026-11-17T20:51:32.000Z",
-   "sell_costs": 111.36,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-17T20:55:05+00:00"
   }
  ],
- "updated": "2026-12-09T15:29:05+00:00",
- "pushed": "2026-12-09T15:29:05+00:00"
+ "updated": "2026-12-09T15:31:06+00:00",
+ "pushed": "2026-12-09T15:31:06+00:00"
 }
