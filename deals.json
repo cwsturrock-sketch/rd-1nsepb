@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801023420636|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - ROAD RASH",
+   "label": "📦 32-game bundle at £0.73/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 23.49,
+   "value": 192,
+   "profit": 97.53,
+   "roi": 4.152,
+   "margin": 0.508,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1804,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801023420636?hash=itemba80b768dc:g:mXMAAeSwHaZrGXIz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20ROAD%20RASH&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mXMAAeSwHaZrGXIz/s-l225.jpg",
+   "listed": "2026-12-09T15:22:55.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 18.27,
+   "platform": "megadrive",
+   "time": "2026-12-09T15:27:04+00:00"
+  },
+  {
    "id": "v1|287789280874|0",
    "title": "SEGA Mega Drive Portable 80 Games Sonic 25th Anniversary Boxed – Menu Fault",
    "label": "📦 80-game bundle at £0.41/game",
@@ -8369,36 +8396,8 @@
    "offer_price": 44.8,
    "platform": "default",
    "time": "2026-11-17T19:59:05+00:00"
-  },
-  {
-   "id": "v1|267846252740|0",
-   "title": "PlayStation Vita Slim Console Black Not Sure If Working",
-   "label": "🔥 PS Vita console",
-   "verdict": "🟢 BUY",
-   "cost": 34.86,
-   "value": 110,
-   "profit": 52.26,
-   "roi": 1.499,
-   "margin": 0.475,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 746,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £120"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267846252740?hash=item3e5ce178c4:g:cyUAAeSwZhBq~KYo",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PlayStation%20Vita%20Slim%20Console%20Black%20Not%20Sure%20If%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/cyUAAeSwZhBq~KYo/s-l225.jpg",
-   "listed": "2026-11-17T19:10:15.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 119.78999999999999,
-   "market_n": 13,
-   "offer_price": 27.11,
-   "platform": "vita",
-   "time": "2026-11-17T19:15:06+00:00"
   }
  ],
- "updated": "2026-12-09T15:15:05+00:00",
- "pushed": "2026-12-09T15:15:05+00:00"
+ "updated": "2026-12-09T15:27:04+00:00",
+ "pushed": "2026-12-09T15:27:04+00:00"
 }
