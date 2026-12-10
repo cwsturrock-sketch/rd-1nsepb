@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|940158418623|0",
+   "title": "Nintendo Switch Console Tablet Only Working",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 59.99,
+   "value": 114.9,
+   "profit": 31.4,
+   "roi": 0.523,
+   "margin": 0.273,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 4699,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £115"
+   ],
+   "url": "https://www.ebay.co.uk/itm/940158418623?hash=itemdae5cefebf:g:RV8AAeSw~WRrGoS~",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Tablet%20Only%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/RV8AAeSw~WRrGoS~/s-l225.jpg",
+   "listed": "2026-12-10T10:55:03.000Z",
+   "sell_costs": 23.51,
+   "market_p25": 114.9,
+   "market_n": 13,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-10T10:59:05+00:00"
+  },
+  {
    "id": "v1|257892711291|0",
    "title": "Sony PlayStation 4 PS4 Black Home Console with USB-A Connectivity.",
    "label": "🔥 PS4 console",
@@ -8367,36 +8394,8 @@
    "offer_price": 16.96,
    "platform": "saturn",
    "time": "2026-11-18T18:53:08+00:00"
-  },
-  {
-   "id": "v1|920157387611|0",
-   "title": "Atari Flashback Portable Console with 70 Games - Black",
-   "label": "📦 70-game bundle at £0.58/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 40.48,
-   "value": 280,
-   "profit": 138.28,
-   "roi": 3.416,
-   "margin": 0.494,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 2,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 2 reviews)",
-    "⚠️ Bundle value is a guess (70 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920157387611?hash=itemd63da77b5b:g:takAAeSwc5hq~eSD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Atari%20Flashback%20Portable%20Console%20with%2070%20Games%20%20%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/takAAeSwc5hq~eSD/s-l225.jpg",
-   "listed": "2026-11-18T18:01:55.000Z",
-   "sell_costs": 101.24,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 31.54,
-   "platform": "default",
-   "time": "2026-11-18T18:07:05+00:00"
   }
  ],
- "updated": "2026-12-10T10:55:05+00:00",
- "pushed": "2026-12-10T10:55:05+00:00"
+ "updated": "2026-12-10T10:59:05+00:00",
+ "pushed": "2026-12-10T10:59:05+00:00"
 }
