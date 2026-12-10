@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960294828359|0",
+   "title": "26 Xbox 360 Games Bundle",
+   "label": "📦 26-game bundle at £1.16/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.21,
+   "value": 104,
+   "profit": 17.08,
+   "roi": 0.565,
+   "margin": 0.164,
+   "condition": "Good",
+   "seller_pct": 99.6,
+   "seller_score": 1317,
+   "flags": [
+    "⚠️ Bundle value is a guess (26 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960294828359?hash=itemdf96083947:g:UNYAAeSw7o9rGp~9",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=26%20Xbox%20360%20Games%20Bundle&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/UNYAAeSw7o9rGp~9/s-l225.jpg",
+   "listed": "2026-12-10T12:50:58.000Z",
+   "sell_costs": 56.71,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 21.25,
+   "platform": "xbox",
+   "time": "2026-12-10T12:57:05+00:00"
+  },
+  {
    "id": "v1|940158451448|0",
    "title": "Nintendo Switch Lite Handheld Console, Grey",
    "label": "🔥 Nintendo Switch Lite",
@@ -8367,36 +8394,8 @@
    "offer_price": 2.77,
    "platform": "default",
    "time": "2026-11-19T09:35:06+00:00"
-  },
-  {
-   "id": "v1|920157733591|0",
-   "title": "Nintendo Switch HAC-001 Console 32GB 720p Wi-Fi Neon Red/Blue Joy-Con",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 46.72,
-   "value": 84.99,
-   "profit": 18.59,
-   "roi": 0.398,
-   "margin": 0.219,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 0,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 0 reviews)",
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920157733591?hash=itemd63dacc2d7:g:fA8AAeSwepBq~gQR",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%2032GB%20720p%20Wi%20Fi%20Neon%20Red%20Blue%20Joy%20Con&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/fA8AAeSwepBq~gQR/s-l225.jpg",
-   "listed": "2026-11-18T20:05:03.000Z",
-   "sell_costs": 19.68,
-   "market_p25": 84.99,
-   "market_n": 19,
-   "offer_price": 36.84,
-   "platform": "switch",
-   "time": "2026-11-18T20:09:06+00:00"
   }
  ],
- "updated": "2026-12-10T12:53:04+00:00",
- "pushed": "2026-12-10T12:53:04+00:00"
+ "updated": "2026-12-10T12:57:05+00:00",
+ "pushed": "2026-12-10T12:57:05+00:00"
 }
