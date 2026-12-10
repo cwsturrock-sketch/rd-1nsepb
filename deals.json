@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801028036641|0",
+   "title": "Sony PlayStation 5 PS5 Console 825GB 4K Wi‑Fi White/Black CFI-110A",
+   "label": "🔥 PS5 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 153.06,
+   "value": 300,
+   "profit": 99.74,
+   "roi": 0.652,
+   "margin": 0.332,
+   "condition": "Opened – never used",
+   "seller_pct": 100.0,
+   "seller_score": 16,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 16 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £600"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801028036641?hash=itemba80fdd821:g:cG4AAeSwBpNrGvFh",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%205%20PS5%20Console%20825GB%204K%20Wi%20Fi%20White%20Black%20CFI%20110A&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/cG4AAeSwBpNrGvFh/s-l225.jpg",
+   "listed": "2026-12-10T18:39:39.000Z",
+   "sell_costs": 47.2,
+   "market_p25": 599.86,
+   "market_n": 31,
+   "offer_price": 124.36,
+   "platform": "ps5",
+   "time": "2026-12-10T18:43:06+00:00"
+  },
+  {
    "id": "v1|801027982567|0",
    "title": "Sony PlayStation 5 PS5 Console 825GB 4K Wi‑Fi White/Black CFI-110A",
    "label": "🔥 PS5 console",
@@ -8374,35 +8403,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-19T17:05:05+00:00"
-  },
-  {
-   "id": "v1|227621982412|0",
-   "title": "Nintendo DS Game Bundle 18 games in total",
-   "label": "📦 18-game bundle at £0.73/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 13.11,
-   "value": 72,
-   "profit": 10.27,
-   "roi": 0.784,
-   "margin": 0.143,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 812,
-   "flags": [
-    "⚠️ Bundle value is a guess (18 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227621982412?hash=item34ff53d0cc:g:1xYAAeSwGOlq~yo~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20DS%20Game%20Bundle%2018%20games%20in%20total&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1xYAAeSwGOlq~yo~/s-l225.jpg",
-   "listed": "2026-11-19T16:59:48.000Z",
-   "sell_costs": 48.62,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 8.27,
-   "platform": "ds",
-   "time": "2026-11-19T17:05:05+00:00"
   }
  ],
- "updated": "2026-12-10T18:37:05+00:00",
- "pushed": "2026-12-10T18:37:05+00:00"
+ "updated": "2026-12-10T18:43:06+00:00",
+ "pushed": "2026-12-10T18:43:06+00:00"
 }
