@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820462789426|0",
+   "title": "Sony PlayStation 4 500GB Home Console - White",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 57.91,
+   "value": 109.99,
+   "profit": 29.2,
+   "roi": 0.504,
+   "margin": 0.265,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 17,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 17 reviews)",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £110"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820462789426?hash=itembf0764a332:g:jFEAAeSwcnVrGttg",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20500GB%20Home%20Console%20%20%20White&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jFEAAeSwcnVrGttg/s-l225.jpg",
+   "listed": "2026-12-10T17:05:57.000Z",
+   "sell_costs": 22.88,
+   "market_p25": 109.99,
+   "market_n": 13,
+   "offer_price": 44.8,
+   "platform": "ps4",
+   "time": "2026-12-10T17:11:06+00:00"
+  },
+  {
    "id": "v1|860137947074|0",
    "title": "Legend of Zelda: The Minish Cap (Game Boy Advance, 2005) GBA",
    "label": "Zelda Minish Cap",
@@ -8370,35 +8398,8 @@
    "offer_price": 17.0,
    "platform": "xbox",
    "time": "2026-11-19T15:23:05+00:00"
-  },
-  {
-   "id": "v1|227621799204|0",
-   "title": "Blaze AtGames Portable Video Game Player 30 Games Boxed Working        ",
-   "label": "📦 30-game bundle at £0.81/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 24.44,
-   "value": 120,
-   "profit": 34.8,
-   "roi": 1.424,
-   "margin": 0.29,
-   "condition": "Used",
-   "seller_pct": 99.4,
-   "seller_score": 1659,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227621799204?hash=item34ff510524:g:BIoAAeSwPq1q~wQI",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Blaze%20AtGames%20Portable%20Video%20Game%20Player%2030%20Games%20Boxed%20Working%20%20%20%20%20%20%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/BIoAAeSwPq1q~wQI/s-l225.jpg",
-   "listed": "2026-11-19T14:15:14.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 18.27,
-   "platform": "default",
-   "time": "2026-11-19T14:19:05+00:00"
   }
  ],
- "updated": "2026-12-10T17:07:53+00:00",
- "pushed": "2026-12-10T17:07:53+00:00"
+ "updated": "2026-12-10T17:11:06+00:00",
+ "pushed": "2026-12-10T17:11:06+00:00"
 }
