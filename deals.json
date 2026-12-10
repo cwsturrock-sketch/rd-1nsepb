@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|257892711291|0",
+   "title": "Sony PlayStation 4 PS4 Black Home Console with USB-A Connectivity.",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 48.95,
+   "value": 89.89,
+   "profit": 20.63,
+   "roi": 0.422,
+   "margin": 0.23,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 113,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257892711291?hash=item3c0b9a7b7b:g:8P0AAeSwuLprGm3I",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Black%20Home%20Console%20with%20USB%20A%20Connectivity%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/8P0AAeSwuLprGm3I/s-l225.jpg",
+   "listed": "2026-12-10T09:30:01.000Z",
+   "sell_costs": 20.31,
+   "market_p25": 89.89,
+   "market_n": 15,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-12-10T09:31:06+00:00"
+  },
+  {
    "id": "v1|206758790123|0",
    "title": "Nintendo The Legend of Zelda: A Link to the Past / Four Swords (GBA)",
    "label": "🔥 Zelda Four Swords Adventures",
@@ -8367,35 +8395,8 @@
    "offer_price": 31.54,
    "platform": "default",
    "time": "2026-11-18T18:07:05+00:00"
-  },
-  {
-   "id": "v1|377656672809|0",
-   "title": "DOUBLE DRAGON  ZEEBO ON 32X  SOFTWARE - PAL - UNOFFICIAL PORT - FULLY BOXED ETC",
-   "label": "📦 32-game bundle at £0.89/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.37,
-   "value": 128,
-   "profit": 36.85,
-   "roi": 1.299,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 598,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377656672809?hash=item57ee178229:g:EakAAeSw6DFq~dqM",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=DOUBLE%20DRAGON%20%20ZEEBO%20ON%2032X%20%20SOFTWARE%20%20%20PAL%20%20%20UNOFFICIAL%20PORT%20%20%20FULLY%20BOXED%20ETC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EakAAeSw6DFq~dqM/s-l225.jpg",
-   "listed": "2026-11-18T17:08:39.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-18T17:13:04+00:00"
   }
  ],
- "updated": "2026-12-10T09:27:07+00:00",
- "pushed": "2026-12-10T09:27:07+00:00"
+ "updated": "2026-12-10T09:31:06+00:00",
+ "pushed": "2026-12-10T09:31:06+00:00"
 }
