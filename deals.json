@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|880195920908|0",
+   "title": "Nintendo Pokémon HeartGold Version for Nintendo DS Game Cartridge (NTR-IPKP-EUR)",
+   "label": "🔥 Pokemon HeartGold",
+   "verdict": "🟡 CONSIDER",
+   "cost": 41.36,
+   "value": 80.0,
+   "profit": 24.1,
+   "roi": 0.583,
+   "margin": 0.301,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 1 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £80"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880195920908?hash=itemccefc3e40c:g:CpMAAeSwD-xrGx0Y",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pok%C3%A9mon%20HeartGold%20Version%20for%20Nintendo%20DS%20Game%20Cartridge%20%20NTR%20IPKP%20EUR%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CpMAAeSwD-xrGx0Y/s-l225.jpg",
+   "listed": "2026-12-10T21:44:10.000Z",
+   "sell_costs": 14.54,
+   "market_p25": 80.0,
+   "market_n": 23,
+   "offer_price": 32.86,
+   "platform": "ds",
+   "time": "2026-12-10T21:49:07+00:00"
+  },
+  {
    "id": "v1|801028481005|0",
    "title": "Sony PlayStation 4 Home Console - Black, HDMI & USB-A Connectivity",
    "label": "🔥 PS4 console",
@@ -8379,35 +8409,8 @@
    "offer_price": 31.54,
    "platform": "ps4",
    "time": "2026-11-19T20:23:06+00:00"
-  },
-  {
-   "id": "v1|880133773939|0",
-   "title": "X18 PS3 Bundle Watch Dogs Call Of Duty Little Big Planet Battlefield Saints Row",
-   "label": "📦 18-game bundle at £0.79/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 14.18,
-   "value": 72,
-   "profit": 9.2,
-   "roi": 0.649,
-   "margin": 0.128,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 1079,
-   "flags": [
-    "⚠️ Bundle value is a guess (18 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880133773939?hash=itemccec0f9a73:g:Ka0AAeSwmPlq~1e9",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=X18%20PS3%20Bundle%20Watch%20Dogs%20Call%20Of%20Duty%20Little%20Big%20Planet%20Battlefield%20Saints%20Row&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Ka0AAeSwmPlq~1e9/s-l225.jpg",
-   "listed": "2026-11-19T20:13:33.000Z",
-   "sell_costs": 48.62,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "ps3",
-   "time": "2026-11-19T20:19:05+00:00"
   }
  ],
- "updated": "2026-12-10T21:45:07+00:00",
- "pushed": "2026-12-10T21:45:07+00:00"
+ "updated": "2026-12-10T21:49:07+00:00",
+ "pushed": "2026-12-10T21:49:07+00:00"
 }
