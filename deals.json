@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|801028495151|0",
+   "title": "Sony PlayStation 4 PS4 Console 500GB Black CUH-1001A HDMI USB-A",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 52.71,
+   "value": 109.99,
+   "profit": 34.4,
+   "roi": 0.653,
+   "margin": 0.313,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £110"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801028495151?hash=itemba8104d72f:g:D-AAAeSwMBFrGx3S",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20CUH%201001A%20HDMI%20USB%20A&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/D-AAAeSwMBFrGx3S/s-l225.jpg",
+   "listed": "2026-12-10T21:47:53.000Z",
+   "sell_costs": 22.88,
+   "market_p25": 109.99,
+   "market_n": 13,
+   "offer_price": 40.38,
+   "platform": "ps4",
+   "time": "2026-12-10T21:53:06+00:00"
+  },
+  {
    "id": "v1|880195920908|0",
    "title": "Nintendo Pokémon HeartGold Version for Nintendo DS Game Cartridge (NTR-IPKP-EUR)",
    "label": "🔥 Pokemon HeartGold",
@@ -8381,36 +8409,8 @@
    "offer_price": 14.44,
    "platform": "ds",
    "time": "2026-11-19T20:41:05+00:00"
-  },
-  {
-   "id": "v1|336906127735|0",
-   "title": "Sony PlayStation 4 PS4 Console 500GB Black Wi‑Fi 1080p Console Only",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 43.75,
-   "value": 79.95,
-   "profit": 17.17,
-   "roi": 0.392,
-   "margin": 0.215,
-   "condition": "Used",
-   "seller_pct": 97.6,
-   "seller_score": 40,
-   "flags": [
-    "⚠️ Seller trust low (97.6% · 40 reviews)",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336906127735?hash=item4e712b8977:g:ZlUAAeSwwzVq~1jr",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20Wi%20Fi%201080p%20Console%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ZlUAAeSwwzVq~1jr/s-l225.jpg",
-   "listed": "2026-11-19T20:17:40.000Z",
-   "sell_costs": 19.03,
-   "market_p25": 79.95,
-   "market_n": 17,
-   "offer_price": 31.54,
-   "platform": "ps4",
-   "time": "2026-11-19T20:23:06+00:00"
   }
  ],
- "updated": "2026-12-10T21:49:07+00:00",
- "pushed": "2026-12-10T21:49:07+00:00"
+ "updated": "2026-12-10T21:53:06+00:00",
+ "pushed": "2026-12-10T21:53:06+00:00"
 }
