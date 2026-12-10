@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|860137947074|0",
+   "title": "Legend of Zelda: The Minish Cap (Game Boy Advance, 2005) GBA",
+   "label": "Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.99,
+   "value": 30.65,
+   "profit": 10.44,
+   "roi": 0.87,
+   "margin": 0.341,
+   "condition": "New",
+   "seller_pct": 96.7,
+   "seller_score": 739,
+   "flags": [
+    "⚠️ Seller trust low (96.7% · 739 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £31"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860137947074?_skw=Zelda+Minish+Cap&hash=itemc844377fc2:g:kvsAAeSwpQ1q9e42",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Legend%20of%20Zelda%20%20The%20Minish%20Cap%20%20Game%20Boy%20Advance%20%202005%20%20GBA&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/kvsAAeSwpQ1q9e42/s-l225.jpg",
+   "listed": "2026-11-12T16:50:36.000Z",
+   "sell_costs": 8.22,
+   "market_p25": 30.65,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-10T17:07:53+00:00"
+  },
+  {
    "id": "v1|287791325798|0",
    "title": "Family Games Compendium 20 Games on 3 Discs PlayStation PS1 PAL",
    "label": "📦 20-game bundle at £0.70/game",
@@ -8366,36 +8397,8 @@
    "offer_price": 18.27,
    "platform": "default",
    "time": "2026-11-19T14:19:05+00:00"
-  },
-  {
-   "id": "v1|940105389223|0",
-   "title": "BROKEN Nintendo 3DS XL  Animal Crossing New Leaf Special Edition Boxed ",
-   "label": "🔥 New Nintendo 3DS XL",
-   "verdict": "🟢 BUY",
-   "cost": 56.08,
-   "value": 160,
-   "profit": 74.64,
-   "roi": 1.331,
-   "margin": 0.466,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 100,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £231"
-   ],
-   "url": "https://www.ebay.co.uk/itm/940105389223?hash=itemdae2a5d4a7:g:~k0AAeSwOeBq~vJj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=BROKEN%20Nintendo%203DS%20XL%20%20Animal%20Crossing%20New%20Leaf%20Special%20Edition%20Boxed%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/~k0AAeSwOeBq~vJj/s-l225.jpg",
-   "listed": "2026-11-19T12:58:24.000Z",
-   "sell_costs": 29.28,
-   "market_p25": 230.8,
-   "market_n": 19,
-   "offer_price": 44.8,
-   "platform": "3ds",
-   "time": "2026-11-19T13:03:06+00:00"
   }
  ],
- "updated": "2026-12-10T17:03:05+00:00",
- "pushed": "2026-12-10T17:03:05+00:00"
+ "updated": "2026-12-10T17:07:53+00:00",
+ "pushed": "2026-12-10T17:07:53+00:00"
 }
