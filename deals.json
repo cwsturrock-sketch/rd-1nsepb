@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801028481005|0",
+   "title": "Sony PlayStation 4 Home Console - Black, HDMI & USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 52.71,
+   "value": 109.99,
+   "profit": 34.4,
+   "roi": 0.653,
+   "margin": 0.313,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £110"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801028481005?hash=itemba81049fed:g:wh0AAeSwE2RrGxsd",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20%20%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/wh0AAeSwE2RrGxsd/s-l225.jpg",
+   "listed": "2026-12-10T21:41:35.000Z",
+   "sell_costs": 22.88,
+   "market_p25": 109.99,
+   "market_n": 13,
+   "offer_price": 40.38,
+   "platform": "ps4",
+   "time": "2026-12-10T21:45:07+00:00"
+  },
+  {
    "id": "v1|407425235171|0",
    "title": "Bundle of 54 Xbox 360 games, including Halo Forza and many more.",
    "label": "📦 54-game bundle at £1.10/game",
@@ -8377,35 +8406,8 @@
    "offer_price": null,
    "platform": "ps3",
    "time": "2026-11-19T20:19:05+00:00"
-  },
-  {
-   "id": "v1|237192968536|0",
-   "title": "Nintendo Switch HAC-001 32GB Grey/Black Console w/ Grey Joy-Cons Wi-Fi 2017.",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.68,
-   "value": 83.88,
-   "profit": 18.66,
-   "roi": 0.409,
-   "margin": 0.223,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 251,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £84"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237192968536?hash=item3739cd7958:g:ssgAAeSwcuhq~0lM",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%2032GB%20Grey%20Black%20Console%20w%20%20Grey%20Joy%20Cons%20Wi%20Fi%202017%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ssgAAeSwcuhq~0lM/s-l225.jpg",
-   "listed": "2026-11-19T19:11:50.000Z",
-   "sell_costs": 19.54,
-   "market_p25": 83.88,
-   "market_n": 18,
-   "offer_price": 35.95,
-   "platform": "switch",
-   "time": "2026-11-19T19:17:06+00:00"
   }
  ],
- "updated": "2026-12-10T21:41:05+00:00",
- "pushed": "2026-12-10T21:41:05+00:00"
+ "updated": "2026-12-10T21:45:07+00:00",
+ "pushed": "2026-12-10T21:45:07+00:00"
 }
