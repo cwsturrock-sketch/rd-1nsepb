@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407426632220|0",
+   "title": "Nintendo Switch OLED Console Tablet Only - Poor Condition 048100229112",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟢 BUY",
+   "cost": 59.99,
+   "value": 161.85,
+   "profit": 72.34,
+   "roi": 1.206,
+   "margin": 0.447,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 5355,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £162"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407426632220?hash=item5edc850a1c:g:FVIAAeSw4h9rG9ea",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20Only%20%20%20Poor%20Condition%20048100229112&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/FVIAAeSw4h9rG9ea/s-l225.jpg",
+   "listed": "2026-12-11T11:04:06.000Z",
+   "sell_costs": 29.52,
+   "market_p25": 161.85,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T11:09:05+00:00"
+  },
+  {
    "id": "v1|880197455139|0",
    "title": "Nintendo Switch HAC-001 Handheld Console Tablet Only",
    "label": "🔥 Nintendo Switch console",
@@ -8373,37 +8401,8 @@
    "offer_price": 55.25,
    "platform": "megadrive",
    "time": "2026-11-20T09:51:05+00:00"
-  },
-  {
-   "id": "v1|117531920569|0",
-   "title": "Nintendo GameCube Black Console console only- UNTESTED",
-   "label": "🔥 GameCube console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 24.99,
-   "value": 48.949999999999996,
-   "profit": 8.89,
-   "roi": 0.356,
-   "margin": 0.182,
-   "condition": "For parts or not working",
-   "seller_pct": 99.7,
-   "seller_score": 8733,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £49"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117531920569?hash=item1b5d72c8b9:g:utEAAeSwUoZrAA0C",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20GameCube%20Black%20Console%20console%20only%20%20UNTESTED&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/utEAAeSwUoZrAA0C/s-l225.jpg",
-   "listed": "2026-11-20T09:05:23.000Z",
-   "sell_costs": 15.07,
-   "market_p25": 48.949999999999996,
-   "market_n": 11,
-   "offer_price": 21.24,
-   "platform": "gamecube",
-   "time": "2026-11-20T09:09:06+00:00"
   }
  ],
- "updated": "2026-12-11T11:01:05+00:00",
- "pushed": "2026-12-11T11:01:05+00:00"
+ "updated": "2026-12-11T11:09:05+00:00",
+ "pushed": "2026-12-11T11:09:05+00:00"
 }
