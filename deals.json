@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|840211848682|0",
+   "title": "Nintendo Switch Console Official Power supply 256gb SD Card",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 75.0,
+   "value": 130,
+   "profit": 29.56,
+   "roi": 0.394,
+   "margin": 0.227,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2662,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840211848682?hash=itemc3a0875dea:g:FowAAeSwSKZrG9r~",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Official%20Power%20supply%20256gb%20SD%20Card&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/FowAAeSwSKZrG9r~/s-l225.jpg",
+   "listed": "2026-12-11T11:19:26.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.99,
+   "market_n": 16,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T11:23:05+00:00"
+  },
+  {
    "id": "v1|407426632220|0",
    "title": "Nintendo Switch OLED Console Tablet Only - Poor Condition 048100229112",
    "label": "🔥 Nintendo Switch OLED console",
@@ -8374,35 +8402,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-11-20T10:17:06+00:00"
-  },
-  {
-   "id": "v1|820376075692|0",
-   "title": "SEGA Mega Drive Ultimate Portable Game Player Handheld White 80 Games, working",
-   "label": "📦 80-game bundle at £0.85/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.38,
-   "value": 480,
-   "profit": 279.78,
-   "roi": 4.092,
-   "margin": 0.583,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 47,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820376075692?hash=itembf02397dac:g:DEcAAeSwh4prABNx",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Mega%20Drive%20Ultimate%20Portable%20Game%20Player%20Handheld%20White%2080%20Games%20%20working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/DEcAAeSwh4prABNx/s-l225.jpg",
-   "listed": "2026-11-20T09:46:11.000Z",
-   "sell_costs": 131.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 55.25,
-   "platform": "megadrive",
-   "time": "2026-11-20T09:51:05+00:00"
   }
  ],
- "updated": "2026-12-11T11:21:04+00:00",
- "pushed": "2026-12-11T11:21:04+00:00"
+ "updated": "2026-12-11T11:23:05+00:00",
+ "pushed": "2026-12-11T11:23:05+00:00"
 }
