@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801031261018|0",
+   "title": "Nintendo Switch HAC-001 Handheld Console - 32GB - Neon Blue/Red Joy-Con",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 69.98,
+   "value": 130,
+   "profit": 34.58,
+   "roi": 0.494,
+   "margin": 0.266,
+   "condition": "Used",
+   "seller_pct": 97.8,
+   "seller_score": 14771,
+   "flags": [
+    "⚠️ Seller trust low (97.8% · 14771 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801031261018?hash=itemba812f0b5a:g:244AAeSwn1lrHAam",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Handheld%20Console%20%20%2032GB%20%20%20Neon%20Blue%20Red%20Joy%20Con&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/244AAeSwn1lrHAam/s-l225.jpg",
+   "listed": "2026-12-11T14:21:38.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.99,
+   "market_n": 16,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T14:27:05+00:00"
+  },
+  {
    "id": "v1|407426922332|0",
    "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100230553",
    "label": "🔥 Nintendo Switch console",
@@ -8379,36 +8408,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-20T14:39:04+00:00"
-  },
-  {
-   "id": "v1|307292131030|0",
-   "title": "Nintendo 3DS game Chibi-Robo zip lash NEW",
-   "label": "🔥 Chibi-Robo",
-   "verdict": "🟢 BUY",
-   "cost": 8.17,
-   "value": 35,
-   "profit": 18.05,
-   "roi": 2.209,
-   "margin": 0.516,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 57,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 7 current UK listings start at £130"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307292131030?hash=item478c09ced6:g:vpgAAeSw4Qlq32xM",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%203DS%20game%20Chibi%20Robo%20zip%20lash%20NEW&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/vpgAAeSw4Qlq32xM/s-l225.jpg",
-   "listed": "2026-11-20T14:05:11.000Z",
-   "sell_costs": 8.78,
-   "market_p25": 130.0,
-   "market_n": 7,
-   "offer_price": null,
-   "platform": "3ds",
-   "time": "2026-11-20T14:11:08+00:00"
   }
  ],
- "updated": "2026-12-11T14:23:04+00:00",
- "pushed": "2026-12-11T14:23:04+00:00"
+ "updated": "2026-12-11T14:27:05+00:00",
+ "pushed": "2026-12-11T14:27:05+00:00"
 }
