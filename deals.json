@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|327503794783|0",
+   "title": "Nintendo Switch Lite Blue with Box - Minor Cosmetic - Free Postage",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 49.99,
+   "value": 87.79,
+   "profit": 17.76,
+   "roi": 0.355,
+   "margin": 0.202,
+   "condition": "For parts or not working",
+   "seller_pct": 99.9,
+   "seller_score": 12251,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327503794783?hash=item4c40bf525f:g:uZYAAeSw1xtrHEQA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20with%20Box%20%20%20Minor%20Cosmetic%20%20%20Free%20Postage&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/uZYAAeSw1xtrHEQA/s-l225.jpg",
+   "listed": "2026-12-11T19:47:42.000Z",
+   "sell_costs": 20.04,
+   "market_p25": 87.79,
+   "market_n": 27,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T19:51:06+00:00"
+  },
+  {
    "id": "v1|168921013989|0",
    "title": "Nintendo The Legend of Zelda: A Link to the Past / Four Swords (GBA)",
    "label": "🔥 Zelda Four Swords Adventures",
@@ -8381,36 +8408,8 @@
    "offer_price": 14.44,
    "platform": "ds",
    "time": "2026-11-21T20:49:06+00:00"
-  },
-  {
-   "id": "v1|128209090701|0",
-   "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.64,
-   "value": 103.39,
-   "profit": 25.72,
-   "roi": 0.462,
-   "margin": 0.249,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3789,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £103"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128209090701?hash=item1dd9db788d:g:b5UAAeSwHrRrAf8s",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20slight%20easy%20fix%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/b5UAAeSwHrRrAf8s/s-l225.jpg",
-   "listed": "2026-11-21T20:31:24.000Z",
-   "sell_costs": 22.03,
-   "market_p25": 103.39,
-   "market_n": 21,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-21T20:35:05+00:00"
   }
  ],
- "updated": "2026-12-11T19:49:05+00:00",
- "pushed": "2026-12-11T19:49:05+00:00"
+ "updated": "2026-12-11T19:51:06+00:00",
+ "pushed": "2026-12-11T19:51:06+00:00"
 }
