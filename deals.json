@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960300508091|0",
+   "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working ",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.99,
+   "value": 103.39,
+   "profit": 31.37,
+   "roi": 0.627,
+   "margin": 0.303,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 3505,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960300508091?hash=itemdf965ee3bb:g:RnoAAeSwyCNrHGFO",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20HAC%20001%2001%20%20%20%20Console%20Only%20%20%20Tested%20%20%20Working%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/RnoAAeSwyCNrHGFO/s-l225.jpg",
+   "listed": "2026-12-11T20:47:47.000Z",
+   "sell_costs": 22.03,
+   "market_p25": 103.39,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T20:51:34+00:00"
+  },
+  {
    "id": "v1|327503794783|0",
    "title": "Nintendo Switch Lite Blue with Box - Minor Cosmetic - Free Postage",
    "label": "🔥 Nintendo Switch Lite",
@@ -8378,38 +8405,8 @@
    "offer_price": null,
    "platform": "ps1",
    "time": "2026-11-21T21:35:05+00:00"
-  },
-  {
-   "id": "v1|307294290985|0",
-   "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon Platinum",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.99,
-   "value": 38.5,
-   "profit": 12.28,
-   "roi": 0.723,
-   "margin": 0.319,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 112,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £39"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307294290985?hash=item478c2ac429:g:nY8AAeSweipq~19F",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Platinum%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/nY8AAeSweipq~19F/s-l225.jpg",
-   "listed": "2026-11-21T20:43:29.000Z",
-   "sell_costs": 9.23,
-   "market_p25": 38.89,
-   "market_n": 22,
-   "offer_price": 14.44,
-   "platform": "ds",
-   "time": "2026-11-21T20:49:06+00:00"
   }
  ],
- "updated": "2026-12-11T20:49:38+00:00",
- "pushed": "2026-12-11T20:49:38+00:00"
+ "updated": "2026-12-11T20:51:34+00:00",
+ "pushed": "2026-12-11T20:51:34+00:00"
 }
