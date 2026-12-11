@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|407426922332|0",
+   "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100230553",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.99,
+   "value": 130,
+   "profit": 54.57,
+   "roi": 1.092,
+   "margin": 0.42,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 5355,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407426922332?hash=item5edc89775c:g:I84AAeSwef1rG~10",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20HAC%20001%2001%20%20%20%20Console%20Only%20%20%20Tested%20%20%20Working%20048100230553&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/I84AAeSwef1rG~10/s-l225.jpg",
+   "listed": "2026-12-11T13:43:42.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.99,
+   "market_n": 16,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T13:47:06+00:00"
+  },
+  {
    "id": "v1|407426913874|0",
    "title": "Sony PlayStation 4 PS4 Console Black CUH-2216A (Turns On, Not Fully Tested)",
    "label": "🔥 PS4 console",
@@ -8380,35 +8407,8 @@
    "offer_price": null,
    "platform": "3ds",
    "time": "2026-11-20T14:11:08+00:00"
-  },
-  {
-   "id": "v1|377661834765|0",
-   "title": "WOLFENSTEIN 3D - PROJECT TOTENGRAEBER ON 32X  SOFTWARE - PAL - UNOFFICIAL PORT",
-   "label": "📦 32-game bundle at £0.89/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.37,
-   "value": 128,
-   "profit": 36.85,
-   "roi": 1.299,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 599,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377661834765?hash=item57ee66460d:g:3nsAAeSwwbJrAEQk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WOLFENSTEIN%203D%20%20%20PROJECT%20TOTENGRAEBER%20ON%2032X%20%20SOFTWARE%20%20%20PAL%20%20%20UNOFFICIAL%20PORT&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/3nsAAeSwwbJrAEQk/s-l225.jpg",
-   "listed": "2026-11-20T13:08:52.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-20T13:13:05+00:00"
   }
  ],
- "updated": "2026-12-11T13:37:07+00:00",
- "pushed": "2026-12-11T13:37:07+00:00"
+ "updated": "2026-12-11T13:47:06+00:00",
+ "pushed": "2026-12-11T13:47:06+00:00"
 }
