@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801032030459|0",
+   "title": "Nintendo Switch Lite Blue with Box - Minor Cosmetic - Free Postage",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 49.99,
+   "value": 87.79,
+   "profit": 17.76,
+   "roi": 0.355,
+   "margin": 0.202,
+   "condition": "For parts or not working",
+   "seller_pct": 99.9,
+   "seller_score": 12251,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801032030459?hash=itemba813ac8fb:g:uZYAAeSw1xtrHEQA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20with%20Box%20%20%20Minor%20Cosmetic%20%20%20Free%20Postage&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/uZYAAeSw1xtrHEQA/s-l225.jpg",
+   "listed": "2026-12-11T18:45:26.000Z",
+   "sell_costs": 20.04,
+   "market_p25": 87.79,
+   "market_n": 27,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-11T18:51:06+00:00"
+  },
+  {
    "id": "v1|336938640263|0",
    "title": "Nintendo Switch Game, Mario Kart 8 Deluxe",
    "label": "🔥 Mario Kart 8 Deluxe",
@@ -8378,36 +8405,8 @@
    "offer_price": 22.7,
    "platform": "switch",
    "time": "2026-11-21T20:33:05+00:00"
-  },
-  {
-   "id": "v1|860164361086|0",
-   "title": "Sony PlayStation 2 PS2 Black Console Bundle DualShock 2 & 8MB MagicGate",
-   "label": "📦 Bundle incl. PS2 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.15,
-   "value": 40,
-   "profit": 9.93,
-   "roi": 0.615,
-   "margin": 0.248,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 48,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £59"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860164361086?hash=itemc845ca8b7e:g:peUAAeSwspVrAWZr",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%202%20PS2%20Black%20Console%20Bundle%20DualShock%202%20%20%208MB%20MagicGate&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/peUAAeSwspVrAWZr/s-l225.jpg",
-   "listed": "2026-11-21T09:39:30.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 59.339999999999996,
-   "market_n": 13,
-   "offer_price": 13.73,
-   "platform": "ps2",
-   "time": "2026-11-21T09:43:06+00:00"
   }
  ],
- "updated": "2026-12-11T18:45:04+00:00",
- "pushed": "2026-12-11T18:45:04+00:00"
+ "updated": "2026-12-11T18:51:06+00:00",
+ "pushed": "2026-12-11T18:51:06+00:00"
 }
