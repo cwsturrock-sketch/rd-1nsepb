@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336938640263|0",
+   "title": "Nintendo Switch Game, Mario Kart 8 Deluxe",
+   "label": "🔥 Mario Kart 8 Deluxe",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.36,
+   "value": 30,
+   "profit": 10.5,
+   "roi": 0.924,
+   "margin": 0.35,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 1035,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £31"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336938640263?hash=item4e731ba387:g:PlkAAeSwbuFrHDl0",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Game%20%20Mario%20Kart%208%20Deluxe&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/PlkAAeSwbuFrHDl0/s-l225.jpg",
+   "listed": "2026-12-11T17:58:22.000Z",
+   "sell_costs": 8.14,
+   "market_p25": 30.8,
+   "market_n": 27,
+   "offer_price": 7.36,
+   "platform": "switch",
+   "time": "2026-12-11T18:03:42+00:00"
+  },
+  {
    "id": "v1|820467624438|0",
    "title": "SEGA Dreamcast White Home Console",
    "label": "🔥 Dreamcast console",
@@ -8379,35 +8406,8 @@
    "offer_price": 13.73,
    "platform": "ps2",
    "time": "2026-11-21T09:43:06+00:00"
-  },
-  {
-   "id": "v1|128208247159|0",
-   "title": "Nintendo Switch Lite Blue Handheld Console 32GB 720p HD Region Free",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 40.04,
-   "value": 76.46,
-   "profit": 17.83,
-   "roi": 0.445,
-   "margin": 0.233,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 83,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £76"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128208247159?hash=item1dd9ce9977:g:f~QAAeSwBrBrAWSr",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20Handheld%20Console%2032GB%20720p%20HD%20Region%20Free&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/f~QAAeSwBrBrAWSr/s-l225.jpg",
-   "listed": "2026-11-21T09:33:25.000Z",
-   "sell_costs": 18.59,
-   "market_p25": 76.46,
-   "market_n": 26,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-21T09:37:06+00:00"
   }
  ],
- "updated": "2026-12-11T18:01:09+00:00",
- "pushed": "2026-12-11T18:01:09+00:00"
+ "updated": "2026-12-11T18:03:42+00:00",
+ "pushed": "2026-12-11T18:03:42+00:00"
 }
