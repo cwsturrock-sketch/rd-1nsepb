@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407426913874|0",
+   "title": "Sony PlayStation 4 PS4 Console Black CUH-2216A (Turns On, Not Fully Tested)",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 50.02,
+   "value": 89.89,
+   "profit": 19.56,
+   "roi": 0.391,
+   "margin": 0.218,
+   "condition": "Used",
+   "seller_pct": 98.4,
+   "seller_score": 202,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407426913874?hash=item5edc895652:g:2-oAAeSwIeRrG~sM",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20Black%20CUH%202216A%20%20Turns%20On%20%20Not%20Fully%20Tested%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/2-oAAeSwIeRrG~sM/s-l225.jpg",
+   "listed": "2026-12-11T13:33:52.000Z",
+   "sell_costs": 20.31,
+   "market_p25": 89.89,
+   "market_n": 18,
+   "offer_price": 37.72,
+   "platform": "ps4",
+   "time": "2026-12-11T13:37:07+00:00"
+  },
+  {
    "id": "v1|366802863960|636433604877",
    "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
    "label": "Pokemon Ruby / Sapphire",
@@ -8379,36 +8407,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-20T13:13:05+00:00"
-  },
-  {
-   "id": "v1|407376784784|0",
-   "title": "Power Stone 2 Sega Dreamcast Game",
-   "label": "🔥 Power Stone 2",
-   "verdict": "🟡 CONSIDER",
-   "cost": 32.76,
-   "value": 60,
-   "profit": 15.26,
-   "roi": 0.466,
-   "margin": 0.254,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 48,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £72"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407376784784?hash=item5ed98c6d90:g:EEYAAeSwI25rADW1",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Power%20Stone%202%20Sega%20Dreamcast%20Game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EEYAAeSwI25rADW1/s-l225.jpg",
-   "listed": "2026-11-20T11:57:55.000Z",
-   "sell_costs": 11.98,
-   "market_p25": 72.04,
-   "market_n": 8,
-   "offer_price": 25.35,
-   "platform": "dreamcast",
-   "time": "2026-11-20T12:01:06+00:00"
   }
  ],
- "updated": "2026-12-11T13:35:05+00:00",
- "pushed": "2026-12-11T13:35:05+00:00"
+ "updated": "2026-12-11T13:37:07+00:00",
+ "pushed": "2026-12-11T13:37:07+00:00"
 }
