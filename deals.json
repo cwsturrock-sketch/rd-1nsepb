@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960300635962|0",
+   "title": "Nintendo Switch Lite Dark Blue Handheld Console - READ DESC",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 43.16,
+   "value": 87.79,
+   "profit": 24.59,
+   "roi": 0.57,
+   "margin": 0.28,
+   "condition": "For parts or not working",
+   "seller_pct": 99.0,
+   "seller_score": 212,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960300635962?hash=itemdf9660d73a:g:SW0AAeSwb9prHGuF",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Dark%20Blue%20Handheld%20Console%20%20%20READ%20DESC&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/SW0AAeSwb9prHGuF/s-l225.jpg",
+   "listed": "2026-12-11T21:32:05.000Z",
+   "sell_costs": 20.04,
+   "market_p25": 87.79,
+   "market_n": 27,
+   "offer_price": 34.19,
+   "platform": "switch",
+   "time": "2026-12-11T21:37:07+00:00"
+  },
+  {
    "id": "v1|860225422409|0",
    "title": "Sony PSP-1004 Black Handheld Console PAL Wi‑Fi 32MB Storage Sony PSP",
    "label": "🔥 PSP console",
@@ -8378,35 +8405,8 @@
    "offer_price": 31.54,
    "platform": "ds",
    "time": "2026-11-22T10:35:06+00:00"
-  },
-  {
-   "id": "v1|137952215384|0",
-   "title": "Vintage Super Nintendo Entertainment System SNES Console",
-   "label": "🔥 NES console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 25.2,
-   "value": 51.28,
-   "profit": 10.72,
-   "roi": 0.425,
-   "margin": 0.209,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1303,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 6 current UK listings start at £51"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137952215384?hash=item201e97c158:g:PssAAeSwl3JrArtf",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Vintage%20Super%20Nintendo%20Entertainment%20System%20SNES%20Console&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/PssAAeSwl3JrArtf/s-l225.jpg",
-   "listed": "2026-11-22T10:03:22.000Z",
-   "sell_costs": 15.36,
-   "market_p25": 51.28,
-   "market_n": 6,
-   "offer_price": null,
-   "platform": "snes",
-   "time": "2026-11-22T10:09:08+00:00"
   }
  ],
- "updated": "2026-12-11T21:31:06+00:00",
- "pushed": "2026-12-11T21:31:06+00:00"
+ "updated": "2026-12-11T21:37:07+00:00",
+ "pushed": "2026-12-11T21:37:07+00:00"
 }
