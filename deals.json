@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|168921013989|0",
+   "title": "Nintendo The Legend of Zelda: A Link to the Past / Four Swords (GBA)",
+   "label": "🔥 Zelda Four Swords Adventures",
+   "verdict": "🟡 CONSIDER",
+   "cost": 12.99,
+   "value": 40,
+   "profit": 17.59,
+   "roi": 1.354,
+   "margin": 0.44,
+   "condition": "New",
+   "seller_pct": 92.1,
+   "seller_score": 110,
+   "flags": [
+    "⚠️ Seller trust low (92.1% · 110 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £81"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168921013989?hash=item27547a1ee5:g:2roAAeSwRkVrHE9m",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20The%20Legend%20of%20Zelda%20%20A%20Link%20to%20the%20Past%20%20%20Four%20Swords%20%20GBA%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/2roAAeSwRkVrHE9m/s-l225.jpg",
+   "listed": "2026-12-11T19:33:05.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 81.37,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-11T19:37:07+00:00"
+  },
+  {
    "id": "v1|801032030459|0",
    "title": "Nintendo Switch Lite Blue with Box - Minor Cosmetic - Free Postage",
    "label": "🔥 Nintendo Switch Lite",
@@ -8378,35 +8409,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-21T20:35:05+00:00"
-  },
-  {
-   "id": "v1|267850286149|0",
-   "title": "Nintendo Switch HAC-001(-01) 32GB 720p Wi-Fi USB-C Console Joy-Con Red/Black",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 30.08,
-   "value": 103.39,
-   "profit": 51.28,
-   "roi": 1.705,
-   "margin": 0.496,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 340,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £103"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267850286149?hash=item3e5d1f0445:g:z5EAAeSwdE9rAf1y",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20%2001%20%2032GB%20720p%20Wi%20Fi%20USB%20C%20Console%20Joy%20Con%20Red%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/z5EAAeSwdE9rAf1y/s-l225.jpg",
-   "listed": "2026-11-21T20:27:04.000Z",
-   "sell_costs": 22.03,
-   "market_p25": 103.39,
-   "market_n": 21,
-   "offer_price": 22.7,
-   "platform": "switch",
-   "time": "2026-11-21T20:33:05+00:00"
   }
  ],
- "updated": "2026-12-11T19:33:06+00:00",
- "pushed": "2026-12-11T19:33:06+00:00"
+ "updated": "2026-12-11T19:37:07+00:00",
+ "pushed": "2026-12-11T19:37:07+00:00"
 }
