@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|257894156022|0",
+   "title": "Nintendo GameCube Silver Console Console Only",
+   "label": "🔥 GameCube console",
+   "verdict": "🟢 BUY",
+   "cost": 25.4,
+   "value": 60,
+   "profit": 18.12,
+   "roi": 0.713,
+   "margin": 0.302,
+   "condition": "For parts or not working",
+   "seller_pct": 99.2,
+   "seller_score": 684,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 7 current UK listings start at £80"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257894156022?hash=item3c0bb086f6:g:HQQAAeSwfldrG-p4",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20GameCube%20Silver%20Console%20Console%20Only&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/HQQAAeSwfldrG-p4/s-l225.jpg",
+   "listed": "2026-12-11T12:22:57.000Z",
+   "sell_costs": 16.48,
+   "market_p25": 80.21,
+   "market_n": 7,
+   "offer_price": 18.72,
+   "platform": "gamecube",
+   "time": "2026-12-11T12:27:06+00:00"
+  },
+  {
    "id": "v1|840211848682|0",
    "title": "Nintendo Switch Console Official Power supply 256gb SD Card",
    "label": "🔥 Nintendo Switch console",
@@ -8373,37 +8401,8 @@
    "offer_price": 55.25,
    "platform": "megadrive",
    "time": "2026-11-20T10:37:07+00:00"
-  },
-  {
-   "id": "v1|287743442484|0",
-   "title": "Gameboy Color The Legend Of Zelda Oracle Of Ages.(Instruction Booklet Only)",
-   "label": "🔥 Zelda Oracle of Ages / Seasons",
-   "verdict": "🟡 CONSIDER",
-   "cost": 17.06,
-   "value": 40,
-   "profit": 13.52,
-   "roi": 0.792,
-   "margin": 0.338,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 2091,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 33 current UK listings start at £44"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287743442484?hash=item42fed87e34:g:ZXUAAeSwAA9rABuo",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Gameboy%20Color%20The%20Legend%20Of%20Zelda%20Oracle%20Of%20Ages%20%20Instruction%20Booklet%20Only%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ZXUAAeSwAA9rABuo/s-l225.jpg",
-   "listed": "2026-11-20T10:11:54.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 43.64,
-   "market_n": 33,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-20T10:17:06+00:00"
   }
  ],
- "updated": "2026-12-11T12:25:06+00:00",
- "pushed": "2026-12-11T12:25:06+00:00"
+ "updated": "2026-12-11T12:27:06+00:00",
+ "pushed": "2026-12-11T12:27:06+00:00"
 }
