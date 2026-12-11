@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|900163249724|0",
+   "title": "Xbox 360 Game Lot Bundle 46 Games Halo GTA Lego FIFA Racing Action Adventure",
+   "label": "📦 46-game bundle at £1.41/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 64.99,
+   "value": 184,
+   "profit": 42.06,
+   "roi": 0.647,
+   "margin": 0.229,
+   "condition": "Good",
+   "seller_pct": 99.7,
+   "seller_score": 22959,
+   "flags": [
+    "⚠️ Bundle value is a guess (46 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/900163249724?hash=itemd195e9263c:g:BccAAeSwI~VrHBPP",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Game%20Lot%20Bundle%2046%20Games%20Halo%20GTA%20Lego%20FIFA%20Racing%20Action%20Adventure&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/BccAAeSwI~VrHBPP/s-l225.jpg",
+   "listed": "2026-12-11T15:16:32.000Z",
+   "sell_costs": 76.95,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 51.0,
+   "platform": "xbox",
+   "time": "2026-12-11T15:19:44+00:00"
+  },
+  {
    "id": "v1|801031261018|0",
    "title": "Nintendo Switch HAC-001 Handheld Console - 32GB - Neon Blue/Red Joy-Con",
    "label": "🔥 Nintendo Switch console",
@@ -8381,35 +8408,8 @@
    "platform": "n64",
    "source": "sweep",
    "time": "2026-11-21T09:17:56+00:00"
-  },
-  {
-   "id": "v1|377662006800|0",
-   "title": "ATARI JAGUAR DOOM ON 32X  SOFTWARE - PAL - UNOFFICIAL PORT - FULLY BOXED ETC",
-   "label": "📦 32-game bundle at £0.89/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.37,
-   "value": 128,
-   "profit": 36.85,
-   "roi": 1.299,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 599,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377662006800?hash=item57ee68e610:g:-f8AAeSwj8drAFmd",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ATARI%20JAGUAR%20DOOM%20ON%2032X%20%20SOFTWARE%20%20%20PAL%20%20%20UNOFFICIAL%20PORT%20%20%20FULLY%20BOXED%20ETC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/-f8AAeSwj8drAFmd/s-l225.jpg",
-   "listed": "2026-11-20T14:33:46.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-20T14:39:04+00:00"
   }
  ],
- "updated": "2026-12-11T15:09:19+00:00",
- "pushed": "2026-12-11T15:09:19+00:00"
+ "updated": "2026-12-11T15:19:44+00:00",
+ "pushed": "2026-12-11T15:19:44+00:00"
 }
