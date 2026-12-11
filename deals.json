@@ -1,6 +1,67 @@
 {
  "deals": [
   {
+   "id": "v1|366802863960|636433604877",
+   "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
+   "label": "Pokemon Ruby / Sapphire",
+   "verdict": "🟡 CONSIDER",
+   "cost": 10.99,
+   "value": 40,
+   "profit": 19.59,
+   "roi": 1.783,
+   "margin": 0.49,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 30,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £43"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366802863960?_skw=Pokemon+Ruby+++Sapphire&var=636433604877&hash=item5567278758:g:eAwAAeSwlFtq4vM4",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=pokemon%20gameboy%20advance%20Emerald%20Firered%20Sapphire%20Leaf%20green%20Ruby%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/eAwAAeSwlFtq4vM4/s-l225.jpg",
+   "listed": "2026-11-11T23:22:12.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 42.71,
+   "market_n": 8,
+   "offer_price": null,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-11T13:13:50+00:00"
+  },
+  {
+   "id": "v1|128131822291|0",
+   "title": "SEGA Jet Set Radio Sega Dreamcast Game Disc Only MK-51058 Game Disc",
+   "label": "Jet Set Radio",
+   "verdict": "🟡 CONSIDER",
+   "cost": 12.35,
+   "value": 28.0,
+   "profit": 7.77,
+   "roi": 0.629,
+   "margin": 0.277,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 733,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £33"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128131822291?_skw=Jet+Set+Radio&hash=item1dd54072d3:g:xQMAAeSwB9ZqzXLO",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Jet%20Set%20Radio%20Sega%20Dreamcast%20Game%20Disc%20Only%20MK%2051058%20Game%20Disc&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xQMAAeSwB9ZqzXLO/s-l225.jpg",
+   "listed": "2026-10-12T23:53:49.000Z",
+   "sell_costs": 7.88,
+   "market_p25": 32.94,
+   "market_n": 21,
+   "offer_price": 9.18,
+   "platform": "dreamcast",
+   "source": "sweep",
+   "time": "2026-12-11T13:13:50+00:00"
+  },
+  {
    "id": "v1|257894156022|0",
    "title": "Nintendo GameCube Silver Console Console Only",
    "label": "🔥 GameCube console",
@@ -8346,63 +8407,8 @@
    "offer_price": 25.35,
    "platform": "dreamcast",
    "time": "2026-11-20T12:01:06+00:00"
-  },
-  {
-   "id": "v1|198810133961|0",
-   "title": "FIFA 22 PS4 Game Bundle with Killzone Shadow Fall & NBA 2K20 PEGI 3",
-   "label": "📦 22-game bundle at £0.96/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.23,
-   "value": 88,
-   "profit": 14.11,
-   "roi": 0.664,
-   "margin": 0.16,
-   "condition": "Very Good",
-   "seller_pct": 0.0,
-   "seller_score": 0,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 0 reviews)",
-    "⚠️ Bundle value is a guess (22 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/198810133961?hash=item2e4a01e5c9:g:8OcAAeSwyzhrADKG",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=FIFA%2022%20PS4%20Game%20Bundle%20with%20Killzone%20Shadow%20Fall%20%20%20NBA%202K20%20PEGI%203&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8OcAAeSwyzhrADKG/s-l225.jpg",
-   "listed": "2026-11-20T11:44:59.000Z",
-   "sell_costs": 52.66,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 15.55,
-   "platform": "ps4",
-   "time": "2026-11-20T11:49:04+00:00"
-  },
-  {
-   "id": "v1|820376218503|0",
-   "title": "SEGA Mega Drive Ultimate Portable Game Player Handheld White 80 Games, working",
-   "label": "📦 80-game bundle at £0.85/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.38,
-   "value": 480,
-   "profit": 279.78,
-   "roi": 4.092,
-   "margin": 0.583,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 47,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820376218503?hash=itembf023bab87:g:I~kAAeSwnbxrACBv",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Mega%20Drive%20Ultimate%20Portable%20Game%20Player%20Handheld%20White%2080%20Games%20%20working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/I~kAAeSwnbxrACBv/s-l225.jpg",
-   "listed": "2026-11-20T10:32:11.000Z",
-   "sell_costs": 131.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 55.25,
-   "platform": "megadrive",
-   "time": "2026-11-20T10:37:07+00:00"
   }
  ],
- "updated": "2026-12-11T13:01:04+00:00",
- "pushed": "2026-12-11T13:01:04+00:00"
+ "updated": "2026-12-11T13:13:50+00:00",
+ "pushed": "2026-12-11T13:13:50+00:00"
 }
