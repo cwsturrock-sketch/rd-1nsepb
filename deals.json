@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820467624438|0",
+   "title": "SEGA Dreamcast White Home Console",
+   "label": "🔥 Dreamcast console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 35.28,
+   "value": 70,
+   "profit": 16.96,
+   "roi": 0.481,
+   "margin": 0.242,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 57,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 6 current UK listings start at £100"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820467624438?hash=itembf07ae69f6:g:OTsAAeSwKdlrHDC2",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Dreamcast%20White%20Home%20Console&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OTsAAeSwKdlrHDC2/s-l225.jpg",
+   "listed": "2026-12-11T17:21:13.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 99.99,
+   "market_n": 6,
+   "offer_price": 27.11,
+   "platform": "dreamcast",
+   "time": "2026-12-11T17:25:57+00:00"
+  },
+  {
    "id": "v1|900163249724|0",
    "title": "Xbox 360 Game Lot Bundle 46 Games Halo GTA Lego FIFA Racing Action Adventure",
    "label": "📦 46-game bundle at £1.41/game",
@@ -8378,38 +8406,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-21T09:37:06+00:00"
-  },
-  {
-   "id": "v1|267658133916|0",
-   "title": "The Legend of Zelda: Majora's Mask (Nintendo 64, 2000)",
-   "label": "Zelda Majora's Mask (N64)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 15.64,
-   "value": 40,
-   "profit": 14.94,
-   "roi": 0.955,
-   "margin": 0.373,
-   "condition": "New",
-   "seller_pct": 99.4,
-   "seller_score": 646,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £60"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267658133916?_skw=Zelda+Majora%27s+Mask++&hash=item3e51ab019c:g:me4AAeSwLGBp9zHv",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20Majora%20s%20Mask%20%20Nintendo%2064%20%202000%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/me4AAeSwLGBp9zHv/s-l225.jpg",
-   "listed": "2026-05-03T11:32:23.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 60.39,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "n64",
-   "source": "sweep",
-   "time": "2026-11-21T09:17:56+00:00"
   }
  ],
- "updated": "2026-12-11T17:19:49+00:00",
- "pushed": "2026-12-11T17:19:49+00:00"
+ "updated": "2026-12-11T17:25:57+00:00",
+ "pushed": "2026-12-11T17:25:57+00:00"
 }
