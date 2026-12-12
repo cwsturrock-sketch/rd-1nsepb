@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377727723839|0",
+   "title": "Nintendo Switch Lite Yellow Handheld Console 32GB 720p Wi‑Fi USB-C 3.5mm",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 29.64,
+   "value": 93.38,
+   "profit": 42.99,
+   "roi": 1.45,
+   "margin": 0.46,
+   "condition": "For parts or not working",
+   "seller_pct": 99.7,
+   "seller_score": 388,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £93"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377727723839?hash=item57f253a93f:g:ka4AAeSwPQZrHb2l",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Yellow%20Handheld%20Console%2032GB%20720p%20Wi%20Fi%20USB%20C%203%205mm&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ka4AAeSwPQZrHb2l/s-l225.jpg",
+   "listed": "2026-12-12T21:36:02.000Z",
+   "sell_costs": 20.75,
+   "market_p25": 93.38,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-12T21:41:06+00:00"
+  },
+  {
    "id": "v1|377727180877|0",
    "title": "Nintendo Switch Lite Pink Handheld 32GB 720p Wi‑Fi USB C",
    "label": "🔥 Nintendo Switch Lite",
@@ -8378,35 +8405,8 @@
    "offer_price": null,
    "platform": "ds",
    "time": "2026-11-22T17:37:09+00:00"
-  },
-  {
-   "id": "v1|820384760370|0",
-   "title": "Commodore 64 (C64)  Format Power Pack Bundle joblot x 32 around 50 full games ",
-   "label": "📦 32-game bundle at £1.41/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.2,
-   "value": 128,
-   "profit": 20.02,
-   "roi": 0.443,
-   "margin": 0.156,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 2377,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820384760370?hash=itembf02be0232:g:y10AAeSw9h5rAyaw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Commodore%2064%20%20C64%20%20%20Format%20Power%20Pack%20Bundle%20joblot%20x%2032%20around%2050%20full%20games%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/y10AAeSw9h5rAyaw/s-l225.jpg",
-   "listed": "2026-11-22T17:33:03.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-22T17:37:09+00:00"
   }
  ],
- "updated": "2026-12-12T21:37:07+00:00",
- "pushed": "2026-12-12T21:37:07+00:00"
+ "updated": "2026-12-12T21:41:06+00:00",
+ "pushed": "2026-12-12T21:41:06+00:00"
 }
