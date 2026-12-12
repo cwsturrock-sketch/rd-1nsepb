@@ -1,6 +1,64 @@
 {
  "deals": [
   {
+   "id": "v1|880199901364|0",
+   "title": "Nintendo Switch OLED Console Tablet - Tested - Fully Working",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟢 BUY",
+   "cost": 83.64,
+   "value": 172.9,
+   "profit": 58.33,
+   "roi": 0.697,
+   "margin": 0.337,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 530,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £173"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880199901364?hash=itemccf000a0b4:g:U8oAAeSwhAhrHM38",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20%20%20Tested%20%20%20Fully%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/U8oAAeSwhAhrHM38/s-l225.jpg",
+   "listed": "2026-12-12T08:37:20.000Z",
+   "sell_costs": 30.93,
+   "market_p25": 172.9,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-12T09:31:51+00:00"
+  },
+  {
+   "id": "v1|267658133916|0",
+   "title": "The Legend of Zelda: Majora's Mask (Nintendo 64, 2000)",
+   "label": "Zelda Majora's Mask (N64)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 15.64,
+   "value": 40,
+   "profit": 14.94,
+   "roi": 0.955,
+   "margin": 0.373,
+   "condition": "New",
+   "seller_pct": 99.5,
+   "seller_score": 674,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267658133916?_skw=Zelda+Majora%27s+Mask++&hash=item3e51ab019c:g:me4AAeSwLGBp9zHv",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20Majora%20s%20Mask%20%20Nintendo%2064%20%202000%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/me4AAeSwLGBp9zHv/s-l225.jpg",
+   "listed": "2026-05-03T11:32:23.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 52.7,
+   "market_n": 12,
+   "offer_price": null,
+   "platform": "n64",
+   "source": "sweep",
+   "time": "2026-12-12T09:31:51+00:00"
+  },
+  {
    "id": "v1|960300635962|0",
    "title": "Nintendo Switch Lite Dark Blue Handheld Console - READ DESC",
    "label": "🔥 Nintendo Switch Lite",
@@ -8348,65 +8406,8 @@
    "offer_price": 29.75,
    "platform": "ps4",
    "time": "2026-11-22T14:03:05+00:00"
-  },
-  {
-   "id": "v1|860167371069|0",
-   "title": "Sony PlayStation 4 PS4 500GB PAL Console CUH-1115A Black 1080p Blu-Ray",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 43.38,
-   "value": 79.99,
-   "profit": 17.57,
-   "roi": 0.405,
-   "margin": 0.22,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 80,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860167371069?hash=itemc845f8793d:g:wqkAAeSwOwVrAhQf",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20500GB%20PAL%20Console%20CUH%201115A%20Black%201080p%20Blu%20Ray&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wqkAAeSwOwVrAhQf/s-l225.jpg",
-   "listed": "2026-11-22T11:57:52.000Z",
-   "sell_costs": 19.04,
-   "market_p25": 79.99,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-22T12:03:07+00:00"
-  },
-  {
-   "id": "v1|336910476267|0",
-   "title": "Nintendo Pokémon SoulSilver Version Game Cartridge for Nintendo DS NTR-IPGP-EUR",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.8,
-   "value": 72.75,
-   "profit": 19.34,
-   "roi": 0.486,
-   "margin": 0.266,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 218,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £73"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336910476267?hash=item4e716de3eb:g:n4cAAeSw5HhrAsRH",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pok%C3%A9mon%20SoulSilver%20Version%20Game%20Cartridge%20for%20Nintendo%20DS%20NTR%20IPGP%20EUR&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/n4cAAeSw5HhrAsRH/s-l225.jpg",
-   "listed": "2026-11-22T10:31:56.000Z",
-   "sell_costs": 13.61,
-   "market_p25": 72.75,
-   "market_n": 18,
-   "offer_price": 31.54,
-   "platform": "ds",
-   "time": "2026-11-22T10:35:06+00:00"
   }
  ],
- "updated": "2026-12-11T21:37:07+00:00",
- "pushed": "2026-12-11T21:37:07+00:00"
+ "updated": "2026-12-12T09:31:51+00:00",
+ "pushed": "2026-12-12T09:31:51+00:00"
 }
