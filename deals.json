@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|237244835482|0",
+   "title": "Tactics Ogre Reborn PlayStation PS5",
+   "label": "🔥 Tactics Ogre",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.7,
+   "value": 30,
+   "profit": 7.16,
+   "roi": 0.487,
+   "margin": 0.239,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 1297,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £40"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237244835482?hash=item373ce4e69a:g:ZZ8AAOSw0ydjnGcr",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Tactics%20Ogre%20Reborn%20PlayStation%20PS5&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ZZ8AAOSw0ydjnGcr/s-l225.jpg",
+   "listed": "2026-12-12T21:38:00.000Z",
+   "sell_costs": 8.14,
+   "market_p25": 40.470000000000006,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "ps5",
+   "time": "2026-12-12T21:43:07+00:00"
+  },
+  {
    "id": "v1|377727723839|0",
    "title": "Nintendo Switch Lite Yellow Handheld Console 32GB 720p Wi‑Fi USB-C 3.5mm",
    "label": "🔥 Nintendo Switch Lite",
@@ -8376,37 +8405,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-11-22T17:45:06+00:00"
-  },
-  {
-   "id": "v1|128210738037|0",
-   "title": "Pokemon SoulSilver Cartridge NDS Game",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 73.49,
-   "profit": 37.79,
-   "roi": 1.719,
-   "margin": 0.514,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 162,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £73"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128210738037?hash=item1dd9f49b75:g:m2gAAeSwBhZrAydP",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20Cartridge%20NDS%20Game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/m2gAAeSwBhZrAydP/s-l225.jpg",
-   "listed": "2026-11-22T17:33:37.000Z",
-   "sell_costs": 13.71,
-   "market_p25": 73.49,
-   "market_n": 19,
-   "offer_price": null,
-   "platform": "ds",
-   "time": "2026-11-22T17:37:09+00:00"
   }
  ],
- "updated": "2026-12-12T21:41:06+00:00",
- "pushed": "2026-12-12T21:41:06+00:00"
+ "updated": "2026-12-12T21:43:07+00:00",
+ "pushed": "2026-12-12T21:43:07+00:00"
 }
