@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|820470954500|0",
+   "title": "Sega Mega Drive Flashback HD Console 85 Games",
+   "label": "📦 85-game bundle at £0.85/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 72.38,
+   "value": 510,
+   "profit": 299.44,
+   "roi": 4.137,
+   "margin": 0.587,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 741,
+   "flags": [
+    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820470954500?hash=itembf07e13a04:g:VaEAAeSw2L5rHS7O",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sega%20Mega%20Drive%20Flashback%20HD%20Console%2085%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/VaEAAeSw2L5rHS7O/s-l225.jpg",
+   "listed": "2026-12-12T11:26:35.000Z",
+   "sell_costs": 138.18,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-12-12T11:31:05+00:00"
+  },
+  {
    "id": "v1|880199901364|0",
    "title": "Nintendo Switch OLED Console Tablet - Tested - Fully Working",
    "label": "🔥 Nintendo Switch OLED console",
@@ -8378,36 +8405,8 @@
    "offer_price": 27.11,
    "platform": "ps4",
    "time": "2026-11-22T15:21:05+00:00"
-  },
-  {
-   "id": "v1|407381310386|0",
-   "title": "Sony PlayStation 4 PS4 Console Black Only ! UNTESTED !",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 40.21,
-   "value": 79.99,
-   "profit": 20.74,
-   "roi": 0.516,
-   "margin": 0.259,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 67,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407381310386?hash=item5ed9d17bb2:g:pxQAAeSwuIJrAvSG",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20Black%20Only%20%20%20UNTESTED%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/pxQAAeSwuIJrAvSG/s-l225.jpg",
-   "listed": "2026-11-22T13:58:48.000Z",
-   "sell_costs": 19.04,
-   "market_p25": 79.99,
-   "market_n": 14,
-   "offer_price": 29.75,
-   "platform": "ps4",
-   "time": "2026-11-22T14:03:05+00:00"
   }
  ],
- "updated": "2026-12-12T11:27:04+00:00",
- "pushed": "2026-12-12T11:27:04+00:00"
+ "updated": "2026-12-12T11:31:05+00:00",
+ "pushed": "2026-12-12T11:31:05+00:00"
 }
