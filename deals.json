@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|880200340624|0",
+   "title": "21 x Xbox 360 Games Bundle Most have scratches Untested ",
+   "label": "📦 21-game bundle at £0.69/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.51,
+   "value": 84,
+   "profit": 17.84,
+   "roi": 1.229,
+   "margin": 0.212,
+   "condition": "Acceptable",
+   "seller_pct": 100.0,
+   "seller_score": 2427,
+   "flags": [
+    "⚠️ Bundle value is a guess (21 games from the title × an average price): check the photos for what's actually in it",
+    "⚠️ Untested"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880200340624?hash=itemccf0075490:g:9yMAAeSwCNhrHUhh",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=21%20x%20Xbox%20360%20Games%20Bundle%20Most%20have%20scratches%20Untested%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/9yMAAeSwCNhrHUhh/s-l225.jpg",
+   "listed": "2026-12-12T13:19:03.000Z",
+   "sell_costs": 51.65,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "xbox",
+   "time": "2026-12-12T13:23:04+00:00"
+  },
+  {
    "id": "v1|147725930933|0",
    "title": "Assassin's Creed Brotherhood & Star Wars Force unleashed 2 Xbox 360 PAL 18 games",
    "label": "📦 18-game bundle at £0.41/game",
@@ -8376,36 +8404,8 @@
    "offer_price": null,
    "platform": "xbox",
    "time": "2026-11-22T15:49:05+00:00"
-  },
-  {
-   "id": "v1|128210530287|0",
-   "title": "*** ZELDA LINK TO THE PAST FOUR SWORDS - PAL NINTENDO GAME BOY ADVANCE CART ***",
-   "label": "🔥 Zelda Four Swords Adventures",
-   "verdict": "🟡 CONSIDER",
-   "cost": 20.99,
-   "value": 40,
-   "profit": 9.59,
-   "roi": 0.457,
-   "margin": 0.24,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 855,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128210530287?hash=item1dd9f16fef:g:dVUAAeSwAnNrAwcx",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20%20%20%20ZELDA%20LINK%20TO%20THE%20PAST%20FOUR%20SWORDS%20%20%20PAL%20NINTENDO%20GAME%20BOY%20ADVANCE%20CART%20%20%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/dVUAAeSwAnNrAwcx/s-l225.jpg",
-   "listed": "2026-11-22T15:18:12.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 79.5,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-22T15:23:05+00:00"
   }
  ],
- "updated": "2026-12-12T13:21:04+00:00",
- "pushed": "2026-12-12T13:21:04+00:00"
+ "updated": "2026-12-12T13:23:04+00:00",
+ "pushed": "2026-12-12T13:23:04+00:00"
 }
