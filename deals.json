@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|168922729342|0",
+   "title": "Nintendo Switch Home Console - Black, HDMI & USB Connectivity",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 50.88,
+   "value": 119.9,
+   "profit": 44.87,
+   "roi": 0.882,
+   "margin": 0.374,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 728,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168922729342?hash=item2754944b7e:g:T0sAAeSwt5ZrHWTA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Home%20Console%20%20%20Black%20%20HDMI%20%20%20USB%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/T0sAAeSwt5ZrHWTA/s-l225.jpg",
+   "listed": "2026-12-12T15:14:39.000Z",
+   "sell_costs": 24.15,
+   "market_p25": 119.9,
+   "market_n": 16,
+   "offer_price": 40.38,
+   "platform": "switch",
+   "time": "2026-12-12T15:19:06+00:00"
+  },
+  {
    "id": "v1|880200340624|0",
    "title": "21 x Xbox 360 Games Bundle Most have scratches Untested ",
    "label": "📦 21-game bundle at £0.69/game",
@@ -8377,35 +8406,8 @@
    "offer_price": 12.81,
    "platform": "3ds",
    "time": "2026-11-22T16:23:07+00:00"
-  },
-  {
-   "id": "v1|198815793716|0",
-   "title": "Xbox 360 Games Job Lot Bundle x18",
-   "label": "📦 18-game bundle at £0.60/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.8,
-   "value": 72,
-   "profit": 12.58,
-   "roi": 1.165,
-   "margin": 0.175,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 911,
-   "flags": [
-    "⚠️ Bundle value is a guess (18 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/198815793716?hash=item2e4a584234:g:j9sAAeSwCjlrAwzT",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Games%20Job%20Lot%20Bundle%20x18&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/j9sAAeSwCjlrAwzT/s-l225.jpg",
-   "listed": "2026-11-22T15:44:28.000Z",
-   "sell_costs": 48.62,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "xbox",
-   "time": "2026-11-22T15:49:05+00:00"
   }
  ],
- "updated": "2026-12-12T15:09:06+00:00",
- "pushed": "2026-12-12T15:09:06+00:00"
+ "updated": "2026-12-12T15:19:06+00:00",
+ "pushed": "2026-12-12T15:19:06+00:00"
 }
