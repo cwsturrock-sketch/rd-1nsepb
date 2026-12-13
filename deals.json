@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|880203023877|0",
+   "title": "Game Card Yellow For Pokemon Game Boy GBC – Fast UK Delivery",
+   "label": "🔥 Pokemon Red / Blue / Yellow",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.99,
+   "value": 40,
+   "profit": 10.59,
+   "roi": 0.53,
+   "margin": 0.265,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 689,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 5 current UK listings start at £48"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880203023877?hash=itemccf0304605:g:djwAAeSwZuhrHrpC",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Game%20Card%20Yellow%20For%20Pokemon%20Game%20Boy%20GBC%20%20%20Fast%20UK%20Delivery&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/djwAAeSwZuhrHrpC/s-l225.jpg",
+   "listed": "2026-12-13T15:34:16.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 47.94,
+   "market_n": 5,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-13T15:39:08+00:00"
+  },
+  {
    "id": "v1|307333258033|0",
    "title": "Nintendo Super Nintendo Entertainment System SNES Grey Home Console, Wired",
    "label": "🔥 NES console",
@@ -8385,36 +8415,8 @@
    "offer_price": 18.27,
    "platform": "ds",
    "time": "2026-11-23T11:09:06+00:00"
-  },
-  {
-   "id": "v1|257867387797|0",
-   "title": "Nintendo Switch OLED Model Handheld Console - 64GB - RED BLUE Poor Condition++++",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟢 BUY",
-   "cost": 58.99,
-   "value": 144.89000000000001,
-   "profit": 58.55,
-   "roi": 0.993,
-   "margin": 0.404,
-   "condition": "Used",
-   "seller_pct": 99.6,
-   "seller_score": 72752,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £145"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257867387797?hash=item3c0a181395:g:gfsAAeSwxVVrBBvj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20Handheld%20Console%20%20%2064GB%20%20%20RED%20BLUE%20Poor%20Condition%20%20%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/gfsAAeSwxVVrBBvj/s-l225.jpg",
-   "listed": "2026-11-23T10:59:25.000Z",
-   "sell_costs": 27.35,
-   "market_p25": 144.89000000000001,
-   "market_n": 26,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-23T11:03:06+00:00"
   }
  ],
- "updated": "2026-12-13T15:37:05+00:00",
- "pushed": "2026-12-13T15:37:05+00:00"
+ "updated": "2026-12-13T15:39:08+00:00",
+ "pushed": "2026-12-13T15:39:08+00:00"
 }
