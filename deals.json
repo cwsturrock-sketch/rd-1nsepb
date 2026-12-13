@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|307333575414|0",
+   "title": "Sony PlayStation 4 PS4 Home Console Black, HDMI & USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 38.14,
+   "value": 89.89,
+   "profit": 31.44,
+   "roi": 0.824,
+   "margin": 0.35,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 1 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307333575414?hash=item478e8232f6:g:RUUAAeSweddrHvEH",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Home%20Console%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/RUUAAeSweddrHvEH/s-l225.jpg",
+   "listed": "2026-12-13T19:30:37.000Z",
+   "sell_costs": 20.31,
+   "market_p25": 89.89,
+   "market_n": 14,
+   "offer_price": 32.42,
+   "platform": "ps4",
+   "time": "2026-12-13T19:35:07+00:00"
+  },
+  {
    "id": "v1|920251229556|0",
    "title": "🩶Nintendo Switch V2 32GB Handheld Console + 64GB SD Card - Grey Joycons✅",
    "label": "🔥 Nintendo Switch console",
@@ -8385,35 +8415,8 @@
    "offer_price": 39.93,
    "platform": "ps4",
    "time": "2026-11-23T12:51:05+00:00"
-  },
-  {
-   "id": "v1|287752416089|0",
-   "title": "Sea of Thieves X25 Emote - 25 Years of Xbox Celebration Global 🌎 XBOX 🔑",
-   "label": "📦 25-game bundle at £0.18/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 4.38,
-   "value": 100,
-   "profit": 39.92,
-   "roi": 9.114,
-   "margin": 0.399,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 32,
-   "flags": [
-    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287752416089?hash=item42ff616b59:g:BYAAAeSwsL9rBDQw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sea%20of%20Thieves%20X25%20Emote%20%20%2025%20Years%20of%20Xbox%20Celebration%20Global%20%20%20XBOX%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/BYAAAeSwsL9rBDQw/s-l225.jpg",
-   "listed": "2026-11-23T12:41:31.000Z",
-   "sell_costs": 55.7,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 3.72,
-   "platform": "xbox",
-   "time": "2026-11-23T12:47:04+00:00"
   }
  ],
- "updated": "2026-12-13T19:31:08+00:00",
- "pushed": "2026-12-13T19:31:08+00:00"
+ "updated": "2026-12-13T19:35:07+00:00",
+ "pushed": "2026-12-13T19:35:07+00:00"
 }
