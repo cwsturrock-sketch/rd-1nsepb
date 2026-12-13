@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377728945954|0",
+   "title": "Sony PlayStation 4 Console",
+   "label": "🔥 PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 37.11,
+   "value": 81.83,
+   "profit": 25.45,
+   "roi": 0.686,
+   "margin": 0.311,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 244,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377728945954?hash=item57f2664f22:g:rt4AAeSwwktrHn-c",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Console&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/rt4AAeSwwktrHn-c/s-l225.jpg",
+   "listed": "2026-12-13T11:23:49.000Z",
+   "sell_costs": 19.27,
+   "market_p25": 81.83,
+   "market_n": 15,
+   "offer_price": 27.11,
+   "platform": "ps4",
+   "time": "2026-12-13T11:27:06+00:00"
+  },
+  {
    "id": "v1|257896681565|0",
    "title": "Sega Mega Drive Flashback HD 2018 Console 85 Games SD Card Slot Tested",
    "label": "📦 85-game bundle at £0.87/game",
@@ -8381,35 +8408,8 @@
    "offer_price": 71.31,
    "platform": "switch",
    "time": "2026-11-22T20:33:06+00:00"
-  },
-  {
-   "id": "v1|168880336147|0",
-   "title": "Games Hub , Classic Console With 100 Games , Age 6+",
-   "label": "📦 100-game bundle at £0.19/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.09,
-   "value": 400,
-   "profit": 249.31,
-   "roi": 13.06,
-   "margin": 0.623,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 698,
-   "flags": [
-    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168880336147?hash=item27520d6d13:g:2r8AAeSwyQ1rA0bJ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Games%20Hub%20%20%20Classic%20Console%20With%20100%20Games%20%20%20Age%206%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2r8AAeSwyQ1rA0bJ/s-l225.jpg",
-   "listed": "2026-11-22T19:53:50.000Z",
-   "sell_costs": 131.6,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 13.73,
-   "platform": "default",
-   "time": "2026-11-22T19:57:05+00:00"
   }
  ],
- "updated": "2026-12-13T11:17:06+00:00",
- "pushed": "2026-12-13T11:17:06+00:00"
+ "updated": "2026-12-13T11:27:06+00:00",
+ "pushed": "2026-12-13T11:27:06+00:00"
 }
