@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|227660169273|0",
+   "title": "Nintendo Switch Lite Handheld System Console Lot of 3 - Yellow, Pink, Grey",
+   "label": "📦 Bundle incl. Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 37.1,
+   "value": 87.28,
+   "profit": 30.21,
+   "roi": 0.814,
+   "margin": 0.346,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 1521,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £87"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227660169273?hash=item35019a8039:g:xDwAAeSwhnprHpGc",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Handheld%20System%20Console%20Lot%20of%203%20%20%20Yellow%20%20Pink%20%20Grey&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xDwAAeSwhnprHpGc/s-l225.jpg",
+   "listed": "2026-12-13T12:39:40.000Z",
+   "sell_costs": 19.97,
+   "market_p25": 87.28,
+   "market_n": 26,
+   "offer_price": 31.54,
+   "platform": "switch",
+   "time": "2026-12-13T12:43:06+00:00"
+  },
+  {
    "id": "v1|407430636214|0",
    "title": "Original Xbox 360 Console Power Brick",
    "label": "🔥 Original Xbox console",
@@ -8378,37 +8406,8 @@
    "offer_price": 8.37,
    "platform": "switch",
    "time": "2026-11-23T09:11:51+00:00"
-  },
-  {
-   "id": "v1|407381861195|0",
-   "title": "Nintendo Switch Game Console Grey 32GB",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.7,
-   "value": 95.94,
-   "profit": 22.16,
-   "roi": 0.42,
-   "margin": 0.231,
-   "condition": "Used",
-   "seller_pct": 96.1,
-   "seller_score": 71,
-   "flags": [
-    "⚠️ Seller trust low (96.1% · 71 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £96"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407381861195?hash=item5ed9d9e34b:g:2agAAeSwlTZqwUXR",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Game%20Console%20Grey%2032GB&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2agAAeSwlTZqwUXR/s-l225.jpg",
-   "listed": "2026-11-22T20:43:06.000Z",
-   "sell_costs": 21.08,
-   "market_p25": 95.94,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-22T20:47:05+00:00"
   }
  ],
- "updated": "2026-12-13T12:37:04+00:00",
- "pushed": "2026-12-13T12:37:04+00:00"
+ "updated": "2026-12-13T12:43:06+00:00",
+ "pushed": "2026-12-13T12:43:06+00:00"
 }
