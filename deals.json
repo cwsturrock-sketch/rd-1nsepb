@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407430636214|0",
+   "title": "Original Xbox 360 Console Power Brick",
+   "label": "🔥 Original Xbox console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 22.2,
+   "value": 50,
+   "profit": 12.6,
+   "roi": 0.568,
+   "margin": 0.252,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 28,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407430636214?hash=item5edcc222b6:g:s54AAeSwsrxrHoqu",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Original%20Xbox%20360%20Console%20Power%20Brick&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/s54AAeSwsrxrHoqu/s-l225.jpg",
+   "listed": "2026-12-13T12:11:26.000Z",
+   "sell_costs": 15.2,
+   "market_p25": null,
+   "market_n": 4,
+   "offer_price": 16.0,
+   "platform": "xbox",
+   "time": "2026-12-13T12:15:07+00:00"
+  },
+  {
    "id": "v1|377728945954|0",
    "title": "Sony PlayStation 4 Console",
    "label": "🔥 PS4 console",
@@ -8379,37 +8407,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-22T20:47:05+00:00"
-  },
-  {
-   "id": "v1|820385211820|0",
-   "title": "Nintendo Switch OLED Handheld System Console Red/White Joy-Con, White Dock, HDMI",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 87.79,
-   "value": 151.20000000000002,
-   "profit": 35.26,
-   "roi": 0.402,
-   "margin": 0.233,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 0,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 0 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £151"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820385211820?hash=itembf02c4e5ac:g:0PUAAeSwV8hrA0~c",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Handheld%20System%20Console%20Red%20White%20Joy%20Con%20%20White%20Dock%20%20HDMI&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/0PUAAeSwV8hrA0~c/s-l225.jpg",
-   "listed": "2026-11-22T20:28:06.000Z",
-   "sell_costs": 28.15,
-   "market_p25": 151.20000000000002,
-   "market_n": 27,
-   "offer_price": 71.31,
-   "platform": "switch",
-   "time": "2026-11-22T20:33:06+00:00"
   }
  ],
- "updated": "2026-12-13T12:09:05+00:00",
- "pushed": "2026-12-13T12:09:05+00:00"
+ "updated": "2026-12-13T12:15:07+00:00",
+ "pushed": "2026-12-13T12:15:07+00:00"
 }
