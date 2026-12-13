@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|920251229556|0",
+   "title": "🩶Nintendo Switch V2 32GB Handheld Console + 64GB SD Card - Grey Joycons✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 72.93,
+   "value": 130,
+   "profit": 31.63,
+   "roi": 0.434,
+   "margin": 0.243,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1040,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £139"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920251229556?hash=itemd6433f6574:g:54kAAeSwxktrHvCP",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20Nintendo%20Switch%20V2%2032GB%20Handheld%20Console%20%20%2064GB%20SD%20Card%20%20%20Grey%20Joycons%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/54kAAeSwxktrHvCP/s-l225.jpg",
+   "listed": "2026-12-13T19:27:06.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 138.91,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-13T19:31:08+00:00"
+  },
+  {
    "id": "v1|366879624003|0",
    "title": "Nintendo SNES Classic Mini Console PAL HDMI 720p Grey CLV-301",
    "label": "🔥 SNES console",
@@ -8385,36 +8412,8 @@
    "offer_price": 3.72,
    "platform": "xbox",
    "time": "2026-11-23T12:47:04+00:00"
-  },
-  {
-   "id": "v1|377670218144|0",
-   "title": "Sony PS4 Pro 1TB Jet Black Console CUH-7016B Boxed w/ Inserts Packaging",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 46.99,
-   "value": 98.58,
-   "profit": 30.17,
-   "roi": 0.642,
-   "margin": 0.306,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 202,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £99"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377670218144?hash=item57eee631a0:g:BD4AAeSwrK1rBDIB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS4%20Pro%201TB%20Jet%20Black%20Console%20CUH%207016B%20Boxed%20w%20%20Inserts%20Packaging&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/BD4AAeSwrK1rBDIB/s-l225.jpg",
-   "listed": "2026-11-23T12:33:14.000Z",
-   "sell_costs": 21.42,
-   "market_p25": 98.58,
-   "market_n": 11,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-23T12:37:05+00:00"
   }
  ],
- "updated": "2026-12-13T19:29:08+00:00",
- "pushed": "2026-12-13T19:29:08+00:00"
+ "updated": "2026-12-13T19:31:08+00:00",
+ "pushed": "2026-12-13T19:31:08+00:00"
 }
