@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|267871757778|0",
+   "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA GameBoy Advance - Cart Only",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.7,
+   "value": 35.0,
+   "profit": 8.52,
+   "roi": 0.481,
+   "margin": 0.243,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 318,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267871757778?hash=item3e5e66a5d2:g:pLwAAeSwfFBrHvkW",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo%20PAL%20GBA%20GameBoy%20Advance%20%20%20Cart%20Only&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/pLwAAeSwfFBrHvkW/s-l225.jpg",
+   "listed": "2026-12-13T20:00:06.000Z",
+   "sell_costs": 8.78,
+   "market_p25": 52.72,
+   "market_n": 21,
+   "offer_price": 12.75,
+   "platform": "gameboy",
+   "time": "2026-12-13T20:05:08+00:00"
+  },
+  {
    "id": "v1|307333575414|0",
    "title": "Sony PlayStation 4 PS4 Home Console Black, HDMI & USB-A Connectivity",
    "label": "🔥 PS4 console",
@@ -8386,37 +8416,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-11-23T13:29:14+00:00"
-  },
-  {
-   "id": "v1|820388206765|0",
-   "title": "Sony PlayStation 4 Slim Home Console, Black, HDMI Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.19,
-   "value": 98.58,
-   "profit": 24.97,
-   "roi": 0.478,
-   "margin": 0.253,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 6,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 6 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £99"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820388206765?hash=itembf02f298ad:g:5j8AAeSwtTBrBC3h",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20%20Black%20%20HDMI%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/5j8AAeSwtTBrBC3h/s-l225.jpg",
-   "listed": "2026-11-23T12:45:30.000Z",
-   "sell_costs": 21.42,
-   "market_p25": 98.58,
-   "market_n": 11,
-   "offer_price": 39.93,
-   "platform": "ps4",
-   "time": "2026-11-23T12:51:05+00:00"
   }
  ],
- "updated": "2026-12-13T19:57:07+00:00",
- "pushed": "2026-12-13T19:57:07+00:00"
+ "updated": "2026-12-13T20:05:08+00:00",
+ "pushed": "2026-12-13T20:05:08+00:00"
 }
