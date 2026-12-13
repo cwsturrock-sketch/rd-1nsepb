@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|366879624003|0",
+   "title": "Nintendo SNES Classic Mini Console PAL HDMI 720p Grey CLV-301",
+   "label": "🔥 SNES console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 34.84,
+   "value": 64.55,
+   "profit": 12.65,
+   "roi": 0.363,
+   "margin": 0.196,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 6,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 6 reviews)",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £65"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366879624003?hash=item556bbacb43:g:PPkAAeSwbaFrHvCA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20SNES%20Classic%20Mini%20Console%20PAL%20HDMI%20720p%20Grey%20CLV%20301&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/PPkAAeSwbaFrHvCA/s-l225.jpg",
+   "listed": "2026-12-13T19:24:41.000Z",
+   "sell_costs": 17.06,
+   "market_p25": 64.55,
+   "market_n": 21,
+   "offer_price": 27.11,
+   "platform": "snes",
+   "time": "2026-12-13T19:29:08+00:00"
+  },
+  {
    "id": "v1|138005639672|0",
    "title": "Nintendo Switch Console Tablet + Green Joy-Con, 32GB Wi-Fi 720p HD (2019)",
    "label": "🔥 Nintendo Switch console",
@@ -8385,37 +8413,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-23T12:37:05+00:00"
-  },
-  {
-   "id": "v1|820388142927|0",
-   "title": "Sony PlayStation 4 Slim Home Console, Black, HDMI Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.19,
-   "value": 98.58,
-   "profit": 24.97,
-   "roi": 0.478,
-   "margin": 0.253,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 6,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 6 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £99"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820388142927?hash=itembf02f19f4f:g:5j8AAeSwtTBrBC3h",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20%20Black%20%20HDMI%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/5j8AAeSwtTBrBC3h/s-l225.jpg",
-   "listed": "2026-11-23T12:24:21.000Z",
-   "sell_costs": 21.42,
-   "market_p25": 98.58,
-   "market_n": 11,
-   "offer_price": 39.93,
-   "platform": "ps4",
-   "time": "2026-11-23T12:29:07+00:00"
   }
  ],
- "updated": "2026-12-13T19:27:06+00:00",
- "pushed": "2026-12-13T19:27:06+00:00"
+ "updated": "2026-12-13T19:29:08+00:00",
+ "pushed": "2026-12-13T19:29:08+00:00"
 }
