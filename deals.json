@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|307333258033|0",
+   "title": "Nintendo Super Nintendo Entertainment System SNES Grey Home Console, Wired",
+   "label": "🔥 NES console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 29.04,
+   "value": 70,
+   "profit": 23.2,
+   "roi": 0.799,
+   "margin": 0.331,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 2 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 5 current UK listings start at £95"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307333258033?hash=item478e7d5b31:g:G-0AAeSwLlVrHqt0",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Super%20Nintendo%20Entertainment%20System%20SNES%20Grey%20Home%20Console%20%20Wired&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/G-0AAeSwLlVrHqt0/s-l225.jpg",
+   "listed": "2026-12-13T14:28:45.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 95.08999999999999,
+   "market_n": 5,
+   "offer_price": 21.81,
+   "platform": "snes",
+   "time": "2026-12-13T14:33:06+00:00"
+  },
+  {
    "id": "v1|407430792110|0",
    "title": "Metroid Fusion GBA Game Boy Advance Nintendo",
    "label": "Metroid Fusion",
@@ -8383,35 +8413,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-23T11:03:06+00:00"
-  },
-  {
-   "id": "v1|820387144200|0",
-   "title": "Huge Video Game Bundle Xbox PlayStation PC Games X24 Job Lot PS4 PS3 Xbox One PC",
-   "label": "📦 24-game bundle at £1.27/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 30.41,
-   "value": 96,
-   "profit": 10.9,
-   "roi": 0.359,
-   "margin": 0.114,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 63,
-   "flags": [
-    "⚠️ Bundle value is a guess (24 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820387144200?hash=itembf02e26208:g:8lMAAeSw9h5rA-3O",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Huge%20Video%20Game%20Bundle%20Xbox%20PlayStation%20PC%20Games%20X24%20Job%20Lot%20PS4%20PS3%20Xbox%20One%20PC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8lMAAeSw9h5rA-3O/s-l225.jpg",
-   "listed": "2026-11-23T07:44:30.000Z",
-   "sell_costs": 54.69,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 22.7,
-   "platform": "ps4",
-   "time": "2026-11-23T09:11:51+00:00"
   }
  ],
- "updated": "2026-12-13T14:31:05+00:00",
- "pushed": "2026-12-13T14:31:05+00:00"
+ "updated": "2026-12-13T14:33:06+00:00",
+ "pushed": "2026-12-13T14:33:06+00:00"
 }
