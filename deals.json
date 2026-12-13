@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257896681565|0",
+   "title": "Sega Mega Drive Flashback HD 2018 Console 85 Games SD Card Slot Tested",
+   "label": "📦 85-game bundle at £0.87/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 73.98,
+   "value": 510,
+   "profit": 297.84,
+   "roi": 4.026,
+   "margin": 0.584,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1790,
+   "flags": [
+    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257896681565?hash=item3c0bd7105d:g:qEoAAeSw4h9rHnKT",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sega%20Mega%20Drive%20Flashback%20HD%202018%20Console%2085%20Games%20SD%20Card%20Slot%20Tested&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/qEoAAeSw4h9rHnKT/s-l225.jpg",
+   "listed": "2026-12-13T10:26:56.000Z",
+   "sell_costs": 138.18,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "megadrive",
+   "time": "2026-12-13T10:31:05+00:00"
+  },
+  {
    "id": "v1|377728858376|0",
    "title": "The Spectrum Retro Games ZX Spectrum Console 48 Games + Crash Magazine Boxed VGC",
    "label": "📦 48-game bundle at £1.11/game",
@@ -8381,35 +8408,8 @@
    "offer_price": 13.73,
    "platform": "default",
    "time": "2026-11-22T19:57:05+00:00"
-  },
-  {
-   "id": "v1|147693092002|0",
-   "title": "Tales of Symphonia Chronicles Sony PlayStation 3, 2013,",
-   "label": "🔥 Tales of Symphonia",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.99,
-   "value": 27.29,
-   "profit": 7.51,
-   "roi": 0.626,
-   "margin": 0.275,
-   "condition": "Good",
-   "seller_pct": 99.3,
-   "seller_score": 2195,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £27"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147693092002?hash=item226331bca2:g:2bIAAeSwHrRrA0Q9",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Tales%20of%20Symphonia%20Chronicles%20Sony%20PlayStation%203%20%202013%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2bIAAeSwHrRrA0Q9/s-l225.jpg",
-   "listed": "2026-11-22T19:36:54.000Z",
-   "sell_costs": 7.79,
-   "market_p25": 27.29,
-   "market_n": 12,
-   "offer_price": null,
-   "platform": "ps3",
-   "time": "2026-11-22T19:41:07+00:00"
   }
  ],
- "updated": "2026-12-13T10:23:05+00:00",
- "pushed": "2026-12-13T10:23:05+00:00"
+ "updated": "2026-12-13T10:31:05+00:00",
+ "pushed": "2026-12-13T10:31:05+00:00"
 }
