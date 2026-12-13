@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|168924513763|0",
+   "title": "The Legend of Zelda: The Minish Cap Nintendo",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 12.5,
+   "value": 30.95,
+   "profit": 10.19,
+   "roi": 0.815,
+   "margin": 0.329,
+   "condition": "New",
+   "seller_pct": 92.2,
+   "seller_score": 111,
+   "flags": [
+    "⚠️ Seller trust low (92.2% · 111 reviews)",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £31"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168924513763?hash=item2754af85e3:g:wYgAAeSwcHlrHm-L",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/wYgAAeSwcHlrHm-L/s-l225.jpg",
+   "listed": "2026-12-13T10:13:50.000Z",
+   "sell_costs": 8.26,
+   "market_p25": 30.95,
+   "market_n": 22,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-13T10:19:07+00:00"
+  },
+  {
    "id": "v1|307332887683|0",
    "title": "Nintendo Wii Games Bundle Joblot X 49 Tested Working",
    "label": "📦 49-game bundle at £0.82/game",
@@ -8378,36 +8408,8 @@
    "offer_price": 69.55,
    "platform": "switch",
    "time": "2026-11-22T19:23:05+00:00"
-  },
-  {
-   "id": "v1|800952642218|0",
-   "title": "Sony PlayStation 4 PS4 Console 500GB Black PAL 1080p CUH-1004A",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 38.15,
-   "value": 76.61,
-   "profit": 19.85,
-   "roi": 0.52,
-   "margin": 0.259,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 1,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 1 reviews)",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £77"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800952642218?hash=itemba7c7f6aaa:g:T04AAeSw3b5rAzZQ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20PAL%201080p%20CUH%201004A&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/T04AAeSw3b5rAzZQ/s-l225.jpg",
-   "listed": "2026-11-22T18:43:56.000Z",
-   "sell_costs": 18.61,
-   "market_p25": 76.61,
-   "market_n": 18,
-   "offer_price": 28.0,
-   "platform": "ps4",
-   "time": "2026-11-22T18:47:05+00:00"
   }
  ],
- "updated": "2026-12-13T10:18:03+00:00",
- "pushed": "2026-12-13T10:18:03+00:00"
+ "updated": "2026-12-13T10:19:07+00:00",
+ "pushed": "2026-12-13T10:19:07+00:00"
 }
