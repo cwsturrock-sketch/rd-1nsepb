@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|198865788353|0",
+   "title": "Atari Flashback Portable Console with 70 Games Black",
+   "label": "📦 70-game bundle at £0.28/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.53,
+   "value": 280,
+   "profit": 159.23,
+   "roi": 8.153,
+   "margin": 0.569,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 259,
+   "flags": [
+    "⚠️ Bundle value is a guess (70 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198865788353?hash=item2e4d531dc1:g:zmEAAeSwWrlrHr8B",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Atari%20Flashback%20Portable%20Console%20with%2070%20Games%20Black&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zmEAAeSwWrlrHr8B/s-l225.jpg",
+   "listed": "2026-12-13T15:52:00.000Z",
+   "sell_costs": 101.24,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.73,
+   "platform": "default",
+   "time": "2026-12-13T15:57:06+00:00"
+  },
+  {
    "id": "v1|880203023877|0",
    "title": "Game Card Yellow For Pokemon Game Boy GBC – Fast UK Delivery",
    "label": "🔥 Pokemon Red / Blue / Yellow",
@@ -8386,37 +8413,8 @@
    "offer_price": 36.84,
    "platform": "ps4",
    "time": "2026-11-23T11:43:06+00:00"
-  },
-  {
-   "id": "v1|820387747037|0",
-   "title": "Nintendo DS Game: Pokemon Soul Silver Version - Cartridge (NTR-031)",
-   "label": "🔥 Pokemon Gold / Silver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 22.41,
-   "value": 40,
-   "profit": 8.17,
-   "roi": 0.365,
-   "margin": 0.204,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 12,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 12 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Too few current listings to check the market price"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820387747037?hash=itembf02eb94dd:g:WlAAAeSwWEJq0O7A",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20DS%20Game%20%20Pokemon%20Soul%20Silver%20Version%20%20%20Cartridge%20%20NTR%20031%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/WlAAAeSwWEJq0O7A/s-l225.jpg",
-   "listed": "2026-11-23T11:05:23.000Z",
-   "sell_costs": 9.42,
-   "market_p25": null,
-   "market_n": 4,
-   "offer_price": 18.27,
-   "platform": "ds",
-   "time": "2026-11-23T11:09:06+00:00"
   }
  ],
- "updated": "2026-12-13T15:51:05+00:00",
- "pushed": "2026-12-13T15:51:05+00:00"
+ "updated": "2026-12-13T15:57:06+00:00",
+ "pushed": "2026-12-13T15:57:06+00:00"
 }
