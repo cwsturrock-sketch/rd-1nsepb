@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|820481785897|0",
+   "title": "Huge Job Lot Bundle Of Sony PlayStation 3 (PS3) Over 60 Games",
+   "label": "📦 60-game bundle at £0.92/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 54.99,
+   "value": 240,
+   "profit": 93.89,
+   "roi": 1.707,
+   "margin": 0.391,
+   "condition": "Acceptable",
+   "seller_pct": 99.9,
+   "seller_score": 5884,
+   "flags": [
+    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820481785897?hash=itembf08868029:g:OdcAAeSw~X9rIFry",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Huge%20Job%20Lot%20Bundle%20Of%20Sony%20PlayStation%203%20%20PS3%20%20Over%2060%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OdcAAeSw~X9rIFry/s-l225.jpg",
+   "listed": "2026-12-14T21:09:25.000Z",
+   "sell_costs": 91.12,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "ps3",
+   "time": "2026-12-14T21:13:04+00:00"
+  },
+  {
    "id": "v1|820481575404|0",
    "title": "Nintendo Switch OLED Console Tablet Only – Fully Working",
    "label": "🔥 Nintendo Switch OLED console",
@@ -8388,36 +8415,8 @@
    "offer_price": 25.35,
    "platform": "ds",
    "time": "2026-11-24T13:43:07+00:00"
-  },
-  {
-   "id": "v1|960238169903|0",
-   "title": "PlayStation 4 Console, Black",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 33.2,
-   "value": 74.99,
-   "profit": 23.39,
-   "roi": 0.705,
-   "margin": 0.312,
-   "condition": "Used",
-   "seller_pct": 99.7,
-   "seller_score": 18203,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £75"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960238169903?hash=itemdf92a7af2f:g:hREAAeSwC1hrBWXC",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PlayStation%204%20Console%20%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/hREAAeSwC1hrBWXC/s-l225.jpg",
-   "listed": "2026-11-24T10:23:13.000Z",
-   "sell_costs": 18.4,
-   "market_p25": 74.99,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-24T10:27:06+00:00"
   }
  ],
- "updated": "2026-12-14T21:09:04+00:00",
- "pushed": "2026-12-14T21:09:04+00:00"
+ "updated": "2026-12-14T21:13:04+00:00",
+ "pushed": "2026-12-14T21:13:04+00:00"
 }
