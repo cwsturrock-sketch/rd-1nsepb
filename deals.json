@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|407432746892|0",
+   "title": "Nintendo Fire Emblem: The Sacred Stones Game Boy Advance",
+   "label": "🔥 Fire Emblem (GBA)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.49,
+   "value": 40,
+   "profit": 13.09,
+   "roi": 0.748,
+   "margin": 0.327,
+   "condition": "New",
+   "seller_pct": 90.9,
+   "seller_score": 9,
+   "flags": [
+    "⚠️ Seller trust low (90.9% · 9 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £90"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407432746892?hash=item5edce2578c:g:Lv4AAeSwMHRrH9W6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Fire%20Emblem%20%20The%20Sacred%20Stones%20Game%20Boy%20Advance&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Lv4AAeSwMHRrH9W6/s-l225.jpg",
+   "listed": "2026-12-14T11:47:46.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 89.99,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-14T11:51:06+00:00"
+  },
+  {
    "id": "v1|307334493399|0",
    "title": "Sony PS4 Uncharted 4 Limited Edition Grey Blue Console Nathan Drake 500GB",
    "label": "🔥 PS4 console",
@@ -8384,38 +8415,8 @@
    "offer_price": 15.29,
    "platform": "ds",
    "time": "2026-11-23T14:39:05+00:00"
-  },
-  {
-   "id": "v1|287752611103|0",
-   "title": "Sony PlayStation 5 Digital Edition Home Console 825GB Black/White USB-C HDMI",
-   "label": "🔥 PS5 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 161.91,
-   "value": 300,
-   "profit": 90.89,
-   "roi": 0.561,
-   "margin": 0.303,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 19,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 19 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £477"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287752611103?hash=item42ff64651f:g:PbMAAeSwnnxrBEgd",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%205%20Digital%20Edition%20Home%20Console%20825GB%20Black%20White%20USB%20C%20HDMI&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/PbMAAeSwnnxrBEgd/s-l225.jpg",
-   "listed": "2026-11-23T14:21:09.000Z",
-   "sell_costs": 47.2,
-   "market_p25": 477.46,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "ps5",
-   "time": "2026-11-23T14:25:08+00:00"
   }
  ],
- "updated": "2026-12-14T11:43:04+00:00",
- "pushed": "2026-12-14T11:43:04+00:00"
+ "updated": "2026-12-14T11:51:06+00:00",
+ "pushed": "2026-12-14T11:51:06+00:00"
 }
