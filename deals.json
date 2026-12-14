@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|960310925153|0",
+   "title": "Nintendo Entertainment System Mattel Version Console - Doesn't Power On ",
+   "label": "🔥 NES console",
+   "verdict": "🟢 BUY",
+   "cost": 26.64,
+   "value": 70,
+   "profit": 25.6,
+   "roi": 0.961,
+   "margin": 0.366,
+   "condition": "For parts or not working",
+   "seller_pct": 99.8,
+   "seller_score": 1243,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £102"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960310925153?hash=itemdf96fdd761:g:CCUAAeSwef1rH9Li",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Entertainment%20System%20Mattel%20Version%20Console%20%20%20Doesn%20t%20Power%20On%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CCUAAeSwef1rH9Li/s-l225.jpg",
+   "listed": "2026-12-14T20:00:01.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 101.94,
+   "market_n": 8,
+   "offer_price": null,
+   "platform": "nes",
+   "time": "2026-12-14T20:01:48+00:00"
+  },
+  {
    "id": "v1|880206334611|0",
    "title": "Sony PlayStation 4 Slim 500GB Console - Black",
    "label": "🔥 PS4 console",
@@ -8387,35 +8415,8 @@
    "offer_price": 42.49,
    "platform": "switch",
    "time": "2026-11-24T10:25:06+00:00"
-  },
-  {
-   "id": "v1|206724286543|0",
-   "title": "SHENMUE PASSPORT - Dreamcast Game - Disk only",
-   "label": "🔥 Shenmue (DC)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 9.59,
-   "value": 25,
-   "profit": 7.91,
-   "roi": 0.825,
-   "margin": 0.316,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 15146,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £32"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206724286543?hash=item3021ba484f:g:w9cAAeSwM2drBVIz",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SHENMUE%20PASSPORT%20%20%20Dreamcast%20Game%20%20%20Disk%20only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/w9cAAeSwM2drBVIz/s-l225.jpg",
-   "listed": "2026-11-24T09:01:51.000Z",
-   "sell_costs": 7.5,
-   "market_p25": 32.49,
-   "market_n": 31,
-   "offer_price": null,
-   "platform": "dreamcast",
-   "time": "2026-11-24T09:05:05+00:00"
   }
  ],
- "updated": "2026-12-14T19:57:08+00:00",
- "pushed": "2026-12-14T19:57:08+00:00"
+ "updated": "2026-12-14T20:01:48+00:00",
+ "pushed": "2026-12-14T20:01:48+00:00"
 }
