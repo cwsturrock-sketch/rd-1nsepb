@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|307334493399|0",
+   "title": "Sony PS4 Uncharted 4 Limited Edition Grey Blue Console Nathan Drake 500GB",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 59.35,
+   "value": 107.64,
+   "profit": 25.71,
+   "roi": 0.433,
+   "margin": 0.239,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 103,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £108"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307334493399?hash=item478e9034d7:g:BPkAAeSw8qNrH8pb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS4%20Uncharted%204%20Limited%20Edition%20Grey%20Blue%20Console%20Nathan%20Drake%20500GB&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/BPkAAeSw8qNrH8pb/s-l225.jpg",
+   "listed": "2026-12-14T10:54:21.000Z",
+   "sell_costs": 22.58,
+   "market_p25": 107.64,
+   "market_n": 13,
+   "offer_price": 44.8,
+   "platform": "ps4",
+   "time": "2026-12-14T10:59:23+00:00"
+  },
+  {
    "id": "v1|880204571134|0",
    "title": "Nintendo Switch HAC-001 Handheld Console 32GB Home Gaming System Red/Blue",
    "label": "🔥 Nintendo Switch console",
@@ -8387,35 +8414,8 @@
    "offer_price": null,
    "platform": "ps5",
    "time": "2026-11-23T14:25:08+00:00"
-  },
-  {
-   "id": "v1|880146836466|0",
-   "title": "Nintendo GameCube Console No Leads To Test",
-   "label": "🔥 GameCube console",
-   "verdict": "🟢 BUY",
-   "cost": 23.81,
-   "value": 60,
-   "profit": 19.71,
-   "roi": 0.828,
-   "margin": 0.328,
-   "condition": "For parts or not working",
-   "seller_pct": 98.3,
-   "seller_score": 290,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £61"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880146836466?hash=itemccecd6ebf2:g:DVQAAeSwBWdrBEbd",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20GameCube%20Console%20No%20Leads%20To%20Test&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/DVQAAeSwBWdrBEbd/s-l225.jpg",
-   "listed": "2026-11-23T14:01:18.000Z",
-   "sell_costs": 16.48,
-   "market_p25": 61.28,
-   "market_n": 8,
-   "offer_price": null,
-   "platform": "gamecube",
-   "time": "2026-11-23T14:05:07+00:00"
   }
  ],
- "updated": "2026-12-14T10:49:09+00:00",
- "pushed": "2026-12-14T10:49:09+00:00"
+ "updated": "2026-12-14T10:59:23+00:00",
+ "pushed": "2026-12-14T10:59:23+00:00"
 }
