@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|267872427213|0",
+   "title": "Nintendo The Legend of Zelda: The Minish Cap PAL Game Boy Advance Cartridge",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 28.36,
+   "value": 50,
+   "profit": 10.94,
+   "roi": 0.386,
+   "margin": 0.219,
+   "condition": "Good",
+   "seller_pct": 0.0,
+   "seller_score": 8,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 8 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267872427213?hash=item3e5e70dccd:g:HnUAAeSwIwxrIAUf",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20PAL%20Game%20Boy%20Advance%20Cartridge&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/HnUAAeSwIwxrIAUf/s-l225.jpg",
+   "listed": "2026-12-14T15:03:23.000Z",
+   "sell_costs": 10.7,
+   "market_p25": 52.72,
+   "market_n": 21,
+   "offer_price": 21.81,
+   "platform": "gameboy",
+   "time": "2026-12-14T15:07:06+00:00"
+  },
+  {
    "id": "v1|407432895207|0",
    "title": "Nintendo The Legend of Zelda: The Minish Cap PAL Game Boy Advance Cartridge",
    "label": "🔥 Zelda Minish Cap",
@@ -8387,35 +8417,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-23T16:23:06+00:00"
-  },
-  {
-   "id": "v1|227621689166|0",
-   "title": "working NINTENDO SWITCH VIDEO GAMES CONSOLE UNIT TABLET ONLY damaged",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.24,
-   "value": 89.1,
-   "profit": 23.66,
-   "roi": 0.523,
-   "margin": 0.265,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 923,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227621689166?hash=item34ff4f574e:g:ba8AAeSwT9Fq~ug8",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=working%20NINTENDO%20SWITCH%20VIDEO%20GAMES%20CONSOLE%20UNIT%20TABLET%20ONLY%20damaged&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ba8AAeSwT9Fq~ug8/s-l225.jpg",
-   "listed": "2026-11-23T16:16:00.000Z",
-   "sell_costs": 20.2,
-   "market_p25": 89.1,
-   "market_n": 13,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-23T16:17:06+00:00"
   }
  ],
- "updated": "2026-12-14T15:01:04+00:00",
- "pushed": "2026-12-14T15:01:04+00:00"
+ "updated": "2026-12-14T15:07:06+00:00",
+ "pushed": "2026-12-14T15:07:06+00:00"
 }
