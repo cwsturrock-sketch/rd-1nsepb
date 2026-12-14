@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|880204571134|0",
+   "title": "Nintendo Switch HAC-001 Handheld Console 32GB Home Gaming System Red/Blue",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.48,
+   "value": 120.0,
+   "profit": 29.36,
+   "roi": 0.442,
+   "margin": 0.245,
+   "condition": "Used",
+   "seller_pct": 99.5,
+   "seller_score": 738,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880204571134?hash=itemccf047e1fe:g:lo8AAeSw~dVrH5HY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Handheld%20Console%2032GB%20Home%20Gaming%20System%20Red%20Blue&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/lo8AAeSw~dVrH5HY/s-l225.jpg",
+   "listed": "2026-12-14T06:52:34.000Z",
+   "sell_costs": 24.16,
+   "market_p25": 120.0,
+   "market_n": 18,
+   "offer_price": 53.63,
+   "platform": "switch",
+   "time": "2026-12-14T10:27:57+00:00"
+  },
+  {
    "id": "v1|267871757778|0",
    "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA GameBoy Advance - Cart Only",
    "label": "🔥 Zelda Minish Cap",
@@ -8387,37 +8414,8 @@
    "offer_price": null,
    "platform": "gamecube",
    "time": "2026-11-23T14:05:07+00:00"
-  },
-  {
-   "id": "v1|327472191480|0",
-   "title": "Nintendo Game Boy Advance SP AGS-001 Blue Handheld System, UNTESTED",
-   "label": "🔥 Game Boy Advance SP",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.53,
-   "value": 50,
-   "profit": 15.27,
-   "roi": 0.782,
-   "margin": 0.305,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 516,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £61"
-   ],
-   "url": "https://www.ebay.co.uk/itm/327472191480?hash=item4c3edd17f8:g:CJ4AAeSwkcdrBD5X",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Game%20Boy%20Advance%20SP%20AGS%20001%20Blue%20Handheld%20System%20%20UNTESTED&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/CJ4AAeSwkcdrBD5X/s-l225.jpg",
-   "listed": "2026-11-23T13:24:20.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 61.28,
-   "market_n": 21,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-23T13:29:14+00:00"
   }
  ],
- "updated": "2026-12-13T21:07:05+00:00",
- "pushed": "2026-12-13T21:07:05+00:00"
+ "updated": "2026-12-14T10:27:57+00:00",
+ "pushed": "2026-12-14T10:27:57+00:00"
 }
