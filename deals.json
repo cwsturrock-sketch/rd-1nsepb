@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|168927080595|0",
+   "title": "Mario Kart 8 Deluxe (Nintendo Switch, 2017)",
+   "label": "🔥 Mario Kart 8 Deluxe",
+   "verdict": "🟡 CONSIDER",
+   "cost": 13.5,
+   "value": 30,
+   "profit": 8.36,
+   "roi": 0.619,
+   "margin": 0.279,
+   "condition": "Acceptable",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "ℹ️ Market check: cheapest quarter of 29 current UK listings start at £33"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168927080595?hash=item2754d6b093:g:ItoAAeSwy8xrIB~V",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Mario%20Kart%208%20Deluxe%20%20Nintendo%20Switch%20%202017%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ItoAAeSwy8xrIB~V/s-l225.jpg",
+   "listed": "2026-12-14T16:58:25.000Z",
+   "sell_costs": 8.14,
+   "market_p25": 32.52,
+   "market_n": 29,
+   "offer_price": 9.18,
+   "platform": "switch",
+   "time": "2026-12-14T17:03:05+00:00"
+  },
+  {
    "id": "v1|267872427213|0",
    "title": "Nintendo The Legend of Zelda: The Minish Cap PAL Game Boy Advance Cartridge",
    "label": "🔥 Zelda Minish Cap",
@@ -8390,35 +8418,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-23T16:35:11+00:00"
-  },
-  {
-   "id": "v1|267851980489|0",
-   "title": "Sony PlayStation 4 PS4 500GB - Console Only - READ DESCRIPTION - No Leads",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 30.2,
-   "value": 98.58,
-   "profit": 46.96,
-   "roi": 1.555,
-   "margin": 0.476,
-   "condition": "For parts or not working",
-   "seller_pct": 99.6,
-   "seller_score": 1853,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £99"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267851980489?hash=item3e5d38dec9:g:HpYAAeSw2ZVrBGdm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20500GB%20%20%20Console%20Only%20%20%20READ%20DESCRIPTION%20%20%20No%20Leads&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/HpYAAeSw2ZVrBGdm/s-l225.jpg",
-   "listed": "2026-11-23T16:19:17.000Z",
-   "sell_costs": 21.42,
-   "market_p25": 98.58,
-   "market_n": 11,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-23T16:23:06+00:00"
   }
  ],
- "updated": "2026-12-14T16:57:04+00:00",
- "pushed": "2026-12-14T16:57:04+00:00"
+ "updated": "2026-12-14T17:03:05+00:00",
+ "pushed": "2026-12-14T17:03:05+00:00"
 }
