@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336942379057|0",
+   "title": "Microsoft Studios Halo 5: Guardians Xbox One PAL PEGI 16 (2015) X20-35394-01",
+   "label": "📦 20-game bundle at £0.46/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 9.22,
+   "value": 80,
+   "profit": 20.14,
+   "roi": 2.184,
+   "margin": 0.252,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 710,
+   "flags": [
+    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336942379057?hash=item4e7354b031:g:3DQAAeSw5DVrID7b",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Studios%20Halo%205%20%20Guardians%20Xbox%20One%20PAL%20PEGI%2016%20%202015%20%20X20%2035394%2001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/3DQAAeSw5DVrID7b/s-l225.jpg",
+   "listed": "2026-12-14T19:11:22.000Z",
+   "sell_costs": 50.64,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 5.54,
+   "platform": "xbox",
+   "time": "2026-12-14T19:17:05+00:00"
+  },
+  {
    "id": "v1|336942375170|0",
    "title": "Gears of War: Ultimate Edition Xbox One PEGI 18 (2015) Multiplayer X20-23604-01",
    "label": "📦 20-game bundle at £0.46/game",
@@ -8388,37 +8415,8 @@
    "offer_price": 24.02,
    "platform": "ps4",
    "time": "2026-11-23T20:05:05+00:00"
-  },
-  {
-   "id": "v1|820389435882|0",
-   "title": "Sony PlayStation 4 PS4 Home Console Black HDMI USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 35.55,
-   "value": 74.99,
-   "profit": 21.04,
-   "roi": 0.592,
-   "margin": 0.281,
-   "condition": "For parts or not working",
-   "seller_pct": 0.0,
-   "seller_score": 2,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 2 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £75"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820389435882?hash=itembf030559ea:g:rGkAAeSw1PlrBHyA",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Home%20Console%20Black%20HDMI%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/rGkAAeSw1PlrBHyA/s-l225.jpg",
-   "listed": "2026-11-23T17:49:37.000Z",
-   "sell_costs": 18.4,
-   "market_p25": 74.99,
-   "market_n": 14,
-   "offer_price": 25.79,
-   "platform": "ps4",
-   "time": "2026-11-23T17:53:06+00:00"
   }
  ],
- "updated": "2026-12-14T19:09:07+00:00",
- "pushed": "2026-12-14T19:09:07+00:00"
+ "updated": "2026-12-14T19:17:05+00:00",
+ "pushed": "2026-12-14T19:17:05+00:00"
 }
