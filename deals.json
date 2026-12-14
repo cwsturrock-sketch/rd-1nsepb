@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|407432895207|0",
+   "title": "Nintendo The Legend of Zelda: The Minish Cap PAL Game Boy Advance Cartridge",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 18.07,
+   "value": 50,
+   "profit": 21.23,
+   "roi": 1.175,
+   "margin": 0.425,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 101,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407432895207?hash=item5edce49ae7:g:qYgAAeSwU~VrFbJ5",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20PAL%20Game%20Boy%20Advance%20Cartridge&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/qYgAAeSwU~VrFbJ5/s-l225.jpg",
+   "listed": "2026-12-14T13:11:53.000Z",
+   "sell_costs": 10.7,
+   "market_p25": 52.72,
+   "market_n": 21,
+   "offer_price": 15.36,
+   "platform": "gameboy",
+   "time": "2026-12-14T13:17:07+00:00"
+  },
+  {
    "id": "v1|327507814539|0",
    "title": "30 x Joblot/Bundle Playstation Xbox Games Discs Only - Untested",
    "label": "📦 30-game bundle at £0.67/game",
@@ -8385,36 +8414,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-23T16:17:06+00:00"
-  },
-  {
-   "id": "v1|168878754754|0",
-   "title": "WWF Road to Wrestlemania X8 Nintendo Gameboy Advance Cartridge Only Tested PAL",
-   "label": "📦 8-game bundle at £0.82/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 6.54,
-   "value": 64,
-   "profit": 14.87,
-   "roi": 2.273,
-   "margin": 0.232,
-   "condition": "Very Good",
-   "seller_pct": 99.8,
-   "seller_score": 3047,
-   "flags": [
-    "⚠️ Bundle value is a guess (8 games from the title × an average price): check the photos for what's actually in it",
-    "ℹ️ Loose / incomplete: valued at the loose price"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168878754754?hash=item2751f54bc2:g:S4sAAeSwg-ZpV-bT",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WWF%20Road%20to%20Wrestlemania%20X8%20Nintendo%20Gameboy%20Advance%20Cartridge%20Only%20Tested%20PAL&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/S4sAAeSwg-ZpV-bT/s-l225.jpg",
-   "listed": "2026-11-23T16:00:01.000Z",
-   "sell_costs": 42.59,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-11-23T16:01:05+00:00"
   }
  ],
- "updated": "2026-12-14T13:07:04+00:00",
- "pushed": "2026-12-14T13:07:04+00:00"
+ "updated": "2026-12-14T13:17:07+00:00",
+ "pushed": "2026-12-14T13:17:07+00:00"
 }
