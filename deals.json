@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|128252889312|0",
+   "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 44.2,
+   "value": 130,
+   "profit": 60.36,
+   "roi": 1.366,
+   "margin": 0.464,
+   "condition": "Used",
+   "seller_pct": 99.8,
+   "seller_score": 3877,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £220"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128252889312?hash=item1ddc77c8e0:g:b5UAAeSwHrRrAf8s",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20slight%20easy%20fix%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/b5UAAeSwHrRrAf8s/s-l225.jpg",
+   "listed": "2026-12-15T16:10:24.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 219.99,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T16:15:06+00:00"
+  },
+  {
    "id": "v1|128252869675|0",
    "title": "PS2 PlayStation 2 Game Bundle 66 Games PAL UK, See Photos For Titles.",
    "label": "📦 66-game bundle at £1.20/game",
@@ -8391,37 +8419,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-11-24T20:23:59+00:00"
-  },
-  {
-   "id": "v1|800961839512|0",
-   "title": "Sony PlayStation 4 Slim PS4 Home Console System - Black (USB-A)",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 40.23,
-   "value": 74.99,
-   "profit": 16.36,
-   "roi": 0.407,
-   "margin": 0.218,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 42,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £75"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800961839512?hash=itemba7d0bc198:g:s-gAAeSwfn9rBeVW",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20PS4%20Home%20Console%20System%20%20%20Black%20%20USB%20A%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/s-gAAeSwfn9rBeVW/s-l225.jpg",
-   "listed": "2026-11-24T19:29:28.000Z",
-   "sell_costs": 18.4,
-   "market_p25": 74.99,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-24T19:35:06+00:00"
   }
  ],
- "updated": "2026-12-15T16:09:04+00:00",
- "pushed": "2026-12-15T16:09:04+00:00"
+ "updated": "2026-12-15T16:15:06+00:00",
+ "pushed": "2026-12-15T16:15:06+00:00"
 }
