@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|801045070324|657794114669",
+   "title": "Pokémon NDS Game Card 3DS 2DS DS Card SoulSilver HeartGold Platinum Game Card",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.99,
+   "value": 66.99,
+   "profit": 34.13,
+   "roi": 1.707,
+   "margin": 0.509,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 3067,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £67"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801045070324?hash=itemba8201c1f4:g:X2IAAeSwk-9rIRAf",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20NDS%20Game%20Card%203DS%202DS%20DS%20Card%20SoulSilver%20HeartGold%20Platinum%20Game%20Card&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/X2IAAeSwk-9rIRAf/s-l225.jpg",
+   "listed": "2026-12-15T10:05:21.000Z",
+   "sell_costs": 12.87,
+   "market_p25": 66.99,
+   "market_n": 18,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-12-15T10:09:06+00:00"
+  },
+  {
    "id": "v1|138009455079|0",
    "title": "PC Games Bundle X47",
    "label": "📦 47-game bundle at £1.22/game",
@@ -8391,36 +8422,8 @@
    "offer_price": 35.95,
    "platform": "switch",
    "time": "2026-11-24T16:33:07+00:00"
-  },
-  {
-   "id": "v1|168884300203|0",
-   "title": "Nintendo Switch Original Console - *SEE DESCRIPTION*",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.98,
-   "value": 105.0,
-   "profit": 26.78,
-   "roi": 0.478,
-   "margin": 0.255,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 14943,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £105"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168884300203?hash=item275249e9ab:g:FtIAAeSwrkBrBacw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Original%20Console%20%20%20%20SEE%20DESCRIPTION%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/FtIAAeSwrkBrBacw/s-l225.jpg",
-   "listed": "2026-11-24T15:10:53.000Z",
-   "sell_costs": 22.24,
-   "market_p25": 105.0,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-24T15:15:06+00:00"
   }
  ],
- "updated": "2026-12-15T10:01:04+00:00",
- "pushed": "2026-12-15T10:01:04+00:00"
+ "updated": "2026-12-15T10:09:06+00:00",
+ "pushed": "2026-12-15T10:09:06+00:00"
 }
