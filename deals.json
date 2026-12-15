@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|227663652298|0",
+   "title": "Nintendo 3DS Blue Handheld Console System with Wi‑Fi. Doesn't Read Games.",
+   "label": "🔥 Nintendo 3DS console",
+   "verdict": "🟢 BUY",
+   "cost": 31.64,
+   "value": 70,
+   "profit": 20.6,
+   "roi": 0.651,
+   "margin": 0.294,
+   "condition": "For parts or not working",
+   "seller_pct": 99.5,
+   "seller_score": 550,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227663652298?hash=item3501cfa5ca:g:l~MAAeSw3fhrIaZ8",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%203DS%20Blue%20Handheld%20Console%20System%20with%20Wi%20Fi%20%20Doesn%20t%20Read%20Games%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/l~MAAeSw3fhrIaZ8/s-l225.jpg",
+   "listed": "2026-12-15T20:45:18.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 103.36999999999999,
+   "market_n": 9,
+   "offer_price": 24.02,
+   "platform": "3ds",
+   "time": "2026-12-15T20:49:06+00:00"
+  },
+  {
    "id": "v1|880209617737|0",
    "title": "Nintendo Switch HAC-001 Console Black w/ Neon Red Blue Joy-Con 32GB Wi-Fi",
    "label": "🔥 Nintendo Switch console",
@@ -8394,35 +8422,8 @@
    "offer_price": 16.91,
    "platform": "default",
    "time": "2026-11-25T12:23:06+00:00"
-  },
-  {
-   "id": "v1|206726493818|0",
-   "title": "Sony PlayStation 4 console Limited Edition Batman Arkham Knight PS5 500gb UK",
-   "label": "🔥 PS5 console",
-   "verdict": "🟢 BUY",
-   "cost": 119.95,
-   "value": 300,
-   "profit": 132.85,
-   "roi": 1.108,
-   "margin": 0.443,
-   "condition": "Used",
-   "seller_pct": 99.8,
-   "seller_score": 4035,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £634"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206726493818?hash=item3021dbf67a:g:q7YAAeSwzqtrBs4y",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20console%20Limited%20Edition%20Batman%20Arkham%20Knight%20PS5%20500gb%20UK&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/q7YAAeSwzqtrBs4y/s-l225.jpg",
-   "listed": "2026-11-25T12:18:46.000Z",
-   "sell_costs": 47.2,
-   "market_p25": 634.0,
-   "market_n": 20,
-   "offer_price": null,
-   "platform": "ps5",
-   "time": "2026-11-25T12:23:06+00:00"
   }
  ],
- "updated": "2026-12-15T20:47:04+00:00",
- "pushed": "2026-12-15T20:47:04+00:00"
+ "updated": "2026-12-15T20:49:06+00:00",
+ "pushed": "2026-12-15T20:49:06+00:00"
 }
