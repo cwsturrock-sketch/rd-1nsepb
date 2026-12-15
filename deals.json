@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|920259486133|0",
+   "title": "🤍Nintendo Switch 32GB Console + 128GB SD Card & White Joy-Cons Tested✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 72.93,
+   "value": 130,
+   "profit": 31.63,
+   "roi": 0.434,
+   "margin": 0.243,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1043,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £155"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920259486133?hash=itemd643bd61b5:g:hK8AAeSwef1rIanq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20Nintendo%20Switch%2032GB%20Console%20%20%20128GB%20SD%20Card%20%20%20White%20Joy%20Cons%20Tested%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/hK8AAeSwef1rIanq/s-l225.jpg",
+   "listed": "2026-12-15T20:58:37.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 154.9,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T21:03:05+00:00"
+  },
+  {
    "id": "v1|128253220041|0",
    "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
    "label": "🔥 Nintendo Switch console",
@@ -8395,36 +8422,8 @@
    "offer_price": 58.05,
    "platform": "default",
    "time": "2026-11-25T12:57:07+00:00"
-  },
-  {
-   "id": "v1|336916241448|0",
-   "title": "Broken Nintendo Switch Lite Handheld System Console - Yellow & White",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟢 BUY",
-   "cost": 30.08,
-   "value": 87.79,
-   "profit": 37.67,
-   "roi": 1.252,
-   "margin": 0.429,
-   "condition": "For parts or not working",
-   "seller_pct": 98.2,
-   "seller_score": 108,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336916241448?hash=item4e71c5dc28:g:mbUAAeSwdMhrBthw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Broken%20Nintendo%20Switch%20Lite%20Handheld%20System%20Console%20%20%20Yellow%20%20%20White&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mbUAAeSwdMhrBthw/s-l225.jpg",
-   "listed": "2026-11-25T12:47:14.000Z",
-   "sell_costs": 20.04,
-   "market_p25": 87.79,
-   "market_n": 25,
-   "offer_price": 22.7,
-   "platform": "switch",
-   "time": "2026-11-25T12:51:06+00:00"
   }
  ],
- "updated": "2026-12-15T20:53:05+00:00",
- "pushed": "2026-12-15T20:53:05+00:00"
+ "updated": "2026-12-15T21:03:05+00:00",
+ "pushed": "2026-12-15T21:03:05+00:00"
 }
