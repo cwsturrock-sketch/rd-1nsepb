@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|128253220041|0",
+   "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 40.04,
+   "value": 130,
+   "profit": 64.52,
+   "roi": 1.611,
+   "margin": 0.496,
+   "condition": "Used",
+   "seller_pct": 99.8,
+   "seller_score": 3878,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £155"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128253220041?hash=item1ddc7cd4c9:g:b5UAAeSwHrRrAf8s",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20slight%20easy%20fix%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/b5UAAeSwHrRrAf8s/s-l225.jpg",
+   "listed": "2026-12-15T20:48:00.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 154.9,
+   "market_n": 23,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T20:53:05+00:00"
+  },
+  {
    "id": "v1|227663652298|0",
    "title": "Nintendo 3DS Blue Handheld Console System with Wi‑Fi. Doesn't Read Games.",
    "label": "🔥 Nintendo 3DS console",
@@ -8395,35 +8423,8 @@
    "offer_price": 22.7,
    "platform": "switch",
    "time": "2026-11-25T12:51:06+00:00"
-  },
-  {
-   "id": "v1|257871574001|0",
-   "title": "28X Call of Duty MW4 Monster 2026 Codes | COD Double XP| Modern Warfare 4",
-   "label": "📦 28-game bundle at £0.71/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.89,
-   "value": 112,
-   "profit": 33.37,
-   "roi": 1.678,
-   "margin": 0.298,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 447,
-   "flags": [
-    "⚠️ Bundle value is a guess (28 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257871574001?hash=item3c0a57f3f1:g:rQwAAeSwj3ZrBtGm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=28X%20Call%20of%20Duty%20MW4%20Monster%202026%20Codes%20%20%20COD%20Double%20XP%20%20Modern%20Warfare%204&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/rQwAAeSwj3ZrBtGm/s-l225.jpg",
-   "listed": "2026-11-25T12:17:59.000Z",
-   "sell_costs": 58.74,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 16.91,
-   "platform": "default",
-   "time": "2026-11-25T12:23:06+00:00"
   }
  ],
- "updated": "2026-12-15T20:49:06+00:00",
- "pushed": "2026-12-15T20:49:06+00:00"
+ "updated": "2026-12-15T20:53:05+00:00",
+ "pushed": "2026-12-15T20:53:05+00:00"
 }
