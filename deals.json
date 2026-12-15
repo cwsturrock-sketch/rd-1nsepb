@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|366884237316|0",
+   "title": "Nintendo 3DS Blue Handheld Console/System with Headphone Jack",
+   "label": "🔥 Nintendo 3DS console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 32.76,
+   "value": 70,
+   "profit": 19.48,
+   "roi": 0.595,
+   "margin": 0.278,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 5,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 5 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366884237316?hash=item556c013004:g:uQsAAeSw7GhrIZcR",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%203DS%20Blue%20Handheld%20Console%20System%20with%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/uQsAAeSw7GhrIZcR/s-l225.jpg",
+   "listed": "2026-12-15T19:39:36.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 103.36999999999999,
+   "market_n": 9,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-12-15T19:43:07+00:00"
+  },
+  {
    "id": "v1|860236725540|0",
    "title": "The Legend of Zelda: The Minish Cap Game Boy Advance PAL EUR",
    "label": "🔥 Zelda Minish Cap",
@@ -8391,36 +8420,8 @@
    "offer_price": 27.11,
    "platform": "ps4",
    "time": "2026-11-25T11:47:05+00:00"
-  },
-  {
-   "id": "v1|820396278891|0",
-   "title": "PS4 FIFA 17 And 20 Games",
-   "label": "📦 20-game bundle at £0.45/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 8.92,
-   "value": 80,
-   "profit": 20.44,
-   "roi": 2.291,
-   "margin": 0.255,
-   "condition": "Like New",
-   "seller_pct": 94.6,
-   "seller_score": 67,
-   "flags": [
-    "⚠️ Seller trust low (94.6% · 67 reviews)",
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820396278891?hash=itembf036dc46b:g:qOwAAeSw9a1rBsN8",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS4%20FIFA%2017%20And%2020%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qOwAAeSw9a1rBsN8/s-l225.jpg",
-   "listed": "2026-11-25T11:21:10.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 5.08,
-   "platform": "ps4",
-   "time": "2026-11-25T11:27:04+00:00"
   }
  ],
- "updated": "2026-12-15T19:31:06+00:00",
- "pushed": "2026-12-15T19:31:06+00:00"
+ "updated": "2026-12-15T19:43:07+00:00",
+ "pushed": "2026-12-15T19:43:07+00:00"
 }
