@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128252869675|0",
+   "title": "PS2 PlayStation 2 Game Bundle 66 Games PAL UK, See Photos For Titles.",
+   "label": "📦 66-game bundle at £1.20/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 79.14,
+   "value": 198,
+   "profit": 30.12,
+   "roi": 0.381,
+   "margin": 0.152,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 1813,
+   "flags": [
+    "⚠️ Bundle value is a guess (66 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128252869675?hash=item1ddc777c2b:g:aFUAAeSw8nVrIVsD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS2%20PlayStation%202%20Game%20Bundle%2066%20Games%20PAL%20UK%20%20See%20Photos%20For%20Titles%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aFUAAeSw8nVrIVsD/s-l225.jpg",
+   "listed": "2026-12-15T15:53:40.000Z",
+   "sell_costs": 88.74,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "ps2",
+   "time": "2026-12-15T15:57:05+00:00"
+  },
+  {
    "id": "v1|128252852331|0",
    "title": "PS2 PlayStation 2 Game Bundle 66 Games PAL UK, See Photos For Titles.",
    "label": "📦 66-game bundle at £0.81/game",
@@ -8393,35 +8420,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-24T19:35:06+00:00"
-  },
-  {
-   "id": "v1|860174133881|0",
-   "title": "20x PS3 Games Bundle Discs Only GTA 4 GTA 5 Assassin's Creed Resident Evil Etc",
-   "label": "📦 20-game bundle at £0.99/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.9,
-   "value": 80,
-   "profit": 9.46,
-   "roi": 0.475,
-   "margin": 0.118,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 9826,
-   "flags": [
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860174133881?hash=itemc8465faa79:g:48gAAeSw3JRq8I8W",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=20x%20PS3%20Games%20Bundle%20Discs%20Only%20GTA%204%20GTA%205%20Assassin%20s%20Creed%20Resident%20Evil%20Etc&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/48gAAeSw3JRq8I8W/s-l225.jpg",
-   "listed": "2026-11-24T18:33:21.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "ps3",
-   "time": "2026-11-24T18:37:06+00:00"
   }
  ],
- "updated": "2026-12-15T15:55:05+00:00",
- "pushed": "2026-12-15T15:55:05+00:00"
+ "updated": "2026-12-15T15:57:05+00:00",
+ "pushed": "2026-12-15T15:57:05+00:00"
 }
