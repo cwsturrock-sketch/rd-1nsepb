@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|198871123264|0",
+   "title": "Grey Nintendo Switch Lite Console – Backlight Issue",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 40.04,
+   "value": 87.79,
+   "profit": 27.71,
+   "roi": 0.692,
+   "margin": 0.316,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 60,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198871123264?hash=item2e4da48540:g:hcoAAeSwqItrIbFU",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Grey%20Nintendo%20Switch%20Lite%20Console%20%20%20Backlight%20Issue&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/hcoAAeSwqItrIbFU/s-l225.jpg",
+   "listed": "2026-12-15T21:31:33.000Z",
+   "sell_costs": 20.04,
+   "market_p25": 87.79,
+   "market_n": 31,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T21:35:05+00:00"
+  },
+  {
    "id": "v1|920259486133|0",
    "title": "🤍Nintendo Switch 32GB Console + 128GB SD Card & White Joy-Cons Tested✅",
    "label": "🔥 Nintendo Switch console",
@@ -8395,35 +8423,8 @@
    "offer_price": 18.27,
    "platform": "default",
    "time": "2026-11-25T12:57:07+00:00"
-  },
-  {
-   "id": "v1|336916250714|0",
-   "title": "The Spectrum Retro Games ZX Spectrum Full-Size Console 48 Games – New, Unused",
-   "label": "📦 48-game bundle at £1.49/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 71.68,
-   "value": 192,
-   "profit": 41.34,
-   "roi": 0.577,
-   "margin": 0.215,
-   "condition": "Opened – never used",
-   "seller_pct": 100.0,
-   "seller_score": 497,
-   "flags": [
-    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336916250714?hash=item4e71c6005a:g:2KAAAeSwu8NrBthI",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20Retro%20Games%20ZX%20Spectrum%20Full%20Size%20Console%2048%20Games%20%20%20New%20%20Unused&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2KAAAeSwu8NrBthI/s-l225.jpg",
-   "listed": "2026-11-25T12:52:57.000Z",
-   "sell_costs": 78.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 58.05,
-   "platform": "default",
-   "time": "2026-11-25T12:57:07+00:00"
   }
  ],
- "updated": "2026-12-15T21:25:04+00:00",
- "pushed": "2026-12-15T21:25:04+00:00"
+ "updated": "2026-12-15T21:35:05+00:00",
+ "pushed": "2026-12-15T21:35:05+00:00"
 }
