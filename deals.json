@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168929528241|0",
+   "title": "Nintendo Switch Lite Pink Handheld Console 32GB Wi-Fi 720p  READ DESCRIPTION ",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 34.84,
+   "value": 87.79,
+   "profit": 32.91,
+   "roi": 0.945,
+   "margin": 0.375,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 722,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £88"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168929528241?hash=item2754fc09b1:g:ttMAAeSwLu9rIZf6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Pink%20Handheld%20Console%2032GB%20Wi%20Fi%20720p%20%20READ%20DESCRIPTION%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ttMAAeSwLu9rIZf6/s-l225.jpg",
+   "listed": "2026-12-15T19:43:35.000Z",
+   "sell_costs": 20.04,
+   "market_p25": 87.79,
+   "market_n": 31,
+   "offer_price": 27.11,
+   "platform": "switch",
+   "time": "2026-12-15T19:49:06+00:00"
+  },
+  {
    "id": "v1|366884237316|0",
    "title": "Nintendo 3DS Blue Handheld Console/System with Headphone Jack",
    "label": "🔥 Nintendo 3DS console",
@@ -8393,35 +8420,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-25T11:59:05+00:00"
-  },
-  {
-   "id": "v1|137961576861|0",
-   "title": "Sony PlayStation 4 PS4 500GB Black Console CUH-1216A (hdmi issue)",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 37.11,
-   "value": 74.99,
-   "profit": 19.48,
-   "roi": 0.525,
-   "margin": 0.26,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 1049,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £75"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137961576861?hash=item201f26999d:g:ukoAAeSwu2prBsiE",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20500GB%20Black%20Console%20CUH%201216A%20%20hdmi%20issue%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ukoAAeSwu2prBsiE/s-l225.jpg",
-   "listed": "2026-11-25T11:42:13.000Z",
-   "sell_costs": 18.4,
-   "market_p25": 74.99,
-   "market_n": 14,
-   "offer_price": 27.11,
-   "platform": "ps4",
-   "time": "2026-11-25T11:47:05+00:00"
   }
  ],
- "updated": "2026-12-15T19:43:07+00:00",
- "pushed": "2026-12-15T19:43:07+00:00"
+ "updated": "2026-12-15T19:49:06+00:00",
+ "pushed": "2026-12-15T19:49:06+00:00"
 }
