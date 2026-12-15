@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|960316279988|0",
+   "title": "Nintendo Switch Handheld Console 32GB Tablet Only - Fully Tested ✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.0,
+   "value": 130,
+   "profit": 55.56,
+   "roi": 1.134,
+   "margin": 0.427,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 300,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £220"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960316279988?hash=itemdf974f8cb4:g:eREAAeSwNO1rIYen",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20Console%2032GB%20Tablet%20Only%20%20%20Fully%20Tested%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/eREAAeSwNO1rIYen/s-l225.jpg",
+   "listed": "2026-12-15T18:32:46.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 219.99,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T18:37:05+00:00"
+  },
+  {
    "id": "v1|128253092755|0",
    "title": "Nintendo Switch V1 Console+ Mismatched Joy-Cons (Fortnite Wildcat Right Joy-Con)",
    "label": "🔥 Nintendo Switch console",
@@ -8389,35 +8417,8 @@
    "offer_price": 13.73,
    "platform": "default",
    "time": "2026-11-25T11:21:04+00:00"
-  },
-  {
-   "id": "v1|377674049582|0",
-   "title": "BACKROOMS 32X  - PAL - NEW HOMEBREW GAME BASED ON THE RECENT HORROR MOVIE",
-   "label": "📦 32-game bundle at £0.89/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 28.37,
-   "value": 128,
-   "profit": 36.85,
-   "roi": 1.299,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 603,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377674049582?hash=item57ef20a82e:g:GjcAAeSwX59rBgdj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=BACKROOMS%2032X%20%20%20%20PAL%20%20%20NEW%20HOMEBREW%20GAME%20BASED%20ON%20THE%20RECENT%20HORROR%20MOVIE&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/GjcAAeSwX59rBgdj/s-l225.jpg",
-   "listed": "2026-11-24T21:57:08.000Z",
-   "sell_costs": 62.78,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-24T22:01:04+00:00"
   }
  ],
- "updated": "2026-12-15T18:35:06+00:00",
- "pushed": "2026-12-15T18:35:06+00:00"
+ "updated": "2026-12-15T18:37:05+00:00",
+ "pushed": "2026-12-15T18:37:05+00:00"
 }
