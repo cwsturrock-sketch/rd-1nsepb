@@ -1,6 +1,64 @@
 {
  "deals": [
   {
+   "id": "v1|138009455079|0",
+   "title": "PC Games Bundle X47",
+   "label": "📦 47-game bundle at £1.22/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 57.55,
+   "value": 188,
+   "profit": 52.49,
+   "roi": 0.912,
+   "margin": 0.279,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 12731,
+   "flags": [
+    "⚠️ Bundle value is a guess (47 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/138009455079?hash=item20220129e7:g:jqoAAeSwiHNrFdTr",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PC%20Games%20Bundle%20X47&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jqoAAeSwiHNrFdTr/s-l225.jpg",
+   "listed": "2026-12-15T08:21:57.000Z",
+   "sell_costs": 77.96,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-15T09:15:40+00:00"
+  },
+  {
+   "id": "v1|128251452966|0",
+   "title": "Nintendo Switch OLED Model HEG-001 Handheld Console - 64GB - White",
+   "label": "Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 45.68,
+   "value": 83.64,
+   "profit": 18.45,
+   "roi": 0.404,
+   "margin": 0.221,
+   "condition": "For parts or not working",
+   "seller_pct": 88.9,
+   "seller_score": 199,
+   "flags": [
+    "⚠️ Seller trust low (88.9% · 199 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 10 current UK listings start at £84"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128251452966?_skw=Nintendo+Switch+OLED+console&hash=item1ddc61de26:g:Tt4AAeSwhDZrEIc2",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20HEG%20001%20Handheld%20Console%20%20%2064GB%20%20%20White&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Tt4AAeSwhDZrEIc2/s-l225.jpg",
+   "listed": "2026-12-14T22:57:42.000Z",
+   "sell_costs": 19.51,
+   "market_p25": 83.64,
+   "market_n": 10,
+   "offer_price": 35.95,
+   "platform": "switch",
+   "source": "sweep",
+   "time": "2026-12-15T09:15:40+00:00"
+  },
+  {
    "id": "v1|840221197975|0",
    "title": "Sony PlayStation 2 - Slim Home Console (PS2 Platform) Black",
    "label": "🔥 PS2 console",
@@ -8361,62 +8419,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-24T15:15:06+00:00"
-  },
-  {
-   "id": "v1|147695784074|0",
-   "title": "Microsoft Xbox 360 Games Bundle X40 &2 extra cases - Good - Acceptable Condition",
-   "label": "📦 40-game bundle at £1.38/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.2,
-   "value": 160,
-   "profit": 33.92,
-   "roi": 0.614,
-   "margin": 0.212,
-   "condition": "Acceptable",
-   "seller_pct": 99.7,
-   "seller_score": 4106,
-   "flags": [
-    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147695784074?hash=item22635ad08a:g:kOUAAeSw8Chqfxni",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Xbox%20360%20Games%20Bundle%20X40%20%202%20extra%20cases%20%20%20Good%20%20%20Acceptable%20Condition&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/kOUAAeSw8Chqfxni/s-l225.jpg",
-   "listed": "2026-11-24T14:12:45.000Z",
-   "sell_costs": 70.88,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 42.49,
-   "platform": "xbox",
-   "time": "2026-11-24T14:17:05+00:00"
-  },
-  {
-   "id": "v1|147695783535|0",
-   "title": "Microsoft Xbox 360 Games Bundle X40 &2 extra cases - Good - Acceptable Condition",
-   "label": "📦 40-game bundle at £1.38/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.2,
-   "value": 160,
-   "profit": 33.92,
-   "roi": 0.614,
-   "margin": 0.212,
-   "condition": "Acceptable",
-   "seller_pct": 99.7,
-   "seller_score": 4106,
-   "flags": [
-    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147695783535?hash=item22635ace6f:g:Yw4AAeSwjzFrBZrE",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Xbox%20360%20Games%20Bundle%20X40%20%202%20extra%20cases%20%20%20Good%20%20%20Acceptable%20Condition&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Yw4AAeSwjzFrBZrE/s-l225.jpg",
-   "listed": "2026-11-24T14:12:01.000Z",
-   "sell_costs": 70.88,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 42.49,
-   "platform": "xbox",
-   "time": "2026-11-24T14:17:05+00:00"
   }
  ],
- "updated": "2026-12-14T22:19:06+00:00",
- "pushed": "2026-12-14T22:19:06+00:00"
+ "updated": "2026-12-15T09:15:40+00:00",
+ "pushed": "2026-12-15T09:15:40+00:00"
 }
