@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128253092755|0",
+   "title": "Nintendo Switch V1 Console+ Mismatched Joy-Cons (Fortnite Wildcat Right Joy-Con)",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.04,
+   "value": 130,
+   "profit": 38.52,
+   "roi": 0.583,
+   "margin": 0.296,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 55,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £220"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128253092755?hash=item1ddc7ae393:g:d88AAeSwP-JrIYZC",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20%20Mismatched%20Joy%20Cons%20%20Fortnite%20Wildcat%20Right%20Joy%20Con%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/d88AAeSwP-JrIYZC/s-l225.jpg",
+   "listed": "2026-12-15T18:31:32.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 219.99,
+   "market_n": 19,
+   "offer_price": 53.63,
+   "platform": "switch",
+   "time": "2026-12-15T18:35:06+00:00"
+  },
+  {
    "id": "v1|237250506895|0",
    "title": "Xbox 360 Game Bundle 27 Games Including Cod, Minecraft, FIFA, Forza, Kinect",
    "label": "📦 27-game bundle at £1.24/game",
@@ -8389,36 +8416,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-24T22:01:04+00:00"
-  },
-  {
-   "id": "v1|820393945204|0",
-   "title": "Nintendo Switch HAC-001(-01) Console Neon Red/Blue Joy-Con 32GB Wi-Fi 2020",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 66.48,
-   "value": 130,
-   "profit": 38.08,
-   "roi": 0.573,
-   "margin": 0.293,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 4,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 4 reviews)",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £130"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820393945204?hash=itembf034a2874:g:9UsAAeSwUJJrBgK9",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20%2001%20%20Console%20Neon%20Red%20Blue%20Joy%20Con%2032GB%20Wi%20Fi%202020&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/9UsAAeSwUJJrBgK9/s-l225.jpg",
-   "listed": "2026-11-24T21:35:06.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 130.4,
-   "market_n": 16,
-   "offer_price": 53.63,
-   "platform": "switch",
-   "time": "2026-11-24T21:39:05+00:00"
   }
  ],
- "updated": "2026-12-15T18:33:05+00:00",
- "pushed": "2026-12-15T18:33:05+00:00"
+ "updated": "2026-12-15T18:35:06+00:00",
+ "pushed": "2026-12-15T18:35:06+00:00"
 }
