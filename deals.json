@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|377735271114|0",
+   "title": "Nintendo Switch HAC-001 Console Dock & Power Adapter w/ Purple Yellow Joy-Con",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 71.68,
+   "value": 130,
+   "profit": 32.88,
+   "roi": 0.459,
+   "margin": 0.253,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 8,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 8 reviews)",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £220"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377735271114?hash=item57f2c6d2ca:g:CYsAAeSwc99rIUmm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Dock%20%20%20Power%20Adapter%20w%20%20Purple%20Yellow%20Joy%20Con&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CYsAAeSwc99rIUmm/s-l225.jpg",
+   "listed": "2026-12-15T14:10:06.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 219.99,
+   "market_n": 19,
+   "offer_price": 58.05,
+   "platform": "switch",
+   "time": "2026-12-15T14:15:06+00:00"
+  },
+  {
    "id": "v1|407435212609|0",
    "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100232831",
    "label": "🔥 Nintendo Switch console",
@@ -8392,36 +8420,8 @@
    "offer_price": null,
    "platform": "xbox",
    "time": "2026-11-24T18:37:06+00:00"
-  },
-  {
-   "id": "v1|128214580928|0",
-   "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 50.44,
-   "value": 105.0,
-   "profit": 32.32,
-   "roi": 0.641,
-   "margin": 0.308,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3791,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £105"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128214580928?hash=item1dda2f3ec0:g:b5UAAeSwHrRrAf8s",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20slight%20easy%20fix%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/b5UAAeSwHrRrAf8s/s-l225.jpg",
-   "listed": "2026-11-24T18:18:29.000Z",
-   "sell_costs": 22.24,
-   "market_p25": 105.0,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-24T18:23:05+00:00"
   }
  ],
- "updated": "2026-12-15T14:11:05+00:00",
- "pushed": "2026-12-15T14:11:05+00:00"
+ "updated": "2026-12-15T14:15:06+00:00",
+ "pushed": "2026-12-15T14:15:06+00:00"
 }
