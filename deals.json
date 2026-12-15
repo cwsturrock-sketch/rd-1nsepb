@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|407435212609|0",
+   "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100232831",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.99,
+   "value": 130,
+   "profit": 54.57,
+   "roi": 1.092,
+   "margin": 0.42,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 5378,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £220"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407435212609?hash=item5edd07f741:g:XNwAAeSwnt9rIT9n",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20HAC%20001%2001%20%20%20%20Console%20Only%20%20%20Tested%20%20%20Working%20048100232831&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/XNwAAeSwnt9rIT9n/s-l225.jpg",
+   "listed": "2026-12-15T13:24:24.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 219.99,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-15T13:29:06+00:00"
+  },
+  {
    "id": "v1|920258023994|0",
    "title": "Official Power Supply for Nintendo Gameboy Advance SP Video Game Hand Console",
    "label": "🔥 Game Boy Advance console",
@@ -8393,36 +8420,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-24T18:23:05+00:00"
-  },
-  {
-   "id": "v1|128214580180|0",
-   "title": "Nintendo Switch Console Only - Model HAC-001 working",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 59.8,
-   "value": 105.0,
-   "profit": 22.96,
-   "roi": 0.384,
-   "margin": 0.219,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3791,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £105"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128214580180?hash=item1dda2f3bd4:g:boMAAeSwynBrAgA3",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/boMAAeSwynBrAgA3/s-l225.jpg",
-   "listed": "2026-11-24T18:17:25.000Z",
-   "sell_costs": 22.24,
-   "market_p25": 105.0,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-24T18:21:07+00:00"
   }
  ],
- "updated": "2026-12-15T13:21:05+00:00",
- "pushed": "2026-12-15T13:21:05+00:00"
+ "updated": "2026-12-15T13:29:06+00:00",
+ "pushed": "2026-12-15T13:29:06+00:00"
 }
