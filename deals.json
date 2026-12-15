@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860236725540|0",
+   "title": "The Legend of Zelda: The Minish Cap Game Boy Advance PAL EUR",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 25.76,
+   "value": 50,
+   "profit": 13.54,
+   "roi": 0.526,
+   "margin": 0.271,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 21,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860236725540?hash=itemc84a1abd24:g:exsAAeSwDmdrIZRO",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Game%20Boy%20Advance%20PAL%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/exsAAeSwDmdrIZRO/s-l225.jpg",
+   "listed": "2026-12-15T19:27:53.000Z",
+   "sell_costs": 10.7,
+   "market_p25": 52.72,
+   "market_n": 18,
+   "offer_price": 19.6,
+   "platform": "gameboy",
+   "time": "2026-12-15T19:31:06+00:00"
+  },
+  {
    "id": "v1|960316279988|0",
    "title": "Nintendo Switch Handheld Console 32GB Tablet Only - Fully Tested ✅",
    "label": "🔥 Nintendo Switch console",
@@ -8390,35 +8419,8 @@
    "offer_price": 5.08,
    "platform": "ps4",
    "time": "2026-11-25T11:27:04+00:00"
-  },
-  {
-   "id": "v1|257871504326|0",
-   "title": "PC Game Job Game Lot Various Titles 30 Games",
-   "label": "📦 30-game bundle at £0.65/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.53,
-   "value": 120,
-   "profit": 39.71,
-   "roi": 2.033,
-   "margin": 0.331,
-   "condition": "Good",
-   "seller_pct": 99.9,
-   "seller_score": 2581,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257871504326?hash=item3c0a56e3c6:g:BxkAAeSw~cRrBEMn",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PC%20Game%20Job%20Game%20Lot%20Various%20Titles%2030%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/BxkAAeSw~cRrBEMn/s-l225.jpg",
-   "listed": "2026-11-25T11:17:37.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 13.73,
-   "platform": "default",
-   "time": "2026-11-25T11:21:04+00:00"
   }
  ],
- "updated": "2026-12-15T19:21:05+00:00",
- "pushed": "2026-12-15T19:21:05+00:00"
+ "updated": "2026-12-15T19:31:06+00:00",
+ "pushed": "2026-12-15T19:31:06+00:00"
 }
