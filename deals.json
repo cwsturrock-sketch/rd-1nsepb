@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|287801358179|0",
+   "title": "33 Xbox 360 Games",
+   "label": "📦 33-game bundle at £0.94/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 31.12,
+   "value": 132,
+   "profit": 37.08,
+   "roi": 1.192,
+   "margin": 0.281,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 2304,
+   "flags": [
+    "⚠️ Bundle value is a guess (33 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287801358179?hash=item43024c3763:g:njYAAeSwt6xrIl2L",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=33%20Xbox%20360%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/njYAAeSwt6xrIl2L/s-l225.jpg",
+   "listed": "2026-12-16T09:47:01.000Z",
+   "sell_costs": 63.8,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 23.58,
+   "platform": "xbox",
+   "time": "2026-12-16T09:53:41+00:00"
+  },
+  {
    "id": "v1|198871123264|0",
    "title": "Grey Nintendo Switch Lite Console – Backlight Issue",
    "label": "🔥 Nintendo Switch Lite",
@@ -8396,35 +8423,8 @@
    "offer_price": 27.11,
    "platform": "switch",
    "time": "2026-11-25T13:25:05+00:00"
-  },
-  {
-   "id": "v1|147697217022|0",
-   "title": "Silent Hill 2 Special Edition (PlayStation2, 2001) (BOXSET AND DVD ONLY)",
-   "label": "🔥 Silent Hill 2",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.5,
-   "value": 40,
-   "profit": 9.08,
-   "roi": 0.422,
-   "margin": 0.227,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 290,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £79"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147697217022?hash=item226370adfe:g:gzIAAeSwlUBrBtia",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Silent%20Hill%202%20Special%20Edition%20%20PlayStation2%20%202001%20%20%20BOXSET%20AND%20DVD%20ONLY%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/gzIAAeSwlUBrBtia/s-l225.jpg",
-   "listed": "2026-11-25T12:52:34.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 78.7,
-   "market_n": 16,
-   "offer_price": 18.27,
-   "platform": "default",
-   "time": "2026-11-25T12:57:07+00:00"
   }
  ],
- "updated": "2026-12-15T22:07:05+00:00",
- "pushed": "2026-12-15T22:07:05+00:00"
+ "updated": "2026-12-16T09:53:41+00:00",
+ "pushed": "2026-12-16T09:53:41+00:00"
 }
