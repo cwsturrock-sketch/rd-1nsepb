@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|327511369072|0",
+   "title": "Nintendo Switch Animal Crossing New Horizons Edition CONSOLE TABLET ONLY limited",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 68.65,
+   "value": 130,
+   "profit": 35.91,
+   "roi": 0.523,
+   "margin": 0.276,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 7209,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £176"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327511369072?hash=item4c4132e570:g:LZMAAeSwCsdrIpWz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Animal%20Crossing%20New%20Horizons%20Edition%20CONSOLE%20TABLET%20ONLY%20limited&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/LZMAAeSwCsdrIpWz/s-l225.jpg",
+   "listed": "2026-12-16T13:44:48.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 175.79000000000002,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-16T13:49:05+00:00"
+  },
+  {
    "id": "v1|287801538225|0",
    "title": "Nintendo Switch Console 32GB 1080p Wi‑Fi Neon Red/Blue Joy-Con Dock",
    "label": "🔥 Nintendo Switch console",
@@ -8392,36 +8420,8 @@
    "offer_price": null,
    "platform": "ps2",
    "time": "2026-11-25T16:31:05+00:00"
-  },
-  {
-   "id": "v1|117541966218|0",
-   "title": "ps2 slim console only",
-   "label": "🔥 PS2 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 15.99,
-   "value": 40,
-   "profit": 10.09,
-   "roi": 0.631,
-   "margin": 0.252,
-   "condition": "For parts or not working",
-   "seller_pct": 99.4,
-   "seller_score": 1155,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £45"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117541966218?hash=item1b5e0c118a:g:MnQAAeSwctlrBwb2",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ps2%20slim%20console%20only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/MnQAAeSwctlrBwb2/s-l225.jpg",
-   "listed": "2026-11-25T16:05:24.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 44.64,
-   "market_n": 13,
-   "offer_price": null,
-   "platform": "ps2",
-   "time": "2026-11-25T16:11:05+00:00"
   }
  ],
- "updated": "2026-12-16T13:43:04+00:00",
- "pushed": "2026-12-16T13:43:04+00:00"
+ "updated": "2026-12-16T13:49:05+00:00",
+ "pushed": "2026-12-16T13:49:05+00:00"
 }
