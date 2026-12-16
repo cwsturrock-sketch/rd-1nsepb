@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336944692963|0",
+   "title": "Sony PlayStation Vita Slim | 128gb Micro SD Card | 90 Games ",
+   "label": "📦 90-game bundle at £1.15/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 103.37,
+   "value": 360,
+   "profit": 135.15,
+   "roi": 1.307,
+   "margin": 0.375,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1725,
+   "flags": [
+    "⚠️ Bundle value is a guess (90 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336944692963?hash=item4e7377fee3:g:ImgAAeSwIpFrInc5",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20Slim%20%20%20128gb%20Micro%20SD%20Card%20%20%2090%20Games%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ImgAAeSwIpFrInc5/s-l225.jpg",
+   "listed": "2026-12-16T11:35:57.000Z",
+   "sell_costs": 121.48,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 84.99,
+   "platform": "vita",
+   "time": "2026-12-16T11:39:05+00:00"
+  },
+  {
    "id": "v1|920261431155|0",
    "title": "Commodore Games & Software Bundle X38 - C16 C64 VIC20 - Tape Deck & Joystick",
    "label": "📦 38-game bundle at £1.43/game",
@@ -8394,36 +8421,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-25T15:25:05+00:00"
-  },
-  {
-   "id": "v1|880152133131|0",
-   "title": "Nintendo Switch Lite Grey Handheld Console 32GB 720p HD 2019 HDH-001",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 31.9,
-   "value": 87.79,
-   "profit": 35.85,
-   "roi": 1.124,
-   "margin": 0.408,
-   "condition": "For parts or not working",
-   "seller_pct": 0.0,
-   "seller_score": 12,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 12 reviews)",
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880152133131?hash=itemcced27be0b:g:fU8AAeSwN5hrBuAk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20Console%2032GB%20720p%20HD%202019%20HDH%20001&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/fU8AAeSwN5hrBuAk/s-l225.jpg",
-   "listed": "2026-11-25T14:16:19.000Z",
-   "sell_costs": 20.04,
-   "market_p25": 87.79,
-   "market_n": 25,
-   "offer_price": 27.11,
-   "platform": "switch",
-   "time": "2026-11-25T14:21:05+00:00"
   }
  ],
- "updated": "2026-12-16T11:27:05+00:00",
- "pushed": "2026-12-16T11:27:05+00:00"
+ "updated": "2026-12-16T11:39:05+00:00",
+ "pushed": "2026-12-16T11:39:05+00:00"
 }
