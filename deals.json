@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860239712550|0",
+   "title": "Sony PlayStation 4 Home Console Black HDMI USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 37.11,
+   "value": 110.69,
+   "profit": 50.61,
+   "roi": 1.364,
+   "margin": 0.457,
+   "condition": "Used",
+   "seller_pct": 75.0,
+   "seller_score": 2,
+   "flags": [
+    "⚠️ Seller trust low (75.0% · 2 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £111"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860239712550?hash=itemc84a485126:g:u9gAAeSwmONrIwO1",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20Black%20HDMI%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/u9gAAeSwmONrIwO1/s-l225.jpg",
+   "listed": "2026-12-16T21:34:38.000Z",
+   "sell_costs": 22.97,
+   "market_p25": 110.69,
+   "market_n": 9,
+   "offer_price": 27.11,
+   "platform": "ps4",
+   "time": "2026-12-16T21:39:34+00:00"
+  },
+  {
    "id": "v1|206773704377|0",
    "title": "Microsoft Studios Minecraft: Xbox One Edition Xbox One PEGI 7 2014 X19-77954-01",
    "label": "📦 19-game bundle at £0.94/game",
@@ -8391,36 +8420,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-11-26T19:09:49+00:00"
-  },
-  {
-   "id": "v1|840165761960|0",
-   "title": "Microsoft XBOX Game Bundle x 30 - Disc Only",
-   "label": "📦 30-game bundle at £1.28/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 38.48,
-   "value": 120,
-   "profit": 20.76,
-   "roi": 0.54,
-   "margin": 0.173,
-   "condition": "Acceptable",
-   "seller_pct": 99.8,
-   "seller_score": 13564,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it",
-    "ℹ️ Loose / incomplete: valued at the loose price"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840165761960?hash=itemc39dc823a8:g:1q4AAeSwx5RrBy13",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20XBOX%20Game%20Bundle%20x%2030%20%20%20Disc%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1q4AAeSwx5RrBy13/s-l225.jpg",
-   "listed": "2026-11-25T20:47:04.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "xbox",
-   "time": "2026-11-25T20:53:06+00:00"
   }
  ],
- "updated": "2026-12-16T21:35:16+00:00",
- "pushed": "2026-12-16T21:35:16+00:00"
+ "updated": "2026-12-16T21:39:34+00:00",
+ "pushed": "2026-12-16T21:39:34+00:00"
 }
