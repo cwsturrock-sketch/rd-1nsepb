@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168930985749|0",
+   "title": "Nintendo Switch V2 Console with Unofficial Joy-Cons & Power Supply",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 68.94,
+   "value": 130,
+   "profit": 35.62,
+   "roi": 0.517,
+   "margin": 0.274,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 483,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £176"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168930985749?hash=item2755124715:g:fekAAeSwfp5rIoUH",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20Console%20with%20Unofficial%20Joy%20Cons%20%20%20Power%20Supply&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/fekAAeSwfp5rIoUH/s-l225.jpg",
+   "listed": "2026-12-16T12:33:09.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 175.79000000000002,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-16T12:39:06+00:00"
+  },
+  {
    "id": "v1|336944692963|0",
    "title": "Sony PlayStation Vita Slim | 128gb Micro SD Card | 90 Games ",
    "label": "📦 90-game bundle at £1.15/game",
@@ -8394,35 +8421,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-25T16:05:08+00:00"
-  },
-  {
-   "id": "v1|168886480451|0",
-   "title": "PS4 Slim 500GB Console CUH 2016A Console Only Broken PlayStation 4",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.99,
-   "value": 74.99,
-   "profit": 16.6,
-   "roi": 0.415,
-   "margin": 0.221,
-   "condition": "For parts or not working",
-   "seller_pct": 99.8,
-   "seller_score": 8670,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £75"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168886480451?hash=item27526b2e43:g:NlYAAeSwaRtrBvue",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS4%20Slim%20500GB%20Console%20CUH%202016A%20Console%20Only%20Broken%20PlayStation%204&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/NlYAAeSwaRtrBvue/s-l225.jpg",
-   "listed": "2026-11-25T15:19:39.000Z",
-   "sell_costs": 18.4,
-   "market_p25": 74.99,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-25T15:25:05+00:00"
   }
  ],
- "updated": "2026-12-16T12:35:05+00:00",
- "pushed": "2026-12-16T12:35:05+00:00"
+ "updated": "2026-12-16T12:39:06+00:00",
+ "pushed": "2026-12-16T12:39:06+00:00"
 }
