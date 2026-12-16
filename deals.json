@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|206773704377|0",
+   "title": "Microsoft Studios Minecraft: Xbox One Edition Xbox One PEGI 7 2014 X19-77954-01",
+   "label": "📦 19-game bundle at £0.94/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.78,
+   "value": 76,
+   "profit": 8.59,
+   "roi": 0.483,
+   "margin": 0.113,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 84,
+   "flags": [
+    "⚠️ Bundle value is a guess (19 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/206773704377?hash=item3024ac56b9:g:4CYAAeSwyeJrItk8",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Studios%20Minecraft%20%20Xbox%20One%20Edition%20Xbox%20One%20PEGI%207%202014%20X19%2077954%2001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/4CYAAeSwyeJrItk8/s-l225.jpg",
+   "listed": "2026-12-16T18:33:49.000Z",
+   "sell_costs": 49.63,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "xbox",
+   "time": "2026-12-16T18:37:05+00:00"
+  },
+  {
    "id": "v1|336945018942|0",
    "title": "Nintendo Switch Game Console - Tablet only - fully working",
    "label": "🔥 Nintendo Switch console",
@@ -8392,35 +8419,8 @@
    "offer_price": null,
    "platform": "xbox",
    "time": "2026-11-25T20:53:06+00:00"
-  },
-  {
-   "id": "v1|267854599702|0",
-   "title": "Nintendo Switch Console Tablet Only V1 HAC-001 (See Description)",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 31.72,
-   "value": 87.79,
-   "profit": 36.03,
-   "roi": 1.136,
-   "margin": 0.41,
-   "condition": "For parts or not working",
-   "seller_pct": 99.2,
-   "seller_score": 2149,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267854599702?hash=item3e5d60d616:g:2ZAAAeSwoqlrBz1r",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Tablet%20Only%20V1%20HAC%20001%20%20See%20Description%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2ZAAAeSwoqlrBz1r/s-l225.jpg",
-   "listed": "2026-11-25T19:58:12.000Z",
-   "sell_costs": 20.04,
-   "market_p25": 87.79,
-   "market_n": 16,
-   "offer_price": 24.46,
-   "platform": "switch",
-   "time": "2026-11-25T20:03:07+00:00"
   }
  ],
- "updated": "2026-12-16T18:35:04+00:00",
- "pushed": "2026-12-16T18:35:04+00:00"
+ "updated": "2026-12-16T18:37:05+00:00",
+ "pushed": "2026-12-16T18:37:05+00:00"
 }
