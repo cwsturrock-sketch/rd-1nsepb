@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|840229001372|0",
+   "title": "Nintendo Switch Lite Blue Handheld System Console, Nintendo Switch, USB-C",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 48.36,
+   "value": 92.47999999999999,
+   "profit": 23.48,
+   "roi": 0.486,
+   "margin": 0.254,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 105,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 29 current UK listings start at £92"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840229001372?hash=itemc3a18d189c:g:jZIAAeSwhVNrJAp4",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20Handheld%20System%20Console%20%20Nintendo%20Switch%20%20USB%20C&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jZIAAeSwhVNrJAp4/s-l225.jpg",
+   "listed": "2026-12-17T16:16:26.000Z",
+   "sell_costs": 20.64,
+   "market_p25": 92.47999999999999,
+   "market_n": 29,
+   "offer_price": 38.61,
+   "platform": "switch",
+   "time": "2026-12-17T16:21:06+00:00"
+  },
+  {
    "id": "v1|960322790228|0",
    "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only - Fully Tested ✅",
    "label": "🔥 Nintendo Switch console",
@@ -8385,39 +8413,8 @@
    "offer_price": 63.75,
    "platform": "xbox",
    "time": "2026-11-28T20:59:50+00:00"
-  },
-  {
-   "id": "v1|327480507003|0",
-   "title": "zelda ocarina of time n64 instructions booklet",
-   "label": "Zelda Ocarina of Time (N64)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 8.39,
-   "value": 26.0,
-   "profit": 9.98,
-   "roi": 1.19,
-   "margin": 0.384,
-   "condition": "Very Good",
-   "seller_pct": 0.0,
-   "seller_score": 3,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 3 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £26"
-   ],
-   "url": "https://www.ebay.co.uk/itm/327480507003?_skw=Zelda+Ocarina+of+Time++&hash=item4c3f5bfa7b:g:p1gAAeSwu2prCbzO",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=zelda%20ocarina%20of%20time%20n64%20instructions%20booklet&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/p1gAAeSwu2prCbzO/s-l225.jpg",
-   "listed": "2026-11-27T17:25:10.000Z",
-   "sell_costs": 7.63,
-   "market_p25": 26.0,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "n64",
-   "source": "sweep",
-   "time": "2026-11-28T20:59:50+00:00"
   }
  ],
- "updated": "2026-12-17T16:19:04+00:00",
- "pushed": "2026-12-17T16:19:04+00:00"
+ "updated": "2026-12-17T16:21:06+00:00",
+ "pushed": "2026-12-17T16:21:06+00:00"
 }
