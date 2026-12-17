@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168933794766|0",
+   "title": "WWF Road to Wrestlemania, Road To Wrestlemania X8 & Survivor Series GBA Triple",
+   "label": "📦 8-game bundle at £0.82/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 6.54,
+   "value": 64,
+   "profit": 14.87,
+   "roi": 2.273,
+   "margin": 0.232,
+   "condition": "Good",
+   "seller_pct": 99.3,
+   "seller_score": 149,
+   "flags": [
+    "⚠️ Bundle value is a guess (8 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168933794766?hash=item27553d23ce:g:tP0AAeSw3t1rJCgn",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WWF%20Road%20to%20Wrestlemania%20%20Road%20To%20Wrestlemania%20X8%20%20%20Survivor%20Series%20GBA%20Triple&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/tP0AAeSw3t1rJCgn/s-l225.jpg",
+   "listed": "2026-12-17T18:21:50.000Z",
+   "sell_costs": 42.59,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 4.24,
+   "platform": "gameboy",
+   "time": "2026-12-17T18:25:05+00:00"
+  },
+  {
    "id": "v1|198875373152|0",
    "title": "Nintendo Switch Handheld Console with Neon Blue/Red Joy-Con, Black",
    "label": "🔥 Nintendo Switch console",
@@ -8388,35 +8415,8 @@
    "offer_price": 12.74,
    "platform": "megadrive",
    "time": "2026-11-29T09:37:49+00:00"
-  },
-  {
-   "id": "v1|880160372950|0",
-   "title": "Sony PlayStation 4 PS4 Original Console – 500GB Needs USB storage backing",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 37.94,
-   "value": 89.0,
-   "profit": 30.87,
-   "roi": 0.814,
-   "margin": 0.347,
-   "condition": "For parts or not working",
-   "seller_pct": 98.7,
-   "seller_score": 148,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880160372950?hash=itemcceda578d6:g:1Q8AAeSwiNBrC0oX",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Original%20Console%20%20%20500GB%20Needs%20USB%20storage%20backing&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1Q8AAeSwiNBrC0oX/s-l225.jpg",
-   "listed": "2026-11-28T21:40:20.000Z",
-   "sell_costs": 20.19,
-   "market_p25": 89.0,
-   "market_n": 19,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-28T21:45:06+00:00"
   }
  ],
- "updated": "2026-12-17T18:19:05+00:00",
- "pushed": "2026-12-17T18:19:05+00:00"
+ "updated": "2026-12-17T18:25:05+00:00",
+ "pushed": "2026-12-17T18:25:05+00:00"
 }
