@@ -1,6 +1,62 @@
 {
  "deals": [
   {
+   "id": "v1|407440223788|0",
+   "title": "Nintendo Switch Lite Handheld Console Error Code: 2101",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 39.63,
+   "value": 92.47999999999999,
+   "profit": 32.21,
+   "roi": 0.813,
+   "margin": 0.348,
+   "condition": "For parts or not working",
+   "seller_pct": 91.7,
+   "seller_score": 30,
+   "flags": [
+    "⚠️ Seller trust low (91.7% · 30 reviews)",
+    "ℹ️ Market check: cheapest quarter of 29 current UK listings start at £92"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407440223788?hash=item5edd546e2c:g:jeoAAeSwgKFrJDzA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Handheld%20Console%20Error%20Code%20%202101&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jeoAAeSwgKFrJDzA/s-l225.jpg",
+   "listed": "2026-12-17T19:51:55.000Z",
+   "sell_costs": 20.64,
+   "market_p25": 92.47999999999999,
+   "market_n": 29,
+   "offer_price": 31.19,
+   "platform": "switch",
+   "time": "2026-12-17T19:55:07+00:00"
+  },
+  {
+   "id": "v1|960323844896|0",
+   "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only - Fully Tested ✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.0,
+   "value": 130,
+   "profit": 55.56,
+   "roi": 1.134,
+   "margin": 0.427,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 300,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £142"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960323844896?hash=itemdf97c2fb20:g:jXUAAeSwHZZrJDzQ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20Handheld%20Console%2032GB%20Tablet%20Only%20%20%20Fully%20Tested%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jXUAAeSwHZZrJDzQ/s-l225.jpg",
+   "listed": "2026-12-17T19:50:49.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 141.94,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-17T19:55:07+00:00"
+  },
+  {
    "id": "v1|168933794766|0",
    "title": "WWF Road to Wrestlemania, Road To Wrestlemania X8 & Survivor Series GBA Triple",
    "label": "📦 8-game bundle at £0.82/game",
@@ -8361,62 +8417,8 @@
    "offer_price": 40.67,
    "platform": "switch",
    "time": "2026-11-29T13:53:50+00:00"
-  },
-  {
-   "id": "v1|137972608912|0",
-   "title": "Xbox 360 Games Bundle x79 -  Joblot ",
-   "label": "📦 79-game bundle at £1.12/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 88.85,
-   "value": 316,
-   "profit": 116.8,
-   "roi": 1.315,
-   "margin": 0.37,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 391,
-   "flags": [
-    "⚠️ Bundle value is a guess (79 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137972608912?hash=item201fceef90:g:4p4AAeSwuIJrC~RY",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Games%20Bundle%20x79%20%20%20%20Joblot%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/4p4AAeSwuIJrC~RY/s-l225.jpg",
-   "listed": "2026-11-29T09:46:30.000Z",
-   "sell_costs": 110.35,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 70.43,
-   "platform": "xbox",
-   "time": "2026-11-29T09:51:05+00:00"
-  },
-  {
-   "id": "v1|257877009176|0",
-   "title": "AT Games Sega Mega Drive Classic Console Only - 64 Games - Golden Axe, Sonic etc",
-   "label": "📦 64-game bundle at £0.28/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 17.93,
-   "value": 384,
-   "profit": 254.52,
-   "roi": 14.195,
-   "margin": 0.663,
-   "condition": "Used",
-   "seller_pct": 99.7,
-   "seller_score": 968,
-   "flags": [
-    "⚠️ Bundle value is a guess (64 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257877009176?hash=item3c0aaae318:g:2-wAAeSwynBrC3oB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AT%20Games%20Sega%20Mega%20Drive%20Classic%20Console%20Only%20%20%2064%20Games%20%20%20Golden%20Axe%20%20Sonic%20etc&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2-wAAeSwynBrC3oB/s-l225.jpg",
-   "listed": "2026-11-29T01:04:16.000Z",
-   "sell_costs": 111.55,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 12.74,
-   "platform": "megadrive",
-   "time": "2026-11-29T09:37:49+00:00"
   }
  ],
- "updated": "2026-12-17T19:51:05+00:00",
- "pushed": "2026-12-17T19:51:05+00:00"
+ "updated": "2026-12-17T19:55:07+00:00",
+ "pushed": "2026-12-17T19:55:07+00:00"
 }
