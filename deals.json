@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|287803557152|0",
+   "title": "WWE Road to WrestleMania X8 Game Boy Advance GBA Cartridge THQ",
+   "label": "📦 8-game bundle at £1.00/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 7.99,
+   "value": 64,
+   "profit": 13.42,
+   "roi": 1.679,
+   "margin": 0.21,
+   "condition": "Very Good",
+   "seller_pct": 99.7,
+   "seller_score": 7431,
+   "flags": [
+    "⚠️ Bundle value is a guess (8 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287803557152?hash=item43026dc520:g:jDAAAeSwvXVrJBo5",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WWE%20Road%20to%20WrestleMania%20X8%20Game%20Boy%20Advance%20GBA%20Cartridge%20THQ&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jDAAAeSwvXVrJBo5/s-l225.jpg",
+   "listed": "2026-12-17T17:21:58.000Z",
+   "sell_costs": 42.59,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 6.79,
+   "platform": "gameboy",
+   "time": "2026-12-17T17:27:04+00:00"
+  },
+  {
    "id": "v1|840229001372|0",
    "title": "Nintendo Switch Lite Blue Handheld System Console, Nintendo Switch, USB-C",
    "label": "🔥 Nintendo Switch Lite",
@@ -8386,35 +8413,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-28T21:01:08+00:00"
-  },
-  {
-   "id": "v1|237214211602|0",
-   "title": "Xbox 360 Games Bundle Joblot x52 Call of Duty GTA Halo Assassin's Creed Bioshock",
-   "label": "📦 52-game bundle at £1.44/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 75.0,
-   "value": 208,
-   "profit": 49.98,
-   "roi": 0.666,
-   "margin": 0.24,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 14877,
-   "flags": [
-    "⚠️ Bundle value is a guess (52 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237214211602?hash=item373b119e12:g:zswAAeSwhUJrCz3r",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20360%20Games%20Bundle%20Joblot%20x52%20Call%20of%20Duty%20GTA%20Halo%20Assassin%20s%20Creed%20Bioshock&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zswAAeSwhUJrCz3r/s-l225.jpg",
-   "listed": "2026-11-28T20:49:03.000Z",
-   "sell_costs": 83.02,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 63.75,
-   "platform": "xbox",
-   "time": "2026-11-28T20:59:50+00:00"
   }
  ],
- "updated": "2026-12-17T17:15:05+00:00",
- "pushed": "2026-12-17T17:15:05+00:00"
+ "updated": "2026-12-17T17:27:04+00:00",
+ "pushed": "2026-12-17T17:27:04+00:00"
 }
