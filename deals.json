@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|287803723410|0",
+   "title": "Nintendo Wii Console White RVL-001(EUR/PAL) TESTED WORKING PLAYS GAMECUBE DISCS",
+   "label": "🔥 GameCube console",
+   "verdict": "🟢 BUY",
+   "cost": 23.37,
+   "value": 54.33,
+   "profit": 15.21,
+   "roi": 0.651,
+   "margin": 0.28,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 372,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £54"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287803723410?hash=item4302704e92:g:duQAAeSwyqFrJEP5",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20Console%20White%20RVL%20001%20EUR%20PAL%20%20TESTED%20WORKING%20PLAYS%20GAMECUBE%20DISCS&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/duQAAeSwyqFrJEP5/s-l225.jpg",
+   "listed": "2026-12-17T20:22:09.000Z",
+   "sell_costs": 15.75,
+   "market_p25": 54.33,
+   "market_n": 13,
+   "offer_price": 16.99,
+   "platform": "gamecube",
+   "time": "2026-12-17T20:27:05+00:00"
+  },
+  {
    "id": "v1|287803719869|0",
    "title": "Nintendo Wii Console White RVL-001(EUR) Tested Working Plays GameCube",
    "label": "🔥 GameCube console",
@@ -8389,36 +8416,8 @@
    "offer_price": null,
    "platform": "wii u",
    "time": "2026-11-29T17:33:06+00:00"
-  },
-  {
-   "id": "v1|128223707128|0",
-   "title": "Sony PlayStation 4 Slim Home Console for Sony PlayStation 4 - Black USB-A",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 41.27,
-   "value": 95.21,
-   "profit": 32.95,
-   "roi": 0.798,
-   "margin": 0.346,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 355,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £95"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128223707128?hash=item1ddaba7ff8:g:j8UAAeSwGQNrDD4T",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20for%20Sony%20PlayStation%204%20%20%20Black%20USB%20A&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/j8UAAeSwGQNrDD4T/s-l225.jpg",
-   "listed": "2026-11-29T15:05:04.000Z",
-   "sell_costs": 20.99,
-   "market_p25": 95.21,
-   "market_n": 16,
-   "offer_price": 30.65,
-   "platform": "ps4",
-   "time": "2026-11-29T15:09:06+00:00"
   }
  ],
- "updated": "2026-12-17T20:23:08+00:00",
- "pushed": "2026-12-17T20:23:08+00:00"
+ "updated": "2026-12-17T20:27:05+00:00",
+ "pushed": "2026-12-17T20:27:05+00:00"
 }
