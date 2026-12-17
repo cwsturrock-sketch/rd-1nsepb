@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|198875373152|0",
+   "title": "Nintendo Switch Handheld Console with Neon Blue/Red Joy-Con, Black",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 56.08,
+   "value": 130,
+   "profit": 48.48,
+   "roi": 0.864,
+   "margin": 0.373,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 129,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £142"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198875373152?hash=item2e4de55e60:g:k-MAAeSw2~FrJCaQ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20Console%20with%20Neon%20Blue%20Red%20Joy%20Con%20%20Black&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/k-MAAeSw2~FrJCaQ/s-l225.jpg",
+   "listed": "2026-12-17T18:15:29.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 141.94,
+   "market_n": 20,
+   "offer_price": 44.8,
+   "platform": "switch",
+   "time": "2026-12-17T18:19:05+00:00"
+  },
+  {
    "id": "v1|287803557152|0",
    "title": "WWE Road to WrestleMania X8 Game Boy Advance GBA Cartridge THQ",
    "label": "📦 8-game bundle at £1.00/game",
@@ -8386,35 +8415,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-11-28T21:45:06+00:00"
-  },
-  {
-   "id": "v1|128222453829|0",
-   "title": "Sony PlayStation 4 PS4 Console 500GB Black CUH-1003A PAL 2013 1080p Wi-Fi",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 43.47,
-   "value": 89.0,
-   "profit": 25.34,
-   "roi": 0.583,
-   "margin": 0.285,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 397,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128222453829?hash=item1ddaa76045:g:AboAAeSwHShrCz3E",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20CUH%201003A%20PAL%202013%201080p%20Wi%20Fi&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/AboAAeSwHShrCz3E/s-l225.jpg",
-   "listed": "2026-11-28T20:56:28.000Z",
-   "sell_costs": 20.19,
-   "market_p25": 89.0,
-   "market_n": 19,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-28T21:01:08+00:00"
   }
  ],
- "updated": "2026-12-17T18:17:04+00:00",
- "pushed": "2026-12-17T18:17:04+00:00"
+ "updated": "2026-12-17T18:19:05+00:00",
+ "pushed": "2026-12-17T18:19:05+00:00"
 }
