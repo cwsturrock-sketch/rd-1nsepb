@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|960327430448|0",
+   "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only -  Mint Condition ✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 59.0,
+   "value": 130,
+   "profit": 45.56,
+   "roi": 0.772,
+   "margin": 0.35,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 300,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960327430448?hash=itemdf97f9b130:g:xFMAAeSwXFFrJXf2",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20Handheld%20Console%2032GB%20Tablet%20Only%20%20%20%20Mint%20Condition%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xFMAAeSwXFFrJXf2/s-l225.jpg",
+   "listed": "2026-12-18T18:17:13.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.99,
+   "market_n": 31,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-18T18:23:05+00:00"
+  },
+  {
    "id": "v1|880218302063|0",
    "title": "Nintendo Switch Tablet Only Console Black 32GB USB-C Handheld System",
    "label": "🔥 Nintendo Switch console",
@@ -8390,35 +8418,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-30T14:13:05+00:00"
-  },
-  {
-   "id": "v1|206737019370|0",
-   "title": "Nintendo Switch OLED Model HEG-001 Handheld Console - 64GB - White",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 93.89,
-   "value": 161.6,
-   "profit": 38.23,
-   "roi": 0.407,
-   "margin": 0.237,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 141,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £162"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206737019370?hash=item30227c91ea:g:giYAAeSwh1RrDXmm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20HEG%20001%20Handheld%20Console%20%20%2064GB%20%20%20White&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/giYAAeSwh1RrDXmm/s-l225.jpg",
-   "listed": "2026-11-30T13:38:54.000Z",
-   "sell_costs": 29.48,
-   "market_p25": 161.6,
-   "market_n": 17,
-   "offer_price": 76.5,
-   "platform": "switch",
-   "time": "2026-11-30T13:43:06+00:00"
   }
  ],
- "updated": "2026-12-18T18:15:04+00:00",
- "pushed": "2026-12-18T18:15:04+00:00"
+ "updated": "2026-12-18T18:23:05+00:00",
+ "pushed": "2026-12-18T18:23:05+00:00"
 }
