@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|327514928968|0",
+   "title": "Nintendo Switch HAC-001 Console Grey Joy-Con 32GB 720p. TMR Upgrade.",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 73.49,
+   "value": 130,
+   "profit": 31.07,
+   "roi": 0.423,
+   "margin": 0.239,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 312,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327514928968?hash=item4c41693748:g:weEAAeSwKplrJYvM",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Grey%20Joy%20Con%2032GB%20720p%20%20TMR%20Upgrade%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/weEAAeSwKplrJYvM/s-l225.jpg",
+   "listed": "2026-12-18T19:47:10.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.99,
+   "market_n": 31,
+   "offer_price": 62.47,
+   "platform": "switch",
+   "time": "2026-12-18T19:53:06+00:00"
+  },
+  {
    "id": "v1|287805491811|0",
    "title": "Nintendo Switch V1 (BANNED) Black Console w/ Joy-Con 32GB",
    "label": "🔥 Nintendo Switch console",
@@ -8393,36 +8420,8 @@
    "offer_price": 5.08,
    "platform": "ds",
    "time": "2026-11-30T15:01:05+00:00"
-  },
-  {
-   "id": "v1|860190535690|0",
-   "title": "Sony PlayStation Vita PS Vita PCH-1103 Handheld Console Black Headphone Jack",
-   "label": "🔥 PS Vita console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.64,
-   "value": 110,
-   "profit": 31.48,
-   "roi": 0.566,
-   "margin": 0.286,
-   "condition": "For parts or not working",
-   "seller_pct": 99.9,
-   "seller_score": 1418,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £120"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860190535690?hash=itemc84759f00a:g:zJAAAeSwcKdrDYlZ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20PS%20Vita%20PCH%201103%20Handheld%20Console%20Black%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zJAAAeSwcKdrDYlZ/s-l225.jpg",
-   "listed": "2026-11-30T14:35:14.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 119.78999999999999,
-   "market_n": 16,
-   "offer_price": 44.8,
-   "platform": "vita",
-   "time": "2026-11-30T14:41:06+00:00"
   }
  ],
- "updated": "2026-12-18T19:45:05+00:00",
- "pushed": "2026-12-18T19:45:05+00:00"
+ "updated": "2026-12-18T19:53:06+00:00",
+ "pushed": "2026-12-18T19:53:06+00:00"
 }
