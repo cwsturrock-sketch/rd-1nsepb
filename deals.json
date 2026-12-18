@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|267875977277|0",
+   "title": "Nintendo Pokemon Red Version Nintendo Game Boy EUR Game Cartridge MPN DMG-APAU",
+   "label": "🔥 Pokemon Red / Blue / Yellow",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.44,
+   "value": 40,
+   "profit": 9.14,
+   "roi": 0.426,
+   "margin": 0.228,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 178,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267875977277?hash=item3e5ea7083d:g:OdoAAeSwQuZrJVU6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pokemon%20Red%20Version%20Nintendo%20Game%20Boy%20EUR%20Game%20Cartridge%20MPN%20DMG%20APAU&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OdoAAeSwQuZrJVU6/s-l225.jpg",
+   "listed": "2026-12-18T15:49:09.000Z",
+   "sell_costs": 9.42,
+   "market_p25": null,
+   "market_n": 4,
+   "offer_price": 16.91,
+   "platform": "gameboy",
+   "time": "2026-12-18T15:53:07+00:00"
+  },
+  {
    "id": "v1|407441552227|0",
    "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100232935",
    "label": "🔥 Nintendo Switch console",
@@ -8389,36 +8418,8 @@
    "offer_price": null,
    "platform": "ds",
    "time": "2026-11-30T10:10:05+00:00"
-  },
-  {
-   "id": "v1|137973991363|0",
-   "title": "Xbox one fifa 17 game bundle-gone through disc cleaner -untested",
-   "label": "📦 17-game bundle at £0.25/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 4.2,
-   "value": 68,
-   "profit": 16.2,
-   "roi": 3.856,
-   "margin": 0.238,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 188,
-   "flags": [
-    "⚠️ Bundle value is a guess (17 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/137973991363?hash=item201fe407c3:g:PqoAAeSwhnZrDKJG",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Xbox%20one%20fifa%2017%20game%20bundle%20gone%20through%20disc%20cleaner%20%20untested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/PqoAAeSwhnZrDKJG/s-l225.jpg",
-   "listed": "2026-11-29T22:09:19.000Z",
-   "sell_costs": 47.6,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 1.27,
-   "platform": "xbox",
-   "time": "2026-11-29T22:13:04+00:00"
   }
  ],
- "updated": "2026-12-18T15:49:05+00:00",
- "pushed": "2026-12-18T15:49:05+00:00"
+ "updated": "2026-12-18T15:53:07+00:00",
+ "pushed": "2026-12-18T15:53:07+00:00"
 }
