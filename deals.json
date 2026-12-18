@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860245112289|617405577281",
+   "title": "NDS 3DS 2DS DS Game Card HeartGold SoulSilver Platinum Game UK",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.85,
+   "value": 75.58,
+   "profit": 41.76,
+   "roi": 2.104,
+   "margin": 0.552,
+   "condition": "New",
+   "seller_pct": 99.3,
+   "seller_score": 143,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £76"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860245112289?hash=itemc84a9ab5e1:g:P9kAAeSw7tJrJX8U",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NDS%203DS%202DS%20DS%20Game%20Card%20HeartGold%20SoulSilver%20Platinum%20Game%20UK&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/P9kAAeSw7tJrJX8U/s-l225.jpg",
+   "listed": "2026-12-18T19:10:52.000Z",
+   "sell_costs": 13.97,
+   "market_p25": 75.58,
+   "market_n": 15,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-12-18T19:15:06+00:00"
+  },
+  {
    "id": "v1|960327430448|0",
    "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only -  Mint Condition ✅",
    "label": "🔥 Nintendo Switch console",
@@ -8391,35 +8420,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-30T14:13:05+00:00"
-  },
-  {
-   "id": "v1|257879071286|0",
-   "title": "Pokémon Go Team Rocket Battles x100/Team Rocket Grunts/SEE DESCRIPTION",
-   "label": "📦 100-game bundle at £0.08/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 8.22,
-   "value": 400,
-   "profit": 260.18,
-   "roi": 31.652,
-   "margin": 0.65,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257879071286?hash=item3c0aca5a36:g:lc4AAeSwuY5rDYLK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Team%20Rocket%20Battles%20x100%20Team%20Rocket%20Grunts%20SEE%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/lc4AAeSwuY5rDYLK/s-l225.jpg",
-   "listed": "2026-11-30T14:06:43.000Z",
-   "sell_costs": 131.6,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-30T14:13:05+00:00"
   }
  ],
- "updated": "2026-12-18T18:55:04+00:00",
- "pushed": "2026-12-18T18:55:04+00:00"
+ "updated": "2026-12-18T19:15:06+00:00",
+ "pushed": "2026-12-18T19:15:06+00:00"
 }
