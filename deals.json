@@ -1,6 +1,38 @@
 {
  "deals": [
   {
+   "id": "v1|307340049564|607156904860",
+   "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
+   "label": "Pokemon Ruby / Sapphire",
+   "verdict": "🟡 CONSIDER",
+   "cost": 10.4,
+   "value": 40,
+   "profit": 20.18,
+   "roi": 1.94,
+   "margin": 0.504,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 842,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £43"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307340049564?_skw=Pokemon+Ruby+++Sapphire&var=607156904860&hash=item478ee4fc9c:g:afgAAeSwk-9rI9zu",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=pokemon%20gameboy%20advance%20Emerald%20Firered%20Sapphire%20Leaf%20green%20Ruby%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/afgAAeSwk-9rI9zu/s-l225.jpg",
+   "listed": "2026-12-17T13:04:08.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 42.71,
+   "market_n": 9,
+   "offer_price": null,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-19T09:57:44+00:00"
+  },
+  {
    "id": "v1|960327697735|0",
    "title": "Sony PSP Handheld System Console Black, Sony PSP (Stick Drift)",
    "label": "🔥 PSP console",
@@ -8390,36 +8422,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-30T15:57:06+00:00"
-  },
-  {
-   "id": "v1|128225505960|0",
-   "title": "Nintendo Switch Console Only - Model HAC-001 working",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 54.6,
-   "value": 98.0,
-   "profit": 22.06,
-   "roi": 0.404,
-   "margin": 0.225,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3814,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £98"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128225505960?hash=item1ddad5f2a8:g:boMAAeSwynBrAgA3",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/boMAAeSwynBrAgA3/s-l225.jpg",
-   "listed": "2026-11-30T15:51:40.000Z",
-   "sell_costs": 21.34,
-   "market_p25": 98.0,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-30T15:55:08+00:00"
   }
  ],
- "updated": "2026-12-18T23:39:04+00:00",
- "pushed": "2026-12-18T23:39:04+00:00"
+ "updated": "2026-12-19T09:57:44+00:00",
+ "pushed": "2026-12-19T09:57:44+00:00"
 }
