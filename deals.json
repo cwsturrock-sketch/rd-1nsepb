@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377750165476|0",
+   "title": "Nintendo Switch Console  With Joycons (NOT CHARGING)",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 59.89,
+   "value": 130,
+   "profit": 44.67,
+   "roi": 0.746,
+   "margin": 0.344,
+   "condition": "For parts or not working",
+   "seller_pct": 98.7,
+   "seller_score": 4213,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £153"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377750165476?hash=item57f3aa17e4:g:eRgAAeSwe9drJ~tQ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20%20With%20Joycons%20%20NOT%20CHARGING%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/eRgAAeSwe9drJ~tQ/s-l225.jpg",
+   "listed": "2026-12-20T16:01:09.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 153.06,
+   "market_n": 22,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-20T16:23:55+00:00"
+  },
+  {
    "id": "v1|307340049564|607156904860",
    "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
    "label": "Pokemon Ruby / Sapphire",
@@ -8394,36 +8421,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-11-30T17:19:06+00:00"
-  },
-  {
-   "id": "v1|128225507340|0",
-   "title": "Nintendo Switch Console Only - Model HAC-001 slight easy fix ",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 47.32,
-   "value": 98.0,
-   "profit": 29.34,
-   "roi": 0.62,
-   "margin": 0.299,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3814,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £98"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128225507340?hash=item1ddad5f80c:g:b5UAAeSwHrRrAf8s",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Only%20%20%20Model%20HAC%20001%20slight%20easy%20fix%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/b5UAAeSwHrRrAf8s/s-l225.jpg",
-   "listed": "2026-11-30T15:52:16.000Z",
-   "sell_costs": 21.34,
-   "market_p25": 98.0,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-30T15:57:06+00:00"
   }
  ],
- "updated": "2026-12-19T10:09:04+00:00",
- "pushed": "2026-12-19T10:09:04+00:00"
+ "updated": "2026-12-20T16:23:55+00:00",
+ "pushed": "2026-12-20T16:23:55+00:00"
 }
