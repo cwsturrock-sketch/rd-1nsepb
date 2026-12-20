@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|407446521287|0",
+   "title": "Neon Nintendo Switch Console W/Dock, All Accs + 256GB SD Card - Working",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 77.21,
+   "value": 130,
+   "profit": 27.35,
+   "roi": 0.354,
+   "margin": 0.21,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 1351,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £153"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407446521287?hash=item5eddb485c7:g:jXEAAeSw23trKEM-",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Neon%20Nintendo%20Switch%20Console%20W%20Dock%20%20All%20Accs%20%20%20256GB%20SD%20Card%20%20%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jXEAAeSw23trKEM-/s-l225.jpg",
+   "listed": "2026-12-20T21:13:37.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 153.06,
+   "market_n": 22,
+   "offer_price": 62.48,
+   "platform": "switch",
+   "time": "2026-12-20T21:17:05+00:00"
+  },
+  {
    "id": "v1|900185046788|0",
    "title": "Cascade Cassette 50 - 50 Games on One Cassette - Sinclair ZX Spectrum 48k 128k",
    "label": "📦 50-game bundle at £0.37/game",
@@ -8390,36 +8417,8 @@
    "offer_price": null,
    "platform": "3ds",
    "time": "2026-11-30T17:39:06+00:00"
-  },
-  {
-   "id": "v1|920202198988|0",
-   "title": "Sony PlayStation 4 500GB Home Console - Jet Black",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.99,
-   "value": 82.03999999999999,
-   "profit": 22.75,
-   "roi": 0.569,
-   "margin": 0.277,
-   "condition": "For parts or not working",
-   "seller_pct": 99.5,
-   "seller_score": 13389,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £82"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920202198988?hash=itemd640533fcc:g:dmkAAeSwyhhrDbF4",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20500GB%20Home%20Console%20%20%20Jet%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/dmkAAeSwyhhrDbF4/s-l225.jpg",
-   "listed": "2026-11-30T17:25:25.000Z",
-   "sell_costs": 19.3,
-   "market_p25": 82.03999999999999,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-11-30T17:29:05+00:00"
   }
  ],
- "updated": "2026-12-20T21:13:05+00:00",
- "pushed": "2026-12-20T21:13:05+00:00"
+ "updated": "2026-12-20T21:17:05+00:00",
+ "pushed": "2026-12-20T21:17:05+00:00"
 }
