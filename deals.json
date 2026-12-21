@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|407448714177|0",
+   "title": "Nintendo Switch Console Handheld System with Neon Red/Neon Blue Joy-Con",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 50.36,
+   "value": 130,
+   "profit": 54.2,
+   "roi": 1.076,
+   "margin": 0.417,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £131"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407448714177?hash=item5eddd5fbc1:g:xhcAAeSwhp5rKZvj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Handheld%20System%20with%20Neon%20Red%20Neon%20Blue%20Joy%20Con&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xhcAAeSwhp5rKZvj/s-l225.jpg",
+   "listed": "2026-12-21T21:42:10.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 130.65,
+   "market_n": 21,
+   "offer_price": 39.93,
+   "platform": "switch",
+   "time": "2026-12-21T21:47:06+00:00"
+  },
+  {
    "id": "v1|168940820954|0",
    "title": "99 x EMPTY PS2 Cases JobLot-LOTR GTA Sonic DragonBallZ Starwars Simpsons Jak3 20",
    "label": "📦 99-game bundle at £0.81/game",
@@ -8394,35 +8423,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T12:55:04+00:00"
-  },
-  {
-   "id": "v1|206737726500|0",
-   "title": "The Spectrum ZX Retro Games Console 48 Games HDMI - CRASH Magazine New Boxed",
-   "label": "📦 48-game bundle at £1.31/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 63.1,
-   "value": 192,
-   "profit": 49.92,
-   "roi": 0.791,
-   "margin": 0.26,
-   "condition": "Used",
-   "seller_pct": 99.8,
-   "seller_score": 1720,
-   "flags": [
-    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206737726500?hash=item3022875c24:g:YGcAAeSwQrlrDeYA",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20ZX%20Retro%20Games%20Console%2048%20Games%20HDMI%20%20%20CRASH%20Magazine%20New%20Boxed&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YGcAAeSwQrlrDeYA/s-l225.jpg",
-   "listed": "2026-11-30T21:10:38.000Z",
-   "sell_costs": 78.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-30T21:15:05+00:00"
   }
  ],
- "updated": "2026-12-21T21:39:04+00:00",
- "pushed": "2026-12-21T21:39:04+00:00"
+ "updated": "2026-12-21T21:47:06+00:00",
+ "pushed": "2026-12-21T21:47:06+00:00"
 }
