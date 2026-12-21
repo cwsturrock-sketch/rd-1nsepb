@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168940820954|0",
+   "title": "99 x EMPTY PS2 Cases JobLot-LOTR GTA Sonic DragonBallZ Starwars Simpsons Jak3 20",
+   "label": "📦 99-game bundle at £0.81/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 80.0,
+   "value": 297,
+   "profit": 99.08,
+   "roi": 1.239,
+   "margin": 0.334,
+   "condition": "Good",
+   "seller_pct": 99.6,
+   "seller_score": 51363,
+   "flags": [
+    "⚠️ Bundle value is a guess (99 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168940820954?hash=item2755a859da:g:3ucAAeSw3TRrKRjJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=99%20x%20EMPTY%20PS2%20Cases%20JobLot%20LOTR%20GTA%20Sonic%20DragonBallZ%20Starwars%20Simpsons%20Jak3%2020&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/3ucAAeSw3TRrKRjJ/s-l225.jpg",
+   "listed": "2026-12-21T18:28:00.000Z",
+   "sell_costs": 117.92,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "ps2",
+   "time": "2026-12-21T18:29:05+00:00"
+  },
+  {
    "id": "v1|366897176258|0",
    "title": "Nacon RoboCop: Rogue City Xbox Series X 18",
    "label": "📦 18-game bundle at £0.54/game",
@@ -8394,36 +8421,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-30T21:15:05+00:00"
-  },
-  {
-   "id": "v1|168896646803|0",
-   "title": "Block Party! 20 Games Nintendo Wii",
-   "label": "📦 20-game bundle at £0.24/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 4.71,
-   "value": 80,
-   "profit": 24.65,
-   "roi": 5.234,
-   "margin": 0.308,
-   "condition": "Very Good",
-   "seller_pct": 0.0,
-   "seller_score": 0,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 0 reviews)",
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168896646803?hash=item2753064e93:g:504AAeSwvkprDeUU",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Block%20Party%20%2020%20Games%20Nintendo%20Wii&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/504AAeSwvkprDeUU/s-l225.jpg",
-   "listed": "2026-11-30T21:07:14.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 1.69,
-   "platform": "wii",
-   "time": "2026-11-30T21:11:05+00:00"
   }
  ],
- "updated": "2026-12-21T18:23:04+00:00",
- "pushed": "2026-12-21T18:23:04+00:00"
+ "updated": "2026-12-21T18:29:05+00:00",
+ "pushed": "2026-12-21T18:29:05+00:00"
 }
