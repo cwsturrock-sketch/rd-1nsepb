@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|920279629157|0",
+   "title": "Golden Sun For Game boy Advance GB-GBA-NDS Fast Shipping 2002",
+   "label": "🔥 Golden Sun",
+   "verdict": "🟡 CONSIDER",
+   "cost": 7.83,
+   "value": 25,
+   "profit": 9.67,
+   "roi": 1.235,
+   "margin": 0.387,
+   "condition": "Brand New",
+   "seller_pct": 96.4,
+   "seller_score": 155,
+   "flags": [
+    "⚠️ Seller trust low (96.4% · 155 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "ℹ️ Market check: cheapest quarter of 32 current UK listings start at £30"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920279629157?hash=itemd644f0bd65:g:T1EAAeSwblVrKVqm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Golden%20Sun%20For%20Game%20boy%20Advance%20GB%20GBA%20NDS%20Fast%20Shipping%202002&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/T1EAAeSwblVrKVqm/s-l225.jpg",
+   "listed": "2026-12-21T16:58:46.000Z",
+   "sell_costs": 7.5,
+   "market_p25": 29.630000000000003,
+   "market_n": 32,
+   "offer_price": null,
+   "platform": "ds",
+   "time": "2026-12-21T17:03:06+00:00"
+  },
+  {
    "id": "v1|307346468569|0",
    "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon Platinum",
@@ -8394,36 +8424,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-11-30T20:47:05+00:00"
-  },
-  {
-   "id": "v1|237218035779|0",
-   "title": "Nintendo Switch OLED console Tablet Only HEG001  789045",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 88.65,
-   "value": 161.6,
-   "profit": 43.47,
-   "roi": 0.49,
-   "margin": 0.269,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 6982,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £162"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237218035779?hash=item373b4bf843:g:g7MAAeSwtvJrDc2o",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20console%20Tablet%20Only%20HEG001%20%20789045&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/g7MAAeSwtvJrDc2o/s-l225.jpg",
-   "listed": "2026-11-30T19:26:41.000Z",
-   "sell_costs": 29.48,
-   "market_p25": 161.6,
-   "market_n": 21,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-11-30T19:31:07+00:00"
   }
  ],
- "updated": "2026-12-21T17:01:05+00:00",
- "pushed": "2026-12-21T17:01:05+00:00"
+ "updated": "2026-12-21T17:03:06+00:00",
+ "pushed": "2026-12-21T17:03:06+00:00"
 }
