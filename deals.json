@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|198883673795|0",
+   "title": "Top 100 Games A1200 - Commodore Amiga CD32 / CDTV PAL -US Dreams Shareware RARE",
+   "label": "📦 100-game bundle at £0.33/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 32.93,
+   "value": 400,
+   "profit": 235.47,
+   "roi": 7.151,
+   "margin": 0.589,
+   "condition": "Very Good",
+   "seller_pct": 99.6,
+   "seller_score": 7486,
+   "flags": [
+    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198883673795?hash=item2e4e6406c3:g:tysAAeSwIVdrKWBm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Top%20100%20Games%20A1200%20%20%20Commodore%20Amiga%20CD32%20%20%20CDTV%20PAL%20%20US%20Dreams%20Shareware%20RARE&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/tysAAeSwIVdrKWBm/s-l225.jpg",
+   "listed": "2026-12-21T17:23:46.000Z",
+   "sell_costs": 131.6,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-21T17:27:04+00:00"
+  },
+  {
    "id": "v1|920279629157|0",
    "title": "Golden Sun For Game boy Advance GB-GBA-NDS Fast Shipping 2002",
    "label": "🔥 Golden Sun",
@@ -8396,36 +8423,8 @@
    "offer_price": 28.0,
    "platform": "switch",
    "time": "2026-11-30T20:57:05+00:00"
-  },
-  {
-   "id": "v1|366850212803|0",
-   "title": "R36S 128GB Handheld System  3.5in IPS 640x480 game pad 40,093 games listed",
-   "label": "📦 93-game bundle at £0.30/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 27.94,
-   "value": 372,
-   "profit": 219.54,
-   "roi": 7.858,
-   "margin": 0.59,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 15,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 15 reviews)",
-    "⚠️ Bundle value is a guess (93 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/366850212803?hash=item5569fa03c3:g:P-kAAeSweZ9rDd4c",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=R36S%20128GB%20Handheld%20System%20%203%205in%20IPS%20640x480%20game%20pad%2040%20093%20games%20listed&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/P-kAAeSweZ9rDd4c/s-l225.jpg",
-   "listed": "2026-11-30T20:43:23.000Z",
-   "sell_costs": 124.52,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-11-30T20:47:05+00:00"
   }
  ],
- "updated": "2026-12-21T17:15:05+00:00",
- "pushed": "2026-12-21T17:15:05+00:00"
+ "updated": "2026-12-21T17:27:04+00:00",
+ "pushed": "2026-12-21T17:27:04+00:00"
 }
