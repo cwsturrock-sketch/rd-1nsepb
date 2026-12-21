@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860250571319|0",
+   "title": "The Legend of Zelda: The Minish Cap PAL EUR",
+   "label": "Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 26.3,
+   "value": 50,
+   "profit": 13.0,
+   "roi": 0.494,
+   "margin": 0.26,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 22,
+   "flags": [
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £53"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860250571319?_skw=Zelda+Minish+Cap&hash=itemc84aee0237:g:DxIAAeSwvgZrKFFU",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20PAL%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DxIAAeSwvgZrKFFU/s-l225.jpg",
+   "listed": "2026-12-20T22:08:02.000Z",
+   "sell_costs": 10.7,
+   "market_p25": 52.72,
+   "market_n": 18,
+   "offer_price": 20.04,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-21T10:23:46+00:00"
+  },
+  {
    "id": "v1|407446521287|0",
    "title": "Neon Nintendo Switch Console W/Dock, All Accs + 256GB SD Card - Working",
    "label": "🔥 Nintendo Switch console",
@@ -8387,38 +8416,8 @@
    "offer_price": 50.99,
    "platform": "megadrive",
    "time": "2026-11-30T18:37:05+00:00"
-  },
-  {
-   "id": "v1|800985976818|657756839744",
-   "title": "NDS 3DS 2DS DS Game Card HeartGold SoulSilver Platinum Game UK",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.4,
-   "value": 76.2,
-   "profit": 42.75,
-   "roi": 2.203,
-   "margin": 0.561,
-   "condition": "New",
-   "seller_pct": 76.9,
-   "seller_score": 7,
-   "flags": [
-    "⚠️ Seller trust low (76.9% · 7 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £76"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800985976818?hash=itemba7e7c0ff2:g:DvcAAeSwUfdrDa8J",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NDS%203DS%202DS%20DS%20Game%20Card%20HeartGold%20SoulSilver%20Platinum%20Game%20UK&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/DvcAAeSwUfdrDa8J/s-l225.jpg",
-   "listed": "2026-11-30T17:34:55.000Z",
-   "sell_costs": 14.05,
-   "market_p25": 76.2,
-   "market_n": 22,
-   "offer_price": null,
-   "platform": "3ds",
-   "time": "2026-11-30T17:39:06+00:00"
   }
  ],
- "updated": "2026-12-20T22:01:04+00:00",
- "pushed": "2026-12-20T22:01:04+00:00"
+ "updated": "2026-12-21T10:23:46+00:00",
+ "pushed": "2026-12-21T10:23:46+00:00"
 }
