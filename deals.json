@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|307346468569|0",
+   "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon Platinum",
+   "verdict": "🟡 CONSIDER",
+   "cost": 18.99,
+   "value": 38.5,
+   "profit": 10.28,
+   "roi": 0.541,
+   "margin": 0.267,
+   "condition": "Very Good",
+   "seller_pct": 99.4,
+   "seller_score": 168,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £44"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307346468569?hash=item478f46eed9:g:nY8AAeSweipq~19F",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Platinum%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/nY8AAeSweipq~19F/s-l225.jpg",
+   "listed": "2026-12-21T15:41:52.000Z",
+   "sell_costs": 9.23,
+   "market_p25": 44.24,
+   "market_n": 15,
+   "offer_price": 16.14,
+   "platform": "ds",
+   "time": "2026-12-21T15:47:06+00:00"
+  },
+  {
    "id": "v1|307346047084|0",
    "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon Platinum",
@@ -8392,35 +8422,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-11-30T19:31:07+00:00"
-  },
-  {
-   "id": "v1|147705604150|0",
-   "title": "The Spectrum Retro ZX 2024 Game Console 48 Games",
-   "label": "📦 48-game bundle at £1.38/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 66.47,
-   "value": 192,
-   "profit": 46.55,
-   "roi": 0.7,
-   "margin": 0.242,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 271,
-   "flags": [
-    "⚠️ Bundle value is a guess (48 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147705604150?hash=item2263f0a836:g:gscAAeSwtvJrDct-",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Spectrum%20Retro%20ZX%202024%20Game%20Console%2048%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/gscAAeSwtvJrDct-/s-l225.jpg",
-   "listed": "2026-11-30T19:18:02.000Z",
-   "sell_costs": 78.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 53.63,
-   "platform": "default",
-   "time": "2026-11-30T19:23:05+00:00"
   }
  ],
- "updated": "2026-12-21T15:45:05+00:00",
- "pushed": "2026-12-21T15:45:05+00:00"
+ "updated": "2026-12-21T15:47:06+00:00",
+ "pushed": "2026-12-21T15:47:06+00:00"
 }
