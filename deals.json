@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|920283401465|0",
+   "title": "23 x PC Games Job Lot Star Wars, Sims, Prince of Persia, Beyond, Riddick etc",
+   "label": "📦 23-game bundle at £1.12/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 25.65,
+   "value": 92,
+   "profit": 12.67,
+   "roi": 0.494,
+   "margin": 0.138,
+   "condition": "Good",
+   "seller_pct": 99.7,
+   "seller_score": 290,
+   "flags": [
+    "⚠️ Bundle value is a guess (23 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920283401465?hash=itemd6452a4cf9:g:glUAAeSwwnlqXOPm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=23%20x%20PC%20Games%20Job%20Lot%20Star%20Wars%20%20Sims%20%20Prince%20of%20Persia%20%20Beyond%20%20Riddick%20etc&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/glUAAeSwwnlqXOPm/s-l225.jpg",
+   "listed": "2026-12-22T19:18:40.000Z",
+   "sell_costs": 53.68,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 21.8,
+   "platform": "default",
+   "time": "2026-12-22T19:23:05+00:00"
+  },
+  {
    "id": "v1|801072659377|0",
    "title": "AtGames Sega Mega Drive Flashback FB3680 85 Games 720p HDMI Wireless",
    "label": "📦 85-game bundle at £0.65/game",
@@ -8393,36 +8420,8 @@
    "offer_price": 34.0,
    "platform": "switch",
    "time": "2026-12-01T19:09:07+00:00"
-  },
-  {
-   "id": "v1|168898556574|0",
-   "title": "Nintendo Switch V1 Console Tablet only HAC-001 - XAJ4",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.94,
-   "value": 103.39,
-   "profit": 28.42,
-   "roi": 0.537,
-   "margin": 0.275,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 1,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 1 reviews)",
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £103"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168898556574?hash=item275323729e:g:1eEAAeSwmxprDw3A",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20Tablet%20only%20HAC%20001%20%20%20XAJ4&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1eEAAeSwmxprDw3A/s-l225.jpg",
-   "listed": "2026-12-01T18:12:31.000Z",
-   "sell_costs": 22.03,
-   "market_p25": 103.39,
-   "market_n": 21,
-   "offer_price": 42.5,
-   "platform": "switch",
-   "time": "2026-12-01T18:17:07+00:00"
   }
  ],
- "updated": "2026-12-22T19:17:05+00:00",
- "pushed": "2026-12-22T19:17:05+00:00"
+ "updated": "2026-12-22T19:23:05+00:00",
+ "pushed": "2026-12-22T19:23:05+00:00"
 }
