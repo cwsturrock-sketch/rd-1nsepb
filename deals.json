@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820513959033|0",
+   "title": "Nintendo Switch Console 256GB",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 53.37,
+   "value": 130,
+   "profit": 51.19,
+   "roi": 0.959,
+   "margin": 0.394,
+   "condition": "Used",
+   "seller_pct": 95.0,
+   "seller_score": 134,
+   "flags": [
+    "⚠️ Seller trust low (95.0% · 134 reviews)",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £155"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820513959033?hash=itembf0a716c79:g:9eYAAeSwpUBrKuVA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20256GB&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/9eYAAeSwpUBrKuVA/s-l225.jpg",
+   "listed": "2026-12-22T21:07:23.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 154.99,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-22T21:11:06+00:00"
+  },
+  {
    "id": "v1|920283401465|0",
    "title": "23 x PC Games Job Lot Star Wars, Sims, Prince of Persia, Beyond, Riddick etc",
    "label": "📦 23-game bundle at £1.12/game",
@@ -8392,36 +8420,8 @@
    "offer_price": 13.73,
    "platform": "3ds",
    "time": "2026-12-01T19:11:05+00:00"
-  },
-  {
-   "id": "v1|920206648539|0",
-   "title": "Yellow Nintendo Switch Lite Handheld Games Console - Good Condition ",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟢 BUY",
-   "cost": 42.94,
-   "value": 90.0,
-   "profit": 26.74,
-   "roi": 0.623,
-   "margin": 0.297,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 76,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £90"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920206648539?hash=itemd6409724db:g:07AAAeSwgiprDxnT",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Yellow%20Nintendo%20Switch%20Lite%20Handheld%20Games%20Console%20%20%20Good%20Condition%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/07AAAeSwgiprDxnT/s-l225.jpg",
-   "listed": "2026-12-01T19:05:06.000Z",
-   "sell_costs": 20.32,
-   "market_p25": 90.0,
-   "market_n": 26,
-   "offer_price": 34.0,
-   "platform": "switch",
-   "time": "2026-12-01T19:09:07+00:00"
   }
  ],
- "updated": "2026-12-22T21:07:06+00:00",
- "pushed": "2026-12-22T21:07:06+00:00"
+ "updated": "2026-12-22T21:11:06+00:00",
+ "pushed": "2026-12-22T21:11:06+00:00"
 }
