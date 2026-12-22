@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147739809315|0",
+   "title": "Sony PlayStation 3 Games x23 Joblot Bundle ",
+   "label": "📦 23-game bundle at £1.09/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 24.98,
+   "value": 92,
+   "profit": 13.34,
+   "roi": 0.534,
+   "margin": 0.145,
+   "condition": "Good",
+   "seller_pct": 99.6,
+   "seller_score": 11706,
+   "flags": [
+    "⚠️ Bundle value is a guess (23 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147739809315?hash=item2265fa9623:g:o0EAAeSwPRVrKlEz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%203%20Games%20x23%20Joblot%20Bundle%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/o0EAAeSwPRVrKlEz/s-l225.jpg",
+   "listed": "2026-12-22T10:32:35.000Z",
+   "sell_costs": 53.68,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 16.99,
+   "platform": "ps3",
+   "time": "2026-12-22T10:37:04+00:00"
+  },
+  {
    "id": "v1|960338103150|0",
    "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only - Fully Tested ✅",
    "label": "🔥 Nintendo Switch console",
@@ -8398,35 +8425,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T12:59:05+00:00"
-  },
-  {
-   "id": "v1|257880451756|0",
-   "title": "Pokémon Go Zygarde Cells X30/READ DESCRIPTION",
-   "label": "📦 30-game bundle at £0.74/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 22.08,
-   "value": 120,
-   "profit": 37.16,
-   "roi": 1.683,
-   "margin": 0.31,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257880451756?hash=item3c0adf6aac:g:OcsAAeSw~5ZrDsOe",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Zygarde%20Cells%20X30%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/OcsAAeSw~5ZrDsOe/s-l225.jpg",
-   "listed": "2026-12-01T12:55:15.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T12:59:05+00:00"
   }
  ],
- "updated": "2026-12-22T10:31:04+00:00",
- "pushed": "2026-12-22T10:31:04+00:00"
+ "updated": "2026-12-22T10:37:04+00:00",
+ "pushed": "2026-12-22T10:37:04+00:00"
 }
