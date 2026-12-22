@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|237266583676|0",
+   "title": "Nintendo Wii U Console + Gamepad - UNTESTED",
+   "label": "🔥 Wii U console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 31.91,
+   "value": 60,
+   "profit": 11.61,
+   "roi": 0.364,
+   "margin": 0.193,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 84,
+   "flags": [
+    "⚠️ Untested",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £86"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237266583676?hash=item373e30c07c:g:CmYAAeSwhO1rKmCJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%20Console%20%20%20Gamepad%20%20%20UNTESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CmYAAeSwhO1rKmCJ/s-l225.jpg",
+   "listed": "2026-12-22T11:39:41.000Z",
+   "sell_costs": 16.48,
+   "market_p25": 85.99,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "wii u",
+   "time": "2026-12-22T11:43:06+00:00"
+  },
+  {
    "id": "v1|147739809315|0",
    "title": "Sony PlayStation 3 Games x23 Joblot Bundle ",
    "label": "📦 23-game bundle at £1.09/game",
@@ -8398,35 +8426,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T13:01:04+00:00"
-  },
-  {
-   "id": "v1|257880452213|0",
-   "title": "Pokémon Go Zygarde Cells X60/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.66/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.82,
-   "value": 240,
-   "profit": 109.06,
-   "roi": 2.739,
-   "margin": 0.454,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257880452213?hash=item3c0adf6c75:g:OcsAAeSw~5ZrDsOe",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Zygarde%20Cells%20X60%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/OcsAAeSw~5ZrDsOe/s-l225.jpg",
-   "listed": "2026-12-01T12:55:36.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T12:59:05+00:00"
   }
  ],
- "updated": "2026-12-22T11:37:04+00:00",
- "pushed": "2026-12-22T11:37:04+00:00"
+ "updated": "2026-12-22T11:43:06+00:00",
+ "pushed": "2026-12-22T11:43:06+00:00"
 }
