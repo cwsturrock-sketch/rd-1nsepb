@@ -1,6 +1,62 @@
 {
  "deals": [
   {
+   "id": "v1|960338103150|0",
+   "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only - Fully Tested ✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.0,
+   "value": 119.89,
+   "profit": 46.74,
+   "roi": 0.954,
+   "margin": 0.39,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 307,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960338103150?hash=itemdf989c8b6e:g:zJEAAeSwfz1rKcPq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20Handheld%20Console%2032GB%20Tablet%20Only%20%20%20Fully%20Tested%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zJEAAeSwfz1rKcPq/s-l225.jpg",
+   "listed": "2026-12-22T00:28:44.000Z",
+   "sell_costs": 24.15,
+   "market_p25": 119.89,
+   "market_n": 26,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-22T09:47:46+00:00"
+  },
+  {
+   "id": "v1|960337940157|0",
+   "title": "Nintendo Switch OLED 64GB Console Tablet Only - Cleaned & Tested ✅",
+   "label": "🔥 Nintendo Switch OLED console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 79.99,
+   "value": 139.99,
+   "profit": 33.28,
+   "roi": 0.416,
+   "margin": 0.238,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 307,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £140"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960337940157?hash=itemdf989a0ebd:g:ykwAAeSwrsVrKbHb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%2064GB%20Console%20Tablet%20Only%20%20%20Cleaned%20%20%20Tested%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ykwAAeSwrsVrKbHb/s-l225.jpg",
+   "listed": "2026-12-21T23:11:46.000Z",
+   "sell_costs": 26.72,
+   "market_p25": 139.99,
+   "market_n": 25,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-22T09:47:46+00:00"
+  },
+  {
    "id": "v1|407448714177|0",
    "title": "Nintendo Switch Console Handheld System with Neon Red/Neon Blue Joy-Con",
    "label": "🔥 Nintendo Switch console",
@@ -8369,62 +8425,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T12:59:05+00:00"
-  },
-  {
-   "id": "v1|257880449719|0",
-   "title": "Pokémon Go Premium Raid Passes X60/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.46,
-   "value": 240,
-   "profit": 129.42,
-   "roi": 6.651,
-   "margin": 0.539,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257880449719?hash=item3c0adf62b7:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X60%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T12:52:55.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T12:57:05+00:00"
-  },
-  {
-   "id": "v1|257880446820|0",
-   "title": "Pokémon Go Premium Raid Passes X30/READ DESCRIPTION",
-   "label": "📦 30-game bundle at £0.36/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.9,
-   "value": 120,
-   "profit": 48.34,
-   "roi": 4.435,
-   "margin": 0.403,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257880446820?hash=item3c0adf5764:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X30%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T12:50:18.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T12:55:04+00:00"
   }
  ],
- "updated": "2026-12-21T22:09:04+00:00",
- "pushed": "2026-12-21T22:09:04+00:00"
+ "updated": "2026-12-22T09:47:46+00:00",
+ "pushed": "2026-12-22T09:47:46+00:00"
 }
