@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|227673255840|0",
+   "title": "Nintendo Switch V1 console bundle 🎮",
+   "label": "📦 Bundle incl. Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.48,
+   "value": 119.89,
+   "profit": 29.26,
+   "roi": 0.44,
+   "margin": 0.244,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 645,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227673255840?hash=item3502622fa0:g:vtkAAeSw4fxrKoho",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20console%20bundle%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/vtkAAeSw4fxrKoho/s-l225.jpg",
+   "listed": "2026-12-22T14:36:14.000Z",
+   "sell_costs": 24.15,
+   "market_p25": 119.89,
+   "market_n": 26,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-22T14:41:05+00:00"
+  },
+  {
    "id": "v1|237266583676|0",
    "title": "Nintendo Wii U Console + Gamepad - UNTESTED",
    "label": "🔥 Wii U console",
@@ -8399,35 +8426,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-01T15:03:05+00:00"
-  },
-  {
-   "id": "v1|257880454813|0",
-   "title": "Pokémon Go Zygarde Cells X90/READ DESCRIPTION",
-   "label": "📦 90-game bundle at £0.62/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.42,
-   "value": 360,
-   "profit": 183.1,
-   "roi": 3.304,
-   "margin": 0.509,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (90 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257880454813?hash=item3c0adf769d:g:OcsAAeSw~5ZrDsOe",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Zygarde%20Cells%20X90%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/OcsAAeSw~5ZrDsOe/s-l225.jpg",
-   "listed": "2026-12-01T12:57:53.000Z",
-   "sell_costs": 121.48,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T13:01:04+00:00"
   }
  ],
- "updated": "2026-12-22T14:35:05+00:00",
- "pushed": "2026-12-22T14:35:05+00:00"
+ "updated": "2026-12-22T14:41:05+00:00",
+ "pushed": "2026-12-22T14:41:05+00:00"
 }
