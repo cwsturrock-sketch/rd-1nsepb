@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|407453208163|677623483331",
+   "title": "NDS 3DS 2DS DS Game Card HeartGold SoulSilver Platinum Game UK",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 24.0,
+   "value": 71.0,
+   "profit": 33.61,
+   "roi": 1.4,
+   "margin": 0.473,
+   "condition": "New",
+   "seller_pct": 96.2,
+   "seller_score": 24,
+   "flags": [
+    "⚠️ Seller trust low (96.2% · 24 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £71"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407453208163?hash=item5ede1a8e63:g:aG4AAeSwSFNrLEjG",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NDS%203DS%202DS%20DS%20Game%20Card%20HeartGold%20SoulSilver%20Platinum%20Game%20UK&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aG4AAeSwSFNrLEjG/s-l225.jpg",
+   "listed": "2026-12-23T22:42:56.000Z",
+   "sell_costs": 13.39,
+   "market_p25": 71.0,
+   "market_n": 14,
+   "offer_price": null,
+   "platform": "3ds",
+   "time": "2026-12-23T22:47:06+00:00"
+  },
+  {
    "id": "v1|407453163917|677623660292",
    "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
    "label": "Pokemon Ruby / Sapphire",
@@ -8405,35 +8435,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-02T11:17:05+00:00"
-  },
-  {
-   "id": "v1|257881967496|0",
-   "title": "Pokémon Go Legendary/Mythical Raids x20/READ DESCRIPTION",
-   "label": "📦 20-game bundle at £0.49/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 9.83,
-   "value": 80,
-   "profit": 19.53,
-   "roi": 1.987,
-   "margin": 0.244,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881967496?hash=item3c0af68b88:g:-J8AAeSwNJJrDzsz",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Legendary%20Mythical%20Raids%20x20%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/-J8AAeSwNJJrDzsz/s-l225.jpg",
-   "listed": "2026-12-02T11:02:46.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-02T11:07:05+00:00"
   }
  ],
- "updated": "2026-12-23T22:41:05+00:00",
- "pushed": "2026-12-23T22:41:05+00:00"
+ "updated": "2026-12-23T22:47:06+00:00",
+ "pushed": "2026-12-23T22:47:06+00:00"
 }
