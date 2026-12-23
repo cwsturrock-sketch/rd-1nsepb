@@ -1,6 +1,38 @@
 {
  "deals": [
   {
+   "id": "v1|407453163917|677623660292",
+   "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
+   "label": "Pokemon Ruby / Sapphire",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.99,
+   "value": 40,
+   "profit": 18.59,
+   "roi": 1.55,
+   "margin": 0.465,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 50,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £43"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407453163917?_skw=Pokemon+Ruby+++Sapphire&var=677623660292&hash=item5ede19e18d:g:CecAAeSwhYVrLEC0",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=pokemon%20gameboy%20advance%20Emerald%20Firered%20Sapphire%20Leaf%20green%20Ruby%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CecAAeSwhYVrLEC0/s-l225.jpg",
+   "listed": "2026-12-23T21:48:07.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 42.71,
+   "market_n": 9,
+   "offer_price": null,
+   "platform": "gameboy",
+   "source": "sweep",
+   "time": "2026-12-23T21:57:42+00:00"
+  },
+  {
    "id": "v1|237270283799|0",
    "title": "Nintendo Mario Party Nintendo 64 (N64) PAL Game Pak Cartridge NUS-EUR-1",
    "label": "🔥 Mario Party (N64)",
@@ -8400,37 +8432,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-02T11:07:05+00:00"
-  },
-  {
-   "id": "v1|307313799031|0",
-   "title": "Sony PlayStation 4 Home Console - Black, HDMI & USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.71,
-   "value": 79.14,
-   "profit": 20.5,
-   "roi": 0.516,
-   "margin": 0.259,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 86,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £79"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307313799031?hash=item478d546f77:g:S98AAeSwckNrD-Vj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20%20%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/S98AAeSwckNrD-Vj/s-l225.jpg",
-   "listed": "2026-12-02T09:31:49.000Z",
-   "sell_costs": 18.93,
-   "market_p25": 79.14,
-   "market_n": 15,
-   "offer_price": 29.32,
-   "platform": "ps4",
-   "time": "2026-12-02T09:37:06+00:00"
   }
  ],
- "updated": "2026-12-23T21:51:05+00:00",
- "pushed": "2026-12-23T21:51:05+00:00"
+ "updated": "2026-12-23T21:57:42+00:00",
+ "pushed": "2026-12-23T21:57:42+00:00"
 }
