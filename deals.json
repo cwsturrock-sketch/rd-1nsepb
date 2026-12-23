@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|227674945835|0",
+   "title": "Nintendo Switch Console Tablet Only V1 HAC-001 (See Description)",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 42.94,
+   "value": 130,
+   "profit": 61.62,
+   "roi": 1.435,
+   "margin": 0.474,
+   "condition": "For parts or not working",
+   "seller_pct": 99.6,
+   "seller_score": 3826,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/227674945835?hash=item35027bf92b:g:JyUAAeSwmolrK-p9",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Tablet%20Only%20V1%20HAC%20001%20%20See%20Description%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/JyUAAeSwmolrK-p9/s-l225.jpg",
+   "listed": "2026-12-23T15:37:56.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.95,
+   "market_n": 16,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-23T15:43:05+00:00"
+  },
+  {
    "id": "v1|407452359348|0",
    "title": "Nintendo Fire Emblem: The Sacred Stones Game Boy Advance",
    "label": "🔥 Fire Emblem (GBA)",
@@ -8399,35 +8426,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:23:06+00:00"
-  },
-  {
-   "id": "v1|257881031255|0",
-   "title": "Pokémon Go Premium Passes X60/READ DESCRIPTION",
-   "label": "📦 60-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 19.46,
-   "value": 240,
-   "profit": 129.42,
-   "roi": 6.651,
-   "margin": 0.539,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881031255?hash=item3c0ae84257:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Passes%20X60%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T21:18:43.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T21:23:06+00:00"
   }
  ],
- "updated": "2026-12-23T15:37:04+00:00",
- "pushed": "2026-12-23T15:37:04+00:00"
+ "updated": "2026-12-23T15:43:05+00:00",
+ "pushed": "2026-12-23T15:43:05+00:00"
 }
