@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257912163853|0",
+   "title": "Nintendo Switch HAC-001 Console Grey/Black 32GB - Working See Condition",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 75.99,
+   "value": 130,
+   "profit": 28.57,
+   "roi": 0.376,
+   "margin": 0.22,
+   "condition": "Used",
+   "seller_pct": 99.4,
+   "seller_score": 23694,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257912163853?hash=item3c0cc34e0d:g:fwwAAeSwKSBq9dOY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%20Grey%20Black%2032GB%20%20%20Working%20See%20Condition&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/fwwAAeSwKSBq9dOY/s-l225.jpg",
+   "listed": "2026-12-23T11:00:00.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.95,
+   "market_n": 16,
+   "offer_price": 64.59,
+   "platform": "switch",
+   "time": "2026-12-23T11:01:06+00:00"
+  },
+  {
    "id": "v1|117579165331|0",
    "title": "WWE Road to WrestleMania X8 - Cart Only - Game Boy Advance GBA | TheGameWorld",
    "label": "📦 8-game bundle at £0.70/game",
@@ -8391,37 +8418,8 @@
    "offer_price": 35.07,
    "platform": "switch",
    "time": "2026-12-01T21:05:06+00:00"
-  },
-  {
-   "id": "v1|206739867370|0",
-   "title": "Sony PlayStation 2 PS2 Home Console, Black, USB Connectivity",
-   "label": "🔥 PS2 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 14.18,
-   "value": 40,
-   "profit": 11.9,
-   "roi": 0.839,
-   "margin": 0.297,
-   "condition": "Used",
-   "seller_pct": 99.7,
-   "seller_score": 1399,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £45"
-   ],
-   "url": "https://www.ebay.co.uk/itm/206739867370?hash=item3022a806ea:g:V6YAAeSwhCZrDyOk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%202%20PS2%20Home%20Console%20%20Black%20%20USB%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/V6YAAeSwhCZrDyOk/s-l225.jpg",
-   "listed": "2026-12-01T19:46:12.000Z",
-   "sell_costs": 13.92,
-   "market_p25": 44.95,
-   "market_n": 14,
-   "offer_price": null,
-   "platform": "ps2",
-   "time": "2026-12-01T19:51:06+00:00"
   }
  ],
- "updated": "2026-12-23T10:55:05+00:00",
- "pushed": "2026-12-23T10:55:05+00:00"
+ "updated": "2026-12-23T11:01:06+00:00",
+ "pushed": "2026-12-23T11:01:06+00:00"
 }
