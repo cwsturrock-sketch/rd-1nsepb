@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|267880308505|0",
+   "title": "Nintendo Switch 32GB Console Only - Black HAC-001",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 49.98,
+   "value": 130,
+   "profit": 54.58,
+   "roi": 1.092,
+   "margin": 0.42,
+   "condition": "For parts or not working",
+   "seller_pct": 99.6,
+   "seller_score": 19900,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267880308505?hash=item3e5ee91f19:g:MqsAAeSwrwdrK6so",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Console%20Only%20%20%20Black%20HAC%20001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/MqsAAeSwrwdrK6so/s-l225.jpg",
+   "listed": "2026-12-23T11:08:23.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.95,
+   "market_n": 16,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-23T11:13:05+00:00"
+  },
+  {
    "id": "v1|257912163853|0",
    "title": "Nintendo Switch HAC-001 Console Grey/Black 32GB - Working See Condition",
    "label": "🔥 Nintendo Switch console",
@@ -8390,36 +8418,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:19:05+00:00"
-  },
-  {
-   "id": "v1|920206956859|0",
-   "title": "Nintendo Switch Lite Grey Handheld System 32GB 720p HD USB-C Region Free",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 44.64,
-   "value": 90.0,
-   "profit": 25.04,
-   "roi": 0.561,
-   "margin": 0.278,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 16,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 16 reviews)",
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £90"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920206956859?hash=itemd6409bd93b:g:JEcAAeSwjCprDzWX",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20System%2032GB%20720p%20HD%20USB%20C%20Region%20Free&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/JEcAAeSwjCprDzWX/s-l225.jpg",
-   "listed": "2026-12-01T21:01:43.000Z",
-   "sell_costs": 20.32,
-   "market_p25": 90.0,
-   "market_n": 26,
-   "offer_price": 35.07,
-   "platform": "switch",
-   "time": "2026-12-01T21:05:06+00:00"
   }
  ],
- "updated": "2026-12-23T11:01:06+00:00",
- "pushed": "2026-12-23T11:01:06+00:00"
+ "updated": "2026-12-23T11:13:05+00:00",
+ "pushed": "2026-12-23T11:13:05+00:00"
 }
