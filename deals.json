@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|287812658841|0",
+   "title": "DC comics Flash - Non-slip Mouse Pad XXL 90 mms x 40 mms - Official License (PC)",
+   "label": "📦 40-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 22.53,
+   "value": 160,
+   "profit": 66.59,
+   "roi": 2.956,
+   "margin": 0.416,
+   "condition": "New",
+   "seller_pct": 98.9,
+   "seller_score": 1784647,
+   "flags": [
+    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287812658841?hash=item4302f8a699:g:VbkAAeSwZftrKyal",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=DC%20comics%20Flash%20%20%20Non%20slip%20Mouse%20Pad%20XXL%2090%20mms%20x%2040%20mms%20%20%20Official%20License%20%20PC%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/VbkAAeSwZftrKyal/s-l225.jpg",
+   "listed": "2026-12-23T01:40:49.000Z",
+   "sell_costs": 70.88,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-23T01:45:05+00:00"
+  },
+  {
    "id": "v1|801073115087|0",
    "title": "Sony PlayStation 4 Slim 500GB 1080p Wi-Fi Black Console w/ DualShock 4",
    "label": "🔥 PS4 console",
@@ -8393,36 +8420,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T19:41:04+00:00"
-  },
-  {
-   "id": "v1|820422825221|0",
-   "title": "ELPTY BOX Sony PlayStation 4 PS4 500GB Console Wi-Fi HDMI FIFA 18 Bundle ",
-   "label": "📦 Bundle incl. PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 13.76,
-   "value": 95.21,
-   "profit": 60.46,
-   "roi": 4.394,
-   "margin": 0.635,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 221,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £95"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820422825221?hash=itembf0502d505:g:QlYAAeSwOFVrDyBb",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ELPTY%20BOX%20Sony%20PlayStation%204%20PS4%20500GB%20Console%20Wi%20Fi%20HDMI%20FIFA%2018%20Bundle%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/QlYAAeSwOFVrDyBb/s-l225.jpg",
-   "listed": "2026-12-01T19:33:20.000Z",
-   "sell_costs": 20.99,
-   "market_p25": 95.21,
-   "market_n": 16,
-   "offer_price": 9.18,
-   "platform": "ps4",
-   "time": "2026-12-01T19:39:05+00:00"
   }
  ],
- "updated": "2026-12-23T01:43:04+00:00",
- "pushed": "2026-12-23T01:43:04+00:00"
+ "updated": "2026-12-23T01:45:05+00:00",
+ "pushed": "2026-12-23T01:45:05+00:00"
 }
