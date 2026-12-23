@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|407452355689|0",
+   "title": "Metroid Fusion GBA Game Boy Advance Nintendo",
+   "label": "🔥 Metroid Fusion",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.5,
+   "value": 30,
+   "profit": 7.36,
+   "roi": 0.508,
+   "margin": 0.245,
+   "condition": "New",
+   "seller_pct": 92.3,
+   "seller_score": 11,
+   "flags": [
+    "⚠️ Seller trust low (92.3% · 11 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 34 current UK listings start at £34"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407452355689?hash=item5ede0d8c69:g:YDkAAeSwGUlrHqJ2",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20GBA%20Game%20Boy%20Advance%20Nintendo&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YDkAAeSwGUlrHqJ2/s-l225.jpg",
+   "listed": "2026-12-23T11:47:00.000Z",
+   "sell_costs": 8.14,
+   "market_p25": 34.5,
+   "market_n": 34,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-23T11:51:06+00:00"
+  },
+  {
    "id": "v1|880230366678|0",
    "title": "Atari Flashback Portable 60 Games Working Damaged Screen Cover",
    "label": "📦 60-game bundle at £0.50/game",
@@ -8391,35 +8422,8 @@
    "offer_price": 16.46,
    "platform": "megadrive",
    "time": "2026-12-01T21:23:06+00:00"
-  },
-  {
-   "id": "v1|257881028663|0",
-   "title": "Pokémon Go Premium Raid Passes X15/READ DESCRIPTION",
-   "label": "📦 15-game bundle at £0.44/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 6.62,
-   "value": 60,
-   "profit": 7.8,
-   "roi": 1.178,
-   "margin": 0.13,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881028663?hash=item3c0ae83837:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X15%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T21:15:09.000Z",
-   "sell_costs": 45.58,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T21:21:05+00:00"
   }
  ],
- "updated": "2026-12-23T11:49:04+00:00",
- "pushed": "2026-12-23T11:49:04+00:00"
+ "updated": "2026-12-23T11:51:06+00:00",
+ "pushed": "2026-12-23T11:51:06+00:00"
 }
