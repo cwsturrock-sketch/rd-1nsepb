@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|407452359348|0",
+   "title": "Nintendo Fire Emblem: The Sacred Stones Game Boy Advance",
+   "label": "🔥 Fire Emblem (GBA)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.0,
+   "value": 40,
+   "profit": 13.58,
+   "roi": 0.799,
+   "margin": 0.34,
+   "condition": "New",
+   "seller_pct": 92.3,
+   "seller_score": 11,
+   "flags": [
+    "⚠️ Seller trust low (92.3% · 11 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407452359348?hash=item5ede0d9ab4:g:Lv4AAeSwMHRrH9W6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Fire%20Emblem%20%20The%20Sacred%20Stones%20Game%20Boy%20Advance&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Lv4AAeSwMHRrH9W6/s-l225.jpg",
+   "listed": "2026-12-23T11:51:45.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 45.0,
+   "market_n": 19,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-23T11:55:06+00:00"
+  },
+  {
    "id": "v1|407452355689|0",
    "title": "Metroid Fusion GBA Game Boy Advance Nintendo",
    "label": "🔥 Metroid Fusion",
@@ -8395,35 +8426,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:23:06+00:00"
-  },
-  {
-   "id": "v1|117552835973|0",
-   "title": "Blaze Saga Megadrive Console Handheld 18 Games Built In   Great Condition Retro",
-   "label": "📦 18-game bundle at £1.26/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 22.74,
-   "value": 108,
-   "profit": 32.04,
-   "roi": 1.409,
-   "margin": 0.297,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 424,
-   "flags": [
-    "⚠️ Bundle value is a guess (18 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117552835973?hash=item1b5eb1ed85:g:50YAAeSwkcdrDzjc",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Blaze%20Saga%20Megadrive%20Console%20Handheld%2018%20Games%20Built%20In%20%20%20Great%20Condition%20Retro&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/50YAAeSwkcdrDzjc/s-l225.jpg",
-   "listed": "2026-12-01T21:18:02.000Z",
-   "sell_costs": 53.22,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 16.46,
-   "platform": "megadrive",
-   "time": "2026-12-01T21:23:06+00:00"
   }
  ],
- "updated": "2026-12-23T11:51:06+00:00",
- "pushed": "2026-12-23T11:51:06+00:00"
+ "updated": "2026-12-23T11:55:06+00:00",
+ "pushed": "2026-12-23T11:55:06+00:00"
 }
