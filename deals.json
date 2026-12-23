@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|237270283799|0",
+   "title": "Nintendo Mario Party Nintendo 64 (N64) PAL Game Pak Cartridge NUS-EUR-1",
+   "label": "🔥 Mario Party (N64)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 22.3,
+   "value": 40.980000000000004,
+   "profit": 9.13,
+   "roi": 0.41,
+   "margin": 0.223,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 172,
+   "flags": [
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 28 current UK listings start at £41"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237270283799?hash=item373e693617:g:UeIAAeSw87FrLBoJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Mario%20Party%20Nintendo%2064%20%20N64%20%20PAL%20Game%20Pak%20Cartridge%20NUS%20EUR%201&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/UeIAAeSw87FrLBoJ/s-l225.jpg",
+   "listed": "2026-12-23T19:00:11.000Z",
+   "sell_costs": 9.55,
+   "market_p25": 40.980000000000004,
+   "market_n": 28,
+   "offer_price": null,
+   "platform": "n64",
+   "time": "2026-12-23T19:05:08+00:00"
+  },
+  {
    "id": "v1|840244989515|0",
    "title": "22x HIDDEN OBJECT PC GAMES BUNDLE Joblot Big fish Mystery Puzzle ADVENTURE (bo) ",
    "label": "📦 22-game bundle at £1.06/game",
@@ -8401,37 +8429,8 @@
    "offer_price": 29.32,
    "platform": "ps4",
    "time": "2026-12-02T09:37:06+00:00"
-  },
-  {
-   "id": "v1|880169602443|0",
-   "title": "Nintendo Switch Lite Grey Handheld Console 32GB 720p HD 2019 HDH-001",
-   "label": "Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 31.9,
-   "value": 64.98,
-   "profit": 15.96,
-   "roi": 0.5,
-   "margin": 0.246,
-   "condition": "For parts or not working",
-   "seller_pct": 0.0,
-   "seller_score": 12,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 12 reviews)",
-    "ℹ️ Market check: cheapest quarter of 27 current UK listings start at £65"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880169602443?_skw=Nintendo+Switch+Lite&hash=itemccee324d8b:g:fU8AAeSwN5hrBuAk",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20Console%2032GB%20720p%20HD%202019%20HDH%20001&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/fU8AAeSwN5hrBuAk/s-l225.jpg",
-   "listed": "2026-12-01T22:52:22.000Z",
-   "sell_costs": 17.12,
-   "market_p25": 64.98,
-   "market_n": 27,
-   "offer_price": 27.11,
-   "platform": "switch",
-   "source": "sweep",
-   "time": "2026-12-02T09:07:46+00:00"
   }
  ],
- "updated": "2026-12-23T19:01:06+00:00",
- "pushed": "2026-12-23T19:01:06+00:00"
+ "updated": "2026-12-23T19:05:08+00:00",
+ "pushed": "2026-12-23T19:05:08+00:00"
 }
