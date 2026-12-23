@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|880230366678|0",
+   "title": "Atari Flashback Portable 60 Games Working Damaged Screen Cover",
+   "label": "📦 60-game bundle at £0.50/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 29.99,
+   "value": 240,
+   "profit": 118.89,
+   "roi": 3.964,
+   "margin": 0.495,
+   "condition": "Used",
+   "seller_pct": 98.6,
+   "seller_score": 41449,
+   "flags": [
+    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880230366678?hash=itemccf1d17dd6:g:~w0AAeSwqBVrK7Pb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Atari%20Flashback%20Portable%2060%20Games%20Working%20Damaged%20Screen%20Cover&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/~w0AAeSwqBVrK7Pb/s-l225.jpg",
+   "listed": "2026-12-23T11:43:21.000Z",
+   "sell_costs": 91.12,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-23T11:49:04+00:00"
+  },
+  {
    "id": "v1|267880308505|0",
    "title": "Nintendo Switch 32GB Console Only - Black HAC-001",
    "label": "🔥 Nintendo Switch console",
@@ -8391,35 +8418,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:21:05+00:00"
-  },
-  {
-   "id": "v1|257881029650|0",
-   "title": "Pokémon Go Premium Raid Passes X90/READ DESCRIPTION",
-   "label": "📦 90-game bundle at £0.34/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 30.46,
-   "value": 360,
-   "profit": 208.06,
-   "roi": 6.831,
-   "margin": 0.578,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (90 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881029650?hash=item3c0ae83c12:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X90%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T21:15:44.000Z",
-   "sell_costs": 121.48,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T21:19:05+00:00"
   }
  ],
- "updated": "2026-12-23T11:45:04+00:00",
- "pushed": "2026-12-23T11:45:04+00:00"
+ "updated": "2026-12-23T11:49:04+00:00",
+ "pushed": "2026-12-23T11:49:04+00:00"
 }
