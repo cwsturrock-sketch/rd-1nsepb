@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820516988512|0",
+   "title": "Nintendo Switch 32GB Console w/ Neon Red/Blue Joy-Con & Dock 1080p READ DESC",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 76.88,
+   "value": 130,
+   "profit": 27.68,
+   "roi": 0.36,
+   "margin": 0.213,
+   "condition": "Used",
+   "seller_pct": 95.0,
+   "seller_score": 18,
+   "flags": [
+    "⚠️ Seller trust low (95.0% · 18 reviews)",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820516988512?hash=itembf0a9fa660:g:jxgAAeSwQdNrK-wU",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Console%20w%20%20Neon%20Red%20Blue%20Joy%20Con%20%20%20Dock%201080p%20READ%20DESC&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jxgAAeSwQdNrK-wU/s-l225.jpg",
+   "listed": "2026-12-23T15:44:20.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 169.95,
+   "market_n": 16,
+   "offer_price": 62.48,
+   "platform": "switch",
+   "time": "2026-12-23T15:49:05+00:00"
+  },
+  {
    "id": "v1|227674945835|0",
    "title": "Nintendo Switch Console Tablet Only V1 HAC-001 (See Description)",
    "label": "🔥 Nintendo Switch console",
@@ -8399,35 +8427,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:23:06+00:00"
-  },
-  {
-   "id": "v1|257881031253|0",
-   "title": "Pokémon Go Premium Passes X30/READ DESCRIPTION",
-   "label": "📦 30-game bundle at £0.36/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.9,
-   "value": 120,
-   "profit": 48.34,
-   "roi": 4.435,
-   "margin": 0.403,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881031253?hash=item3c0ae84255:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Passes%20X30%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T21:18:43.000Z",
-   "sell_costs": 60.76,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T21:23:06+00:00"
   }
  ],
- "updated": "2026-12-23T15:43:05+00:00",
- "pushed": "2026-12-23T15:43:05+00:00"
+ "updated": "2026-12-23T15:49:05+00:00",
+ "pushed": "2026-12-23T15:49:05+00:00"
 }
