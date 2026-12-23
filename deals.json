@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147741446884|0",
+   "title": "XBOX SERIES X25 LIMITED EDITION – 25TH ANNIVERSARY CONSOLE - FAST SHIPPING 🚚✅",
+   "label": "📦 25-game bundle at £0.25/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 6.37,
+   "value": 100,
+   "profit": 37.93,
+   "roi": 5.954,
+   "margin": 0.379,
+   "condition": "New",
+   "seller_pct": 100.0,
+   "seller_score": 50,
+   "flags": [
+    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147741446884?hash=item22661392e4:g:~YEAAeSw2R5q956B",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=XBOX%20SERIES%20X25%20LIMITED%20EDITION%20%20%2025TH%20ANNIVERSARY%20CONSOLE%20%20%20FAST%20SHIPPING%20%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/~YEAAeSw2R5q956B/s-l225.jpg",
+   "listed": "2026-12-23T16:42:31.000Z",
+   "sell_costs": 55.7,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "xbox",
+   "time": "2026-12-23T16:47:04+00:00"
+  },
+  {
    "id": "v1|820516988512|0",
    "title": "Nintendo Switch 32GB Console w/ Neon Red/Blue Joy-Con & Dock 1080p READ DESC",
    "label": "🔥 Nintendo Switch console",
@@ -8400,35 +8427,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-01T21:25:05+00:00"
-  },
-  {
-   "id": "v1|257881031251|0",
-   "title": "Pokémon Go Premium Passes X90/READ DESCRIPTION",
-   "label": "📦 90-game bundle at £0.34/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 30.46,
-   "value": 360,
-   "profit": 208.06,
-   "roi": 6.831,
-   "margin": 0.578,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (90 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881031251?hash=item3c0ae84253:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Passes%20X90%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-01T21:18:43.000Z",
-   "sell_costs": 121.48,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-01T21:23:06+00:00"
   }
  ],
- "updated": "2026-12-23T16:45:04+00:00",
- "pushed": "2026-12-23T16:45:04+00:00"
+ "updated": "2026-12-23T16:47:04+00:00",
+ "pushed": "2026-12-23T16:47:04+00:00"
 }
