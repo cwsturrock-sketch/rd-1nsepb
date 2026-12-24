@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|840247052310|0",
+   "title": "Commodore 64 / 128 C64 Joblot Game Bundle - 36x Game Cassettes",
+   "label": "📦 36-game bundle at £1.08/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 38.99,
+   "value": 144,
+   "profit": 38.18,
+   "roi": 0.979,
+   "margin": 0.265,
+   "condition": "Good",
+   "seller_pct": 99.9,
+   "seller_score": 5773,
+   "flags": [
+    "⚠️ Bundle value is a guess (36 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840247052310?hash=itemc3a2a08816:g:gm0AAeSwC7Rq3yBo",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Commodore%2064%20%20%20128%20C64%20Joblot%20Game%20Bundle%20%20%2036x%20Game%20Cassettes&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gm0AAeSwC7Rq3yBo/s-l225.jpg",
+   "listed": "2026-12-24T13:37:53.000Z",
+   "sell_costs": 66.83,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-24T13:41:05+00:00"
+  },
+  {
    "id": "v1|168946273180|0",
    "title": "Nintendo Switch Handheld Console Neon Blue/Red Joy-Con + Pokémon Sword Cartridge",
    "label": "🔥 Nintendo Switch console",
@@ -8410,37 +8437,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-02T13:19:11+00:00"
-  },
-  {
-   "id": "v1|377695816738|0",
-   "title": "Sony PlayStation 4 Home Console Black, HDMI & USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 38.14,
-   "value": 79.14,
-   "profit": 22.07,
-   "roi": 0.579,
-   "margin": 0.279,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 4,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 4 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £79"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377695816738?hash=item57f06ccc22:g:tlIAAeSwjDxrEArl",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/tlIAAeSwjDxrEArl/s-l225.jpg",
-   "listed": "2026-12-02T12:20:29.000Z",
-   "sell_costs": 18.93,
-   "market_p25": 79.14,
-   "market_n": 15,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-12-02T12:25:05+00:00"
   }
  ],
- "updated": "2026-12-24T13:39:04+00:00",
- "pushed": "2026-12-24T13:39:04+00:00"
+ "updated": "2026-12-24T13:41:05+00:00",
+ "pushed": "2026-12-24T13:41:05+00:00"
 }
