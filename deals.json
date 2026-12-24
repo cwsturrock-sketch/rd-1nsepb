@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|168946273180|0",
+   "title": "Nintendo Switch Handheld Console Neon Blue/Red Joy-Con + Pokémon Sword Cartridge",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.48,
+   "value": 130,
+   "profit": 38.08,
+   "roi": 0.573,
+   "margin": 0.293,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1571,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168946273180?hash=item2755fb8b9c:g:yUoAAeSwmuprLQt7",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20Console%20Neon%20Blue%20Red%20Joy%20Con%20%20%20Pok%C3%A9mon%20Sword%20Cartridge&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/yUoAAeSwmuprLQt7/s-l225.jpg",
+   "listed": "2026-12-24T12:11:24.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 130.4,
+   "market_n": 20,
+   "offer_price": 53.63,
+   "platform": "switch",
+   "time": "2026-12-24T12:17:06+00:00"
+  },
+  {
    "id": "v1|801078276775|0",
    "title": "Pokemon SoulSilver DS Game Cartridge EUR",
    "label": "🔥 Pokemon SoulSilver",
@@ -8411,35 +8439,8 @@
    "offer_price": null,
    "platform": "ps4",
    "time": "2026-12-02T12:25:05+00:00"
-  },
-  {
-   "id": "v1|257881980128|0",
-   "title": "Pokémon Go Legendary/Mythical Raids x100/READ DESCRIPTION",
-   "label": "📦 100-game bundle at £0.40/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.82,
-   "value": 400,
-   "profit": 228.58,
-   "roi": 5.74,
-   "margin": 0.571,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257881980128?hash=item3c0af6bce0:g:-J8AAeSwNJJrDzsz",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Legendary%20Mythical%20Raids%20x100%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/-J8AAeSwNJJrDzsz/s-l225.jpg",
-   "listed": "2026-12-02T11:14:29.000Z",
-   "sell_costs": 131.6,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-02T11:19:05+00:00"
   }
  ],
- "updated": "2026-12-24T12:09:04+00:00",
- "pushed": "2026-12-24T12:09:04+00:00"
+ "updated": "2026-12-24T12:17:06+00:00",
+ "pushed": "2026-12-24T12:17:06+00:00"
 }
