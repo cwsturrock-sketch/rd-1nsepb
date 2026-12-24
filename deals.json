@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|840209542782|0",
+   "title": "Capcom Gotcha Force Nintendo GameCube PAL PEGI  - Tested & Working",
+   "label": "Gotcha Force",
+   "verdict": "🟢 BUY",
+   "cost": 77.94,
+   "value": 150.22,
+   "profit": 48.75,
+   "roi": 0.626,
+   "margin": 0.325,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 173,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £150"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840209542782?_skw=Gotcha+Force&hash=itemc3a0642e7e:g:AEUAAeSwtTJrGs7P",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Capcom%20Gotcha%20Force%20Nintendo%20GameCube%20PAL%20PEGI%20%20%20%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/AEUAAeSwtTJrGs7P/s-l225.jpg",
+   "listed": "2026-12-10T16:14:13.000Z",
+   "sell_costs": 23.53,
+   "market_p25": 150.22,
+   "market_n": 8,
+   "offer_price": 63.75,
+   "platform": "gamecube",
+   "source": "sweep",
+   "time": "2026-12-24T14:03:40+00:00"
+  },
+  {
    "id": "v1|307351228272|0",
    "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
    "label": "🔥 Pokemon Platinum",
@@ -8413,35 +8441,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-02T13:21:07+00:00"
-  },
-  {
-   "id": "v1|257882135973|0",
-   "title": "Pokémon Go Raid Dynamax/Gigantamax Raids x50/READ DESCRIPTION",
-   "label": "📦 50-game bundle at £0.84/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 41.9,
-   "value": 200,
-   "profit": 77.1,
-   "roi": 1.84,
-   "margin": 0.385,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (50 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257882135973?hash=item3c0af91da5:g:ynwAAeSwdHFrEBm7",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Raid%20Dynamax%20Gigantamax%20Raids%20x50%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ynwAAeSwdHFrEBm7/s-l225.jpg",
-   "listed": "2026-12-02T13:15:43.000Z",
-   "sell_costs": 81.0,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-02T13:21:07+00:00"
   }
  ],
- "updated": "2026-12-24T13:55:05+00:00",
- "pushed": "2026-12-24T13:55:05+00:00"
+ "updated": "2026-12-24T14:03:40+00:00",
+ "pushed": "2026-12-24T14:03:40+00:00"
 }
