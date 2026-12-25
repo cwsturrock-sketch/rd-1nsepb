@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|860262985553|0",
+   "title": "Sony PlayStation Vita PS Vita PCH-1103 Handheld Console Black Headphone Jack",
+   "label": "PS Vita console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 50.44,
+   "value": 101.78,
+   "profit": 29.51,
+   "roi": 0.585,
+   "margin": 0.29,
+   "condition": "For parts or not working",
+   "seller_pct": 99.9,
+   "seller_score": 1510,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 10 current UK listings start at £102"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860262985553?_skw=PS+Vita+console&hash=itemc84bab6f51:g:zJAAAeSwcKdrDYlZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20PS%20Vita%20PCH%201103%20Handheld%20Console%20Black%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/zJAAAeSwcKdrDYlZ/s-l225.jpg",
+   "listed": "2026-12-24T22:16:45.000Z",
+   "sell_costs": 21.83,
+   "market_p25": 101.78,
+   "market_n": 10,
+   "offer_price": 40.38,
+   "platform": "vita",
+   "source": "sweep",
+   "time": "2026-12-25T02:07:29+00:00"
+  },
+  {
    "id": "v1|307351326878|0",
    "title": "Electronic Arts FIFA 21 & FIFA 22 PS4 Games Bundle - Multiplayer(Together Only)",
    "label": "📦 22-game bundle at £0.32/game",
@@ -8413,36 +8442,8 @@
    "offer_price": 13.73,
    "platform": "3ds",
    "time": "2026-12-02T13:43:07+00:00"
-  },
-  {
-   "id": "v1|800993479949|0",
-   "title": "Mega Xbox One & Xbox 360 Games Job Lot Bundle – 40 Games GTA 5 /Battlefield ECT.",
-   "label": "📦 40-game bundle at £1.36/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 54.42,
-   "value": 160,
-   "profit": 34.7,
-   "roi": 0.638,
-   "margin": 0.217,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 16,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 16 reviews)",
-    "⚠️ Bundle value is a guess (40 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800993479949?hash=itemba7eee8d0d:g:s3YAAeSwNhtrEBdw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Mega%20Xbox%20One%20%20%20Xbox%20360%20Games%20Job%20Lot%20Bundle%20%20%2040%20Games%20GTA%205%20%20Battlefield%20ECT%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/s3YAAeSwNhtrEBdw/s-l225.jpg",
-   "listed": "2026-12-02T13:30:15.000Z",
-   "sell_costs": 70.88,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "xbox",
-   "time": "2026-12-02T13:35:05+00:00"
   }
  ],
- "updated": "2026-12-25T02:01:05+00:00",
- "pushed": "2026-12-25T02:01:05+00:00"
+ "updated": "2026-12-25T02:07:29+00:00",
+ "pushed": "2026-12-25T02:07:29+00:00"
 }
