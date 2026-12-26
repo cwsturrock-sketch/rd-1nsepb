@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|407458418042|0",
+   "title": "Sony PlayStation 4 PS4 Home Console Black USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 49.07,
+   "value": 106.39,
+   "profit": 34.9,
+   "roi": 0.711,
+   "margin": 0.328,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 1 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £106"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407458418042?hash=item5ede6a0d7a:g:fa0AAeSwWMBrMAWN",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Home%20Console%20Black%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/fa0AAeSwWMBrMAWN/s-l225.jpg",
+   "listed": "2026-12-26T18:21:31.000Z",
+   "sell_costs": 22.42,
+   "market_p25": 106.39,
+   "market_n": 16,
+   "offer_price": 37.28,
+   "platform": "ps4",
+   "time": "2026-12-26T18:25:05+00:00"
+  },
+  {
    "id": "v1|377766321576|0",
    "title": "SONIC HELLFIRE SAGA - FULL GAME PLAYABLE ON THE 32X  - PAL -  BOXED - TESTED NEW",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8417,37 +8446,8 @@
    "offer_price": 35.95,
    "platform": "switch",
    "time": "2026-12-02T21:35:06+00:00"
-  },
-  {
-   "id": "v1|128229927397|0",
-   "title": "Nintendo Switch OLED Model HEG-001 Handheld Console - 64GB - White",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 53.6,
-   "value": 156.7,
-   "profit": 74.24,
-   "roi": 1.385,
-   "margin": 0.474,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 199,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £157"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128229927397?hash=item1ddb1969e5:g:Tt4AAeSwhDZrEIc2",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Model%20HEG%20001%20Handheld%20Console%20%20%2064GB%20%20%20White&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Tt4AAeSwhDZrEIc2/s-l225.jpg",
-   "listed": "2026-12-02T21:04:00.000Z",
-   "sell_costs": 28.86,
-   "market_p25": 156.7,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-02T21:11:49+00:00"
   }
  ],
- "updated": "2026-12-26T18:15:04+00:00",
- "pushed": "2026-12-26T18:15:04+00:00"
+ "updated": "2026-12-26T18:25:05+00:00",
+ "pushed": "2026-12-26T18:25:05+00:00"
 }
