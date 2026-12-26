@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377766321576|0",
+   "title": "SONIC HELLFIRE SAGA - FULL GAME PLAYABLE ON THE 32X  - PAL -  BOXED - TESTED NEW",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 634,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377766321576?hash=item57f4a09da8:g:5WkAAeSwmJNqxQYm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SONIC%20HELLFIRE%20SAGA%20%20%20FULL%20GAME%20PLAYABLE%20ON%20THE%2032X%20%20%20%20PAL%20%20%20%20BOXED%20%20%20TESTED%20NEW&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/5WkAAeSwmJNqxQYm/s-l225.jpg",
+   "listed": "2026-12-26T14:08:48.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 25.49,
+   "platform": "default",
+   "time": "2026-12-26T14:13:04+00:00"
+  },
+  {
    "id": "v1|377766317423|0",
    "title": "TEMPO RETAIL GAME WITH IPS PAL PATCH APPLIED  - WILL PLAY ON UK PAL 32X - BOXED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8419,35 +8446,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-02T21:11:49+00:00"
-  },
-  {
-   "id": "v1|960265811466|0",
-   "title": "PS4 FIFA 14-19-20-21 GAMES  Bundle top TOP SELLER FREE FAST DELIVERY TOP 5*",
-   "label": "📦 21-game bundle at £0.90/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 18.99,
-   "value": 84,
-   "profit": 13.36,
-   "roi": 0.703,
-   "margin": 0.159,
-   "condition": "Very Good",
-   "seller_pct": 99.3,
-   "seller_score": 435,
-   "flags": [
-    "⚠️ Bundle value is a guess (21 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960265811466?hash=itemdf944d760a:g:TEgAAeSwXtdq7u~R",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS4%20FIFA%2014%2019%2020%2021%20GAMES%20%20Bundle%20top%20TOP%20SELLER%20FREE%20FAST%20DELIVERY%20TOP%205%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/TEgAAeSwXtdq7u~R/s-l225.jpg",
-   "listed": "2026-12-02T19:04:23.000Z",
-   "sell_costs": 51.65,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 16.14,
-   "platform": "ps4",
-   "time": "2026-12-02T19:09:05+00:00"
   }
  ],
- "updated": "2026-12-26T14:11:06+00:00",
- "pushed": "2026-12-26T14:11:06+00:00"
+ "updated": "2026-12-26T14:13:04+00:00",
+ "pushed": "2026-12-26T14:13:04+00:00"
 }
