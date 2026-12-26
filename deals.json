@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|407458040542|0",
+   "title": "Pokemon Heart Gold Version DS used tested game in case working",
+   "label": "🔥 Pokemon Gold / Silver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.99,
+   "value": 40,
+   "profit": 10.59,
+   "roi": 0.53,
+   "margin": 0.265,
+   "condition": "Like New",
+   "seller_pct": 98.8,
+   "seller_score": 78,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407458040542?hash=item5ede644ade:g:cQwAAeSwV0JrL8MR",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Heart%20Gold%20Version%20DS%20used%20tested%20game%20in%20case%20working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/cQwAAeSwV0JrL8MR/s-l225.jpg",
+   "listed": "2026-12-26T13:38:39.000Z",
+   "sell_costs": 9.42,
+   "market_p25": null,
+   "market_n": 4,
+   "offer_price": null,
+   "platform": "ds",
+   "time": "2026-12-26T13:43:06+00:00"
+  },
+  {
    "id": "v1|377766261408|0",
    "title": "DOUBLE DRAGON  ZEEBO ON 32X  SOFTWARE - PAL - UNOFFICIAL PORT - FULLY BOXED ETC",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8413,36 +8443,8 @@
    "offer_price": 58.05,
    "platform": "default",
    "time": "2026-12-02T17:29:05+00:00"
-  },
-  {
-   "id": "v1|920210429066|0",
-   "title": "Nintendo Switch OLED Console Tablet Only - Black - Near Mint Very Good Condition",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 89.99,
-   "value": 156.7,
-   "profit": 37.85,
-   "roi": 0.421,
-   "margin": 0.242,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 3763,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £157"
-   ],
-   "url": "https://www.ebay.co.uk/itm/920210429066?hash=itemd640d0d48a:g:QGsAAeSwEMxrD0zD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20Only%20%20%20Black%20%20%20Near%20Mint%20Very%20Good%20Condition&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/QGsAAeSwEMxrD0zD/s-l225.jpg",
-   "listed": "2026-12-02T17:23:22.000Z",
-   "sell_costs": 28.86,
-   "market_p25": 156.7,
-   "market_n": 18,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-02T17:29:05+00:00"
   }
  ],
- "updated": "2026-12-26T13:37:04+00:00",
- "pushed": "2026-12-26T13:37:04+00:00"
+ "updated": "2026-12-26T13:43:06+00:00",
+ "pushed": "2026-12-26T13:43:06+00:00"
 }
