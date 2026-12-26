@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377766261408|0",
+   "title": "DOUBLE DRAGON  ZEEBO ON 32X  SOFTWARE - PAL - UNOFFICIAL PORT - FULLY BOXED ETC",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 634,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377766261408?hash=item57f49fb2a0:g:EakAAeSw6DFq~dqM",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=DOUBLE%20DRAGON%20%20ZEEBO%20ON%2032X%20%20SOFTWARE%20%20%20PAL%20%20%20UNOFFICIAL%20PORT%20%20%20FULLY%20BOXED%20ETC&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/EakAAeSw6DFq~dqM/s-l225.jpg",
+   "listed": "2026-12-26T13:33:31.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-26T13:37:04+00:00"
+  },
+  {
    "id": "v1|840251538775|0",
    "title": "Nintendo Switch Handheld Console 32GB with Neon Joy-Con - Console Only",
    "label": "🔥 Nintendo Switch console",
@@ -8414,36 +8441,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-02T17:29:05+00:00"
-  },
-  {
-   "id": "v1|168900693215|0",
-   "title": "Nintendo Switch HAC-001 32GB 720p HD Wi-Fi USB-C Console Neon Blue/Red Joy-Con",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.68,
-   "value": 130,
-   "profit": 58.88,
-   "roi": 1.289,
-   "margin": 0.453,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 2,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 2 reviews)",
-    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £141"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168900693215?hash=item2753440cdf:g:2NUAAeSwOrdrED5Q",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%2032GB%20720p%20HD%20Wi%20Fi%20USB%20C%20Console%20Neon%20Blue%20Red%20Joy%20Con&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2NUAAeSwOrdrED5Q/s-l225.jpg",
-   "listed": "2026-12-02T15:51:26.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 140.8,
-   "market_n": 24,
-   "offer_price": 35.95,
-   "platform": "switch",
-   "time": "2026-12-02T15:57:09+00:00"
   }
  ],
- "updated": "2026-12-26T13:29:05+00:00",
- "pushed": "2026-12-26T13:29:05+00:00"
+ "updated": "2026-12-26T13:37:04+00:00",
+ "pushed": "2026-12-26T13:37:04+00:00"
 }
