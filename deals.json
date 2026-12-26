@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|237277500335|0",
+   "title": "Pokemon Blue for Gameboy",
+   "label": "🔥 Pokemon Red / Blue / Yellow",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.67,
+   "value": 40,
+   "profit": 13.91,
+   "roi": 0.834,
+   "margin": 0.348,
+   "condition": "Acceptable",
+   "seller_pct": 100.0,
+   "seller_score": 116,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237277500335?hash=item373ed753af:g:v34AAeSwLl5rMBhm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Blue%20for%20Gameboy&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/v34AAeSwLl5rMBhm/s-l225.jpg",
+   "listed": "2026-12-26T19:41:03.000Z",
+   "sell_costs": 9.42,
+   "market_p25": null,
+   "market_n": 4,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-26T19:45:06+00:00"
+  },
+  {
    "id": "v1|237277485838|0",
    "title": "26x Commodore Amiga Cover Disks Bundle - Street Fighter II, Theme Park, AMOS",
    "label": "📦 26-game bundle at £0.69/game",
@@ -8418,36 +8448,8 @@
    "offer_price": null,
    "platform": "megadrive",
    "time": "2026-12-03T09:11:51+00:00"
-  },
-  {
-   "id": "v1|237223383714|0",
-   "title": "60x Pet Eggs Adopt Me!",
-   "label": "📦 60-game bundle at £0.03/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 1.7,
-   "value": 240,
-   "profit": 147.18,
-   "roi": 86.576,
-   "margin": 0.613,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 7,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 7 reviews)",
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237223383714?hash=item373b9d92a2:g:mhMAAeSwhR5rEJHd",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=60x%20Pet%20Eggs%20Adopt%20Me%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mhMAAeSwhR5rEJHd/s-l225.jpg",
-   "listed": "2026-12-02T21:50:00.000Z",
-   "sell_costs": 91.12,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 1.44,
-   "platform": "default",
-   "time": "2026-12-02T21:55:04+00:00"
   }
  ],
- "updated": "2026-12-26T19:39:04+00:00",
- "pushed": "2026-12-26T19:39:04+00:00"
+ "updated": "2026-12-26T19:45:06+00:00",
+ "pushed": "2026-12-26T19:45:06+00:00"
 }
