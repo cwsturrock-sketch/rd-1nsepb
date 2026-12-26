@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|820528814302|0",
+   "title": "Nintendo Switch Handheld Console Tablet, Comes With Pokèmon Lets Go Eevee Game.",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 66.48,
+   "value": 130,
+   "profit": 38.08,
+   "roi": 0.573,
+   "margin": 0.293,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 2 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820528814302?hash=itembf0b5418de:g:2XUAAeSwj4drMBkG",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20Console%20Tablet%20%20Comes%20With%20Pok%C3%A8mon%20Lets%20Go%20Eevee%20Game%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/2XUAAeSwj4drMBkG/s-l225.jpg",
+   "listed": "2026-12-26T19:57:24.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 130.4,
+   "market_n": 25,
+   "offer_price": 53.63,
+   "platform": "switch",
+   "time": "2026-12-26T20:01:06+00:00"
+  },
+  {
    "id": "v1|237277500335|0",
    "title": "Pokemon Blue for Gameboy",
    "label": "🔥 Pokemon Red / Blue / Yellow",
@@ -8421,35 +8450,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-12-03T09:11:51+00:00"
-  },
-  {
-   "id": "v1|117555041477|0",
-   "title": "AtGames Sega Mega Drive Flashback Console HDMI 720p 2 Wireless Pads 85 Games",
-   "label": "📦 85-game bundle at £0.80/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.3,
-   "value": 510,
-   "profit": 303.52,
-   "roi": 4.444,
-   "margin": 0.595,
-   "condition": "Used",
-   "seller_pct": 99.2,
-   "seller_score": 2136,
-   "flags": [
-    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117555041477?hash=item1b5ed394c5:g:mTEAAeSwxxhrESGN",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Flashback%20Console%20HDMI%20720p%202%20Wireless%20Pads%2085%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mTEAAeSwxxhrESGN/s-l225.jpg",
-   "listed": "2026-12-03T08:05:39.000Z",
-   "sell_costs": 138.18,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "megadrive",
-   "time": "2026-12-03T09:11:51+00:00"
   }
  ],
- "updated": "2026-12-26T19:57:04+00:00",
- "pushed": "2026-12-26T19:57:04+00:00"
+ "updated": "2026-12-26T20:01:06+00:00",
+ "pushed": "2026-12-26T20:01:06+00:00"
 }
