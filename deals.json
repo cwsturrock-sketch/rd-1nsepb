@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377767113530|0",
+   "title": "TIDELINE GT -  32X - PAL -  FAN BUILT HOMEBREW GAME ON 32X SOFTWARE - TESTED",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 634,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377767113530?hash=item57f4acb33a:g:GnQAAeSwzWlrMCbA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=TIDELINE%20GT%20%20%20%2032X%20%20%20PAL%20%20%20%20FAN%20BUILT%20HOMEBREW%20GAME%20ON%2032X%20SOFTWARE%20%20%20TESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/GnQAAeSwzWlrMCbA/s-l225.jpg",
+   "listed": "2026-12-26T20:44:23.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 25.49,
+   "platform": "default",
+   "time": "2026-12-26T20:49:05+00:00"
+  },
+  {
    "id": "v1|377767111160|0",
    "title": "GALAXIANS -  32X - PAL -  FAN PORTED GAME ON 32X SOFTWARE - TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8419,35 +8446,8 @@
    "offer_price": 25.5,
    "platform": "ds",
    "time": "2026-12-03T10:53:06+00:00"
-  },
-  {
-   "id": "v1|407407647803|0",
-   "title": "Sudoku Puzzle Book Spiral Bound 500+ Puzzles 18 x 22cm Travel Brain Teasers",
-   "label": "📦 18-game bundle at £0.47/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 8.39,
-   "value": 72,
-   "profit": 14.99,
-   "roi": 1.787,
-   "margin": 0.208,
-   "condition": "New",
-   "seller_pct": 99.9,
-   "seller_score": 6350,
-   "flags": [
-    "⚠️ Bundle value is a guess (18 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407407647803?hash=item5edb635c3b:g:0mgAAeSwGlVrEUYf",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sudoku%20Puzzle%20Book%20Spiral%20Bound%20500%20%20Puzzles%2018%20x%2022cm%20Travel%20Brain%20Teasers&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/0mgAAeSwGlVrEUYf/s-l225.jpg",
-   "listed": "2026-12-03T10:36:19.000Z",
-   "sell_costs": 48.62,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-03T10:41:05+00:00"
   }
  ],
- "updated": "2026-12-26T20:45:05+00:00",
- "pushed": "2026-12-26T20:45:05+00:00"
+ "updated": "2026-12-26T20:49:05+00:00",
+ "pushed": "2026-12-26T20:49:05+00:00"
 }
