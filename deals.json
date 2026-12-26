@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|287818538532|0",
+   "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA AGB-BZMP-EUR Cart Only",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.99,
+   "value": 35.0,
+   "profit": 9.23,
+   "roi": 0.543,
+   "margin": 0.264,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 10,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 10 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £71"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287818538532?hash=item4303525e24:g:XLcAAeSwQ2NrMDho",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo%20PAL%20GBA%20AGB%20BZMP%20EUR%20Cart%20Only&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/XLcAAeSwQ2NrMDho/s-l225.jpg",
+   "listed": "2026-12-26T21:59:32.000Z",
+   "sell_costs": 8.78,
+   "market_p25": 70.99000000000001,
+   "market_n": 15,
+   "offer_price": 14.44,
+   "platform": "gameboy",
+   "time": "2026-12-26T22:03:06+00:00"
+  },
+  {
    "id": "v1|377767113530|0",
    "title": "TIDELINE GT -  32X - PAL -  FAN BUILT HOMEBREW GAME ON 32X SOFTWARE - TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8417,37 +8448,8 @@
    "offer_price": 21.25,
    "platform": "vita",
    "time": "2026-12-03T11:11:06+00:00"
-  },
-  {
-   "id": "v1|287776479035|0",
-   "title": "Nintendo Pokémon HeartGold Version Nintendo DS",
-   "label": "🔥 Pokemon HeartGold",
-   "verdict": "🟡 CONSIDER",
-   "cost": 32.94,
-   "value": 85,
-   "profit": 36.88,
-   "roi": 1.12,
-   "margin": 0.434,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 154,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £89"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287776479035?hash=item4300d0973b:g:8UAAAeSwaSRrEUhn",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pok%C3%A9mon%20HeartGold%20Version%20Nintendo%20DS&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8UAAAeSwaSRrEUhn/s-l225.jpg",
-   "listed": "2026-12-03T10:47:03.000Z",
-   "sell_costs": 15.18,
-   "market_p25": 88.97999999999999,
-   "market_n": 16,
-   "offer_price": 25.5,
-   "platform": "ds",
-   "time": "2026-12-03T10:53:06+00:00"
   }
  ],
- "updated": "2026-12-26T21:53:05+00:00",
- "pushed": "2026-12-26T21:53:05+00:00"
+ "updated": "2026-12-26T22:03:06+00:00",
+ "pushed": "2026-12-26T22:03:06+00:00"
 }
