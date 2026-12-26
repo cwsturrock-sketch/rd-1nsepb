@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377767111160|0",
+   "title": "GALAXIANS -  32X - PAL -  FAN PORTED GAME ON 32X SOFTWARE - TESTED",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 634,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377767111160?hash=item57f4aca9f8:g:5f0AAeSwt1drMCZA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=GALAXIANS%20%20%20%2032X%20%20%20PAL%20%20%20%20FAN%20PORTED%20GAME%20ON%2032X%20SOFTWARE%20%20%20TESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/5f0AAeSwt1drMCZA/s-l225.jpg",
+   "listed": "2026-12-26T20:41:46.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 25.49,
+   "platform": "default",
+   "time": "2026-12-26T20:45:05+00:00"
+  },
+  {
    "id": "v1|820528814302|0",
    "title": "Nintendo Switch Handheld Console Tablet, Comes With Pokèmon Lets Go Eevee Game.",
    "label": "🔥 Nintendo Switch console",
@@ -8419,39 +8446,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-03T10:41:05+00:00"
-  },
-  {
-   "id": "v1|840187776186|0",
-   "title": "Pokemon Silver Version Gameboy Color GBC Cartridge Only",
-   "label": "🔥 Pokemon Gold / Silver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.99,
-   "value": 28.0,
-   "profit": 8.13,
-   "roi": 0.678,
-   "margin": 0.29,
-   "condition": "New",
-   "seller_pct": 95.4,
-   "seller_score": 274,
-   "flags": [
-    "⚠️ Seller trust low (95.4% · 274 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Too few current listings to check the market price"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840187776186?hash=itemc39f180cba:g:mGoAAeSwBj9rESIY",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Silver%20Version%20Gameboy%20Color%20GBC%20Cartridge%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mGoAAeSwBj9rESIY/s-l225.jpg",
-   "listed": "2026-12-03T08:03:42.000Z",
-   "sell_costs": 7.88,
-   "market_p25": null,
-   "market_n": 4,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-12-03T09:11:51+00:00"
   }
  ],
- "updated": "2026-12-26T20:43:04+00:00",
- "pushed": "2026-12-26T20:43:04+00:00"
+ "updated": "2026-12-26T20:45:05+00:00",
+ "pushed": "2026-12-26T20:45:05+00:00"
 }
