@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377766317423|0",
+   "title": "TEMPO RETAIL GAME WITH IPS PAL PATCH APPLIED  - WILL PLAY ON UK PAL 32X - BOXED",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 634,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377766317423?hash=item57f4a08d6f:g:-W0AAeSwaTtqCGkv",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=TEMPO%20RETAIL%20GAME%20WITH%20IPS%20PAL%20PATCH%20APPLIED%20%20%20%20WILL%20PLAY%20ON%20UK%20PAL%2032X%20%20%20BOXED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/-W0AAeSwaTtqCGkv/s-l225.jpg",
+   "listed": "2026-12-26T14:05:51.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-26T14:11:06+00:00"
+  },
+  {
    "id": "v1|407458043790|0",
    "title": "Pokemon Soul Silver Version DS used tested game in case working",
    "label": "🔥 Pokemon Gold / Silver",
@@ -8419,35 +8446,8 @@
    "offer_price": 16.14,
    "platform": "ps4",
    "time": "2026-12-02T19:09:05+00:00"
-  },
-  {
-   "id": "v1|860197777361|0",
-   "title": "Nintendo Gamecube Bundle - 60 Games Preinstalled. Wii System",
-   "label": "📦 60-game bundle at £1.33/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 80.0,
-   "value": 360,
-   "profit": 173.52,
-   "roi": 2.169,
-   "margin": 0.482,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 95,
-   "flags": [
-    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860197777361?hash=itemc847c86fd1:g:93cAAeSwCm5rEGmK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gamecube%20Bundle%20%20%2060%20Games%20Preinstalled%20%20Wii%20System&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/93cAAeSwCm5rEGmK/s-l225.jpg",
-   "listed": "2026-12-02T19:00:26.000Z",
-   "sell_costs": 106.48,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "gamecube",
-   "time": "2026-12-02T19:05:06+00:00"
   }
  ],
- "updated": "2026-12-26T14:10:26+00:00",
- "pushed": "2026-12-26T14:10:26+00:00"
+ "updated": "2026-12-26T14:11:06+00:00",
+ "pushed": "2026-12-26T14:11:06+00:00"
 }
