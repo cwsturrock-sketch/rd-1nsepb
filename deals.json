@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|287818548277|0",
+   "title": "Nintendo Fire Emblem: The Sacred Stones Game Boy Advance AGB-BE8P-EUR",
+   "label": "🔥 Fire Emblem (GBA)",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.99,
+   "value": 40,
+   "profit": 12.59,
+   "roi": 0.7,
+   "margin": 0.315,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 10,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 10 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287818548277?hash=item4303528435:g:g2oAAeSwqeNrMDpn",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Fire%20Emblem%20%20The%20Sacred%20Stones%20Game%20Boy%20Advance%20AGB%20BE8P%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/g2oAAeSwqeNrMDpn/s-l225.jpg",
+   "listed": "2026-12-26T22:09:39.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 45.0,
+   "market_n": 21,
+   "offer_price": 15.29,
+   "platform": "gameboy",
+   "time": "2026-12-26T22:13:06+00:00"
+  },
+  {
    "id": "v1|287818538532|0",
    "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA AGB-BZMP-EUR Cart Only",
    "label": "🔥 Zelda Minish Cap",
@@ -8420,36 +8450,8 @@
    "offer_price": 8.07,
    "platform": "ps2",
    "time": "2026-12-03T11:13:07+00:00"
-  },
-  {
-   "id": "v1|287776504121|0",
-   "title": "Sony PS Vita PCH-1003 Handheld Console Black Wi-Fi for PlayStation Vita",
-   "label": "🔥 PS Vita console",
-   "verdict": "🟢 BUY",
-   "cost": 27.94,
-   "value": 103.36999999999999,
-   "profit": 53.4,
-   "roi": 1.911,
-   "margin": 0.517,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 154,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £103"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287776504121?hash=item4300d0f939:g:OZ4AAeSw40drEU0R",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS%20Vita%20PCH%201003%20Handheld%20Console%20Black%20Wi%20Fi%20for%20PlayStation%20Vita&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/OZ4AAeSw40drEU0R/s-l225.jpg",
-   "listed": "2026-12-03T11:06:30.000Z",
-   "sell_costs": 22.03,
-   "market_p25": 103.36999999999999,
-   "market_n": 13,
-   "offer_price": 21.25,
-   "platform": "vita",
-   "time": "2026-12-03T11:11:06+00:00"
   }
  ],
- "updated": "2026-12-26T22:03:06+00:00",
- "pushed": "2026-12-26T22:03:06+00:00"
+ "updated": "2026-12-26T22:13:06+00:00",
+ "pushed": "2026-12-26T22:13:06+00:00"
 }
