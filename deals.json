@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|237277485838|0",
+   "title": "26x Commodore Amiga Cover Disks Bundle - Street Fighter II, Theme Park, AMOS",
+   "label": "📦 26-game bundle at £0.69/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.94,
+   "value": 104,
+   "profit": 29.35,
+   "roi": 1.636,
+   "margin": 0.282,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 243,
+   "flags": [
+    "⚠️ Bundle value is a guess (26 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/237277485838?hash=item373ed71b0e:g:~1MAAeSwMFNrMBaZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=26x%20Commodore%20Amiga%20Cover%20Disks%20Bundle%20%20%20Street%20Fighter%20II%20%20Theme%20Park%20%20AMOS&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/~1MAAeSwMFNrMBaZ/s-l225.jpg",
+   "listed": "2026-12-26T19:35:22.000Z",
+   "sell_costs": 56.71,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-26T19:39:04+00:00"
+  },
+  {
    "id": "v1|237277402886|0",
    "title": "Sony PlayStation 4 PS4 Home Console, Black, HDMI Connectivity",
    "label": "🔥 PS4 console",
@@ -8419,36 +8446,8 @@
    "offer_price": 1.44,
    "platform": "default",
    "time": "2026-12-02T21:55:04+00:00"
-  },
-  {
-   "id": "v1|860198129914|0",
-   "title": "Sony PlayStation 4 PS4 White Home Console Unit Only HDMI USB-A",
-   "label": "🔥 PS4 console",
-   "verdict": "🟢 BUY",
-   "cost": 33.99,
-   "value": 79.99,
-   "profit": 26.96,
-   "roi": 0.793,
-   "margin": 0.337,
-   "condition": "For parts or not working",
-   "seller_pct": 98.8,
-   "seller_score": 92,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860198129914?hash=itemc847cdd0fa:g:2ekAAeSwmVVrEJAR",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20White%20Home%20Console%20Unit%20Only%20HDMI%20USB%20A&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/2ekAAeSwmVVrEJAR/s-l225.jpg",
-   "listed": "2026-12-02T21:40:07.000Z",
-   "sell_costs": 19.04,
-   "market_p25": 79.99,
-   "market_n": 15,
-   "offer_price": 24.46,
-   "platform": "ps4",
-   "time": "2026-12-02T21:45:06+00:00"
   }
  ],
- "updated": "2026-12-26T19:29:04+00:00",
- "pushed": "2026-12-26T19:29:04+00:00"
+ "updated": "2026-12-26T19:39:04+00:00",
+ "pushed": "2026-12-26T19:39:04+00:00"
 }
