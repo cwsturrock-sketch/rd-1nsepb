@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|307353816079|0",
+   "title": "Pokemon Platinum (Cartridge Only) - Nintendo DS - Free P&P",
+   "label": "🔥 Pokemon Platinum",
+   "verdict": "🟡 CONSIDER",
+   "cost": 18.99,
+   "value": 38.5,
+   "profit": 10.28,
+   "roi": 0.541,
+   "margin": 0.267,
+   "condition": "Very Good",
+   "seller_pct": 99.4,
+   "seller_score": 175,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £72"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307353816079?hash=item478fb70c0f:g:nY8AAeSweipq~19F",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Platinum%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/nY8AAeSweipq~19F/s-l225.jpg",
+   "listed": "2026-12-26T12:40:00.000Z",
+   "sell_costs": 9.23,
+   "market_p25": 72.1,
+   "market_n": 18,
+   "offer_price": 16.14,
+   "platform": "ds",
+   "time": "2026-12-26T12:45:07+00:00"
+  },
+  {
    "id": "v1|227678693362|0",
    "title": "Sony PlayStation 4 Slim 500GB Console - Black",
    "label": "🔥 PS4 console",
@@ -8413,36 +8443,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-12-02T15:45:07+00:00"
-  },
-  {
-   "id": "v1|800993864537|0",
-   "title": "SEGA Mega Drive Ultimate Portable Handheld White/Black 80 Games, Jack",
-   "label": "📦 80-game bundle at £1.35/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 108.08,
-   "value": 480,
-   "profit": 240.08,
-   "roi": 2.221,
-   "margin": 0.5,
-   "condition": "Used",
-   "seller_pct": 95.8,
-   "seller_score": 415,
-   "flags": [
-    "⚠️ Seller trust low (95.8% · 415 reviews)",
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800993864537?hash=itemba7ef46b59:g:G50AAeSwC4FrEDlK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SEGA%20Mega%20Drive%20Ultimate%20Portable%20Handheld%20White%20Black%2080%20Games%20%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/G50AAeSwC4FrEDlK/s-l225.jpg",
-   "listed": "2026-12-02T15:29:46.000Z",
-   "sell_costs": 131.84,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 89.0,
-   "platform": "megadrive",
-   "time": "2026-12-02T15:35:05+00:00"
   }
  ],
- "updated": "2026-12-26T12:37:08+00:00",
- "pushed": "2026-12-26T12:37:08+00:00"
+ "updated": "2026-12-26T12:45:07+00:00",
+ "pushed": "2026-12-26T12:45:07+00:00"
 }
