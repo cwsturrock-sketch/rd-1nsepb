@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "id": "v1|206794082609|0",
+   "title": "Pokémon SoulSilver Version Nintendo DS Game Cartridge Only Tested & Working",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.7,
+   "value": 40.86,
+   "profit": 13.63,
+   "roi": 0.77,
+   "margin": 0.334,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 150,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £41"
+   ],
+   "url": "https://www.ebay.co.uk/itm/206794082609?hash=item3025e34931:g:aU0AAeSwTKBrMRIi",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20SoulSilver%20Version%20Nintendo%20DS%20Game%20Cartridge%20Only%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aU0AAeSwTKBrMRIi/s-l225.jpg",
+   "listed": "2026-12-27T13:27:55.000Z",
+   "sell_costs": 9.53,
+   "market_p25": 40.86,
+   "market_n": 15,
+   "offer_price": 12.75,
+   "platform": "ds",
+   "time": "2026-12-27T13:31:06+00:00"
+  },
+  {
    "id": "v1|206794074465|0",
    "title": "Pokémon HeartGold Version Nintendo DS Game Cartridge Only Tested & Working",
    "label": "🔥 Pokemon HeartGold",
@@ -8428,35 +8459,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-03T18:25:05+00:00"
-  },
-  {
-   "id": "v1|800998423709|0",
-   "title": "Nintendo Switch Console 32gb",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 68.38,
-   "value": 129.99,
-   "profit": 36.17,
-   "roi": 0.529,
-   "margin": 0.278,
-   "condition": "Used",
-   "seller_pct": 98.7,
-   "seller_score": 260,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800998423709?hash=itemba7f39fc9d:g:eQgAAeSwZNNrEaki",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%2032gb&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/eQgAAeSwZNNrEaki/s-l225.jpg",
-   "listed": "2026-12-03T17:39:43.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 129.99,
-   "market_n": 25,
-   "offer_price": 55.25,
-   "platform": "switch",
-   "time": "2026-12-03T17:45:05+00:00"
   }
  ],
- "updated": "2026-12-27T13:25:07+00:00",
- "pushed": "2026-12-27T13:25:07+00:00"
+ "updated": "2026-12-27T13:31:06+00:00",
+ "pushed": "2026-12-27T13:31:06+00:00"
 }
