@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801088772873|0",
+   "title": "Nintendo Fire Emblem Echoes: Shadows of Valentia 3DS PAL PEGI 12 MPN",
+   "label": "🔥 Fire Emblem Echoes",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.06,
+   "value": 40,
+   "profit": 13.52,
+   "roi": 0.792,
+   "margin": 0.338,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 1 reviews)",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 14 current UK listings start at £43"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801088772873?hash=itemba849c9b09:g:fXwAAeSwnKVrMRUo",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Fire%20Emblem%20Echoes%20%20Shadows%20of%20Valentia%203DS%20PAL%20PEGI%2012%20MPN&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/fXwAAeSwnKVrMRUo/s-l225.jpg",
+   "listed": "2026-12-27T13:41:26.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 42.94,
+   "market_n": 14,
+   "offer_price": 13.73,
+   "platform": "3ds",
+   "time": "2026-12-27T13:45:05+00:00"
+  },
+  {
    "id": "v1|206794082609|0",
    "title": "Pokémon SoulSilver Version Nintendo DS Game Cartridge Only Tested & Working",
    "label": "🔥 Pokemon SoulSilver",
@@ -8432,35 +8461,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-03T18:25:05+00:00"
-  },
-  {
-   "id": "v1|257884070911|0",
-   "title": "Pokémon Go Premium Raid Passes X45/READ DESCRIPTION",
-   "label": "📦 45-game bundle at £0.36/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.25,
-   "value": 180,
-   "profit": 87.81,
-   "roi": 5.404,
-   "margin": 0.488,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (45 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257884070911?hash=item3c0b16a3ff:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X45%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-03T18:20:32.000Z",
-   "sell_costs": 75.94,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-03T18:25:05+00:00"
   }
  ],
- "updated": "2026-12-27T13:43:04+00:00",
- "pushed": "2026-12-27T13:43:04+00:00"
+ "updated": "2026-12-27T13:45:05+00:00",
+ "pushed": "2026-12-27T13:45:05+00:00"
 }
