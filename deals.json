@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|198895512606|0",
+   "title": "Sony PSP-1003 Handheld Console White Wi-Fi PAL Region 32MB (2005)",
+   "label": "🔥 PSP console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.36,
+   "value": 45.239999999999995,
+   "profit": 11.29,
+   "roi": 0.583,
+   "margin": 0.25,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 296,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £45"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198895512606?hash=item2e4f18ac1e:g:ywsAAeSwX~FrMSh8",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%201003%20Handheld%20Console%20White%20Wi%20Fi%20PAL%20Region%2032MB%20%202005%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/ywsAAeSwX~FrMSh8/s-l225.jpg",
+   "listed": "2026-12-27T15:04:14.000Z",
+   "sell_costs": 14.59,
+   "market_p25": 45.239999999999995,
+   "market_n": 18,
+   "offer_price": 16.46,
+   "platform": "psp",
+   "time": "2026-12-27T15:09:06+00:00"
+  },
+  {
    "id": "v1|147745909749|0",
    "title": "Nintendo Wii U 32GB Home Console ONLY PAL HDMI Wi‑Fi 1080p WUP-101(03)",
    "label": "🔥 Wii U console",
@@ -8434,35 +8461,8 @@
    "offer_price": 44.8,
    "platform": "switch",
    "time": "2026-12-03T19:07:06+00:00"
-  },
-  {
-   "id": "v1|820431552455|0",
-   "title": "Sony PlayStation PS one Console White PAL Region SCPH-102 Sony PlayStation 1",
-   "label": "🔥 PS1 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 12.04,
-   "value": 34.99,
-   "profit": 9.67,
-   "roi": 0.803,
-   "margin": 0.276,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 21,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £35"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820431552455?hash=itembf0587ffc7:g:8EsAAeSwtVlrEbQF",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20PS%20one%20Console%20White%20PAL%20Region%20SCPH%20102%20Sony%20PlayStation%201&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8EsAAeSwtVlrEbQF/s-l225.jpg",
-   "listed": "2026-12-03T18:26:38.000Z",
-   "sell_costs": 13.28,
-   "market_p25": 34.99,
-   "market_n": 8,
-   "offer_price": 7.36,
-   "platform": "ps1",
-   "time": "2026-12-03T18:31:07+00:00"
   }
  ],
- "updated": "2026-12-27T15:03:04+00:00",
- "pushed": "2026-12-27T15:03:04+00:00"
+ "updated": "2026-12-27T15:09:06+00:00",
+ "pushed": "2026-12-27T15:09:06+00:00"
 }
