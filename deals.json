@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407460307901|0",
+   "title": "FIFA 16,18,19 game bundle",
+   "label": "📦 19-game bundle at £0.89/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.87,
+   "value": 76,
+   "profit": 9.5,
+   "roi": 0.563,
+   "margin": 0.125,
+   "condition": "New",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "⚠️ Bundle value is a guess (19 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407460307901?hash=item5ede86e3bd:g:TLgAAeSwAQlrMXbF",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=FIFA%2016%2018%2019%20game%20bundle&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/TLgAAeSwAQlrMXbF/s-l225.jpg",
+   "listed": "2026-12-27T20:37:19.000Z",
+   "sell_costs": 49.63,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 11.45,
+   "platform": "default",
+   "time": "2026-12-27T20:41:05+00:00"
+  },
+  {
    "id": "v1|198895907441|0",
    "title": "New Nintendo 2DS XL Pikachu Edition – Original Pokémon Collector’s Box",
    "label": "🔥 New Nintendo 2DS XL",
@@ -8432,37 +8460,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-12-04T19:26:07+00:00"
-  },
-  {
-   "id": "v1|307317057228|0",
-   "title": "Pokemon SoulSilver (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon SoulSilver",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 59.49999999999999,
-   "profit": 25.59,
-   "roi": 1.164,
-   "margin": 0.43,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 126,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £86"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307317057228?hash=item478d8626cc:g:qd0AAeSw5YJqSWGm",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20SoulSilver%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qd0AAeSw5YJqSWGm/s-l225.jpg",
-   "listed": "2026-12-03T21:21:51.000Z",
-   "sell_costs": 11.92,
-   "market_p25": 86.49,
-   "market_n": 24,
-   "offer_price": 18.69,
-   "platform": "ds",
-   "time": "2026-12-03T21:25:08+00:00"
   }
  ],
- "updated": "2026-12-27T20:31:06+00:00",
- "pushed": "2026-12-27T20:31:06+00:00"
+ "updated": "2026-12-27T20:41:05+00:00",
+ "pushed": "2026-12-27T20:41:05+00:00"
 }
