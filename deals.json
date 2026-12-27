@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801088021621|0",
+   "title": "Huge Games Job Lot x36 Xbox Original/360 PS3 PS4 Mega Drive PC PSP DS Bundle",
+   "label": "📦 36-game bundle at £1.28/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 46.01,
+   "value": 144,
+   "profit": 31.16,
+   "roi": 0.677,
+   "margin": 0.216,
+   "condition": "Good",
+   "seller_pct": 98.9,
+   "seller_score": 87,
+   "flags": [
+    "⚠️ Bundle value is a guess (36 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801088021621?hash=itemba84912475:g:gh4AAeSwk~drMNK9",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Huge%20Games%20Job%20Lot%20x36%20Xbox%20Original%20360%20PS3%20PS4%20Mega%20Drive%20PC%20PSP%20DS%20Bundle&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gh4AAeSwk~drMNK9/s-l225.jpg",
+   "listed": "2026-12-27T09:00:24.000Z",
+   "sell_costs": 66.83,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 35.95,
+   "platform": "ds",
+   "time": "2026-12-27T09:05:05+00:00"
+  },
+  {
    "id": "v1|960355503808|0",
    "title": "Nintendo Switch V2 Handheld Console 32GB Tablet Only -  Mint Condition ✅",
    "label": "🔥 Nintendo Switch console",
@@ -8430,35 +8457,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-03T12:49:05+00:00"
-  },
-  {
-   "id": "v1|820430319754|0",
-   "title": "Nintendo Switch Lite Grey Handheld System HDH-001 32GB PAL 2020",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟢 BUY",
-   "cost": 27.93,
-   "value": 87.99,
-   "profit": 40.0,
-   "roi": 1.432,
-   "margin": 0.455,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 315,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 30 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820430319754?hash=itembf0575308a:g:0ecAAeSwyLNrEWLq",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Grey%20Handheld%20System%20HDH%20001%2032GB%20PAL%202020&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/0ecAAeSwyLNrEWLq/s-l225.jpg",
-   "listed": "2026-12-03T12:40:52.000Z",
-   "sell_costs": 20.06,
-   "market_p25": 87.99,
-   "market_n": 30,
-   "offer_price": 21.24,
-   "platform": "switch",
-   "time": "2026-12-03T12:45:06+00:00"
   }
  ],
- "updated": "2026-12-27T08:55:05+00:00",
- "pushed": "2026-12-27T08:55:05+00:00"
+ "updated": "2026-12-27T09:05:05+00:00",
+ "pushed": "2026-12-27T09:05:05+00:00"
 }
