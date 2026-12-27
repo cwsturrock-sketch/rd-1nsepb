@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801088437528|0",
+   "title": "Nintendo Switch Handheld System Console with Neon Blue/Red Joy-Con & Dock",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 71.68,
+   "value": 130,
+   "profit": 32.88,
+   "roi": 0.459,
+   "margin": 0.253,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 3,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 3 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801088437528?hash=itemba84977d18:g:H3gAAeSwYoNrMPj8",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20System%20Console%20with%20Neon%20Blue%20Red%20Joy%20Con%20%20%20Dock&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/H3gAAeSwYoNrMPj8/s-l225.jpg",
+   "listed": "2026-12-27T11:40:49.000Z",
+   "sell_costs": 25.44,
+   "market_p25": 130.4,
+   "market_n": 26,
+   "offer_price": 58.05,
+   "platform": "switch",
+   "time": "2026-12-27T11:45:06+00:00"
+  },
+  {
    "id": "v1|147745747704|0",
    "title": "BLOX FRUITS | CHRISTMAS Chromatic box - 50x rolls  | CHEAPEST 🔥",
    "label": "📦 50-game bundle at £1.13/game",
@@ -8421,38 +8450,8 @@
    "offer_price": 40.38,
    "platform": "switch",
    "time": "2026-12-03T13:51:05+00:00"
-  },
-  {
-   "id": "v1|407408017790|0",
-   "title": "Nintendo Switch Handheld System Console Tablet, Grey, USB-C Connectivity",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 39.0,
-   "value": 129.99,
-   "profit": 65.55,
-   "roi": 1.681,
-   "margin": 0.504,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 14,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 14 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £130"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407408017790?hash=item5edb69017e:g:chQAAeSwE6drEW-e",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20System%20Console%20Tablet%20%20Grey%20%20USB%20C%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/chQAAeSwE6drEW-e/s-l225.jpg",
-   "listed": "2026-12-03T13:35:07.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 129.99,
-   "market_n": 25,
-   "offer_price": 30.65,
-   "platform": "switch",
-   "time": "2026-12-03T13:41:06+00:00"
   }
  ],
- "updated": "2026-12-27T11:43:04+00:00",
- "pushed": "2026-12-27T11:43:04+00:00"
+ "updated": "2026-12-27T11:45:06+00:00",
+ "pushed": "2026-12-27T11:45:06+00:00"
 }
