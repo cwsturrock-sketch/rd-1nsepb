@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147745747704|0",
+   "title": "BLOX FRUITS | CHRISTMAS Chromatic box - 50x rolls  | CHEAPEST 🔥",
+   "label": "📦 50-game bundle at £1.13/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 56.43,
+   "value": 200,
+   "profit": 62.57,
+   "roi": 1.109,
+   "margin": 0.313,
+   "condition": "New",
+   "seller_pct": 99.4,
+   "seller_score": 189,
+   "flags": [
+    "⚠️ Bundle value is a guess (50 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147745747704?hash=item22665532f8:g:p1wAAeSwiHprMN49",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=BLOX%20FRUITS%20%20%20CHRISTMAS%20Chromatic%20box%20%20%2050x%20rolls%20%20%20%20CHEAPEST%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/p1wAAeSwiHprMN49/s-l225.jpg",
+   "listed": "2026-12-27T09:48:13.000Z",
+   "sell_costs": 81.0,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2026-12-27T09:53:04+00:00"
+  },
+  {
    "id": "v1|801088157893|0",
    "title": "Huge Games Job Lot x36 Xbox Original/360 PS3 PS4 Mega Drive PC PSP DS Bundle",
    "label": "📦 36-game bundle at £1.28/game",
@@ -8424,39 +8451,8 @@
    "offer_price": 30.65,
    "platform": "switch",
    "time": "2026-12-03T13:41:06+00:00"
-  },
-  {
-   "id": "v1|198785771582|497684672380",
-   "title": "Metroid Fusion/Metroid: Zero Mission",
-   "label": "Metroid Zero Mission",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.0,
-   "value": 29.4,
-   "profit": 10.34,
-   "roi": 0.94,
-   "margin": 0.352,
-   "condition": "New",
-   "seller_pct": 97.3,
-   "seller_score": 270,
-   "flags": [
-    "⚠️ Seller trust low (97.3% · 270 reviews)",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £29"
-   ],
-   "url": "https://www.ebay.co.uk/itm/198785771582?_skw=Metroid+Zero+Mission&hash=item2e488e283e:g:IGIAAeSw-hpq8zzX",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/IGIAAeSw-hpq8zzX/s-l225.jpg",
-   "listed": "2026-11-10T15:56:23.000Z",
-   "sell_costs": 8.06,
-   "market_p25": 29.4,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-03T13:13:46+00:00"
   }
  ],
- "updated": "2026-12-27T09:51:04+00:00",
- "pushed": "2026-12-27T09:51:04+00:00"
+ "updated": "2026-12-27T09:53:04+00:00",
+ "pushed": "2026-12-27T09:53:04+00:00"
 }
