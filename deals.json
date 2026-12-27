@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147745909749|0",
+   "title": "Nintendo Wii U 32GB Home Console ONLY PAL HDMI Wi‑Fi 1080p WUP-101(03)",
+   "label": "🔥 Wii U console",
+   "verdict": "🟢 BUY",
+   "cost": 25.0,
+   "value": 60,
+   "profit": 18.52,
+   "roi": 0.741,
+   "margin": 0.309,
+   "condition": "Used",
+   "seller_pct": 98.5,
+   "seller_score": 3450,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £69"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147745909749?hash=item226657abf5:g:jLYAAeSwAHprMR1R",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%2032GB%20Home%20Console%20ONLY%20PAL%20HDMI%20Wi%20Fi%201080p%20WUP%20101%2003%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jLYAAeSwAHprMR1R/s-l225.jpg",
+   "listed": "2026-12-27T14:16:19.000Z",
+   "sell_costs": 16.48,
+   "market_p25": 69.07000000000001,
+   "market_n": 18,
+   "offer_price": null,
+   "platform": "wii u",
+   "time": "2026-12-27T14:21:09+00:00"
+  },
+  {
    "id": "v1|801088772873|0",
    "title": "Nintendo Fire Emblem Echoes: Shadows of Valentia 3DS PAL PEGI 12 MPN",
    "label": "🔥 Fire Emblem Echoes",
@@ -8434,35 +8461,8 @@
    "offer_price": 7.36,
    "platform": "ps1",
    "time": "2026-12-03T18:31:07+00:00"
-  },
-  {
-   "id": "v1|257884071261|0",
-   "title": "Pokémon Go Premium Raid Passes X75/READ DESCRIPTION",
-   "label": "📦 75-game bundle at £0.32/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 23.68,
-   "value": 300,
-   "profit": 170.02,
-   "roi": 7.18,
-   "margin": 0.567,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 2203,
-   "flags": [
-    "⚠️ Bundle value is a guess (75 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257884071261?hash=item3c0b16a55d:g:YgMAAeSwi01rDsJD",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20Go%20Premium%20Raid%20Passes%20X75%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YgMAAeSwi01rDsJD/s-l225.jpg",
-   "listed": "2026-12-03T18:20:58.000Z",
-   "sell_costs": 106.3,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-03T18:25:05+00:00"
   }
  ],
- "updated": "2026-12-27T14:17:05+00:00",
- "pushed": "2026-12-27T14:17:05+00:00"
+ "updated": "2026-12-27T14:21:09+00:00",
+ "pushed": "2026-12-27T14:21:09+00:00"
 }
