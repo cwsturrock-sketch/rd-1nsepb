@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|336966900658|0",
+   "title": "Sony PlayStation 4 500 GB Console White UNTESTED",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 43.75,
+   "value": 82.25,
+   "profit": 19.17,
+   "roi": 0.438,
+   "margin": 0.233,
+   "condition": "For parts or not working",
+   "seller_pct": 99.0,
+   "seller_score": 677,
+   "flags": [
+    "⚠️ Untested",
+    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336966900658?hash=item4e74cadbb2:g:DfoAAeSwGWxrMqJ-",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20500%20GB%20Console%20White%20UNTESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DfoAAeSwGWxrMqJ-/s-l225.jpg",
+   "listed": "2026-12-28T17:56:27.000Z",
+   "sell_costs": 19.33,
+   "market_p25": 82.25,
+   "market_n": 12,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-28T18:01:05+00:00"
+  },
+  {
    "id": "v1|336966899088|0",
    "title": "44 x Joblot PC Games Retro Classic Gaming Bundle",
    "label": "📦 44-game bundle at £0.69/game",
@@ -8424,36 +8452,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-05T10:57:04+00:00"
-  },
-  {
-   "id": "v1|237229074668|0",
-   "title": "Nintendo Switch OLED console Tablet Only HEG001  518402",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟢 BUY",
-   "cost": 83.65,
-   "value": 171.69,
-   "profit": 57.26,
-   "roi": 0.685,
-   "margin": 0.334,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 7081,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £172"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237229074668?hash=item373bf468ec:g:WLgAAeSwvulq-Neh",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20console%20Tablet%20Only%20HEG001%20%20518402&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/WLgAAeSwvulq-Neh/s-l225.jpg",
-   "listed": "2026-12-05T10:43:21.000Z",
-   "sell_costs": 30.78,
-   "market_p25": 171.69,
-   "market_n": 20,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-05T10:49:07+00:00"
   }
  ],
- "updated": "2026-12-28T17:59:05+00:00",
- "pushed": "2026-12-28T17:59:05+00:00"
+ "updated": "2026-12-28T18:01:05+00:00",
+ "pushed": "2026-12-28T18:01:05+00:00"
 }
