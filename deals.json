@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168954313395|0",
+   "title": "PC CD/DVD-ROM Game bundle Joblot x 57 some doubles ",
+   "label": "📦 57-game bundle at £0.65/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 37.1,
+   "value": 228,
+   "profit": 102.82,
+   "roi": 2.771,
+   "margin": 0.451,
+   "condition": "Good",
+   "seller_pct": 99.5,
+   "seller_score": 448,
+   "flags": [
+    "⚠️ Bundle value is a guess (57 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168954313395?hash=item2756763ab3:g:GZUAAeSwS2RrMsXo",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PC%20CD%20DVD%20ROM%20Game%20bundle%20Joblot%20x%2057%20some%20doubles%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/GZUAAeSwS2RrMsXo/s-l225.jpg",
+   "listed": "2026-12-28T20:30:51.000Z",
+   "sell_costs": 88.08,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 27.11,
+   "platform": "default",
+   "time": "2026-12-28T20:35:06+00:00"
+  },
+  {
    "id": "v1|307357834128|0",
    "title": "Sony PlayStation 4 Home Console Black with HDMI Connectivity",
    "label": "🔥 PS4 console",
@@ -8425,35 +8452,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-12-05T22:39:09+00:00"
-  },
-  {
-   "id": "v1|801007826191|0",
-   "title": "Advent Calendar 25 Games Multiplayer (PAL) PEGI 3 Nintendo Switch 2021",
-   "label": "📦 25-game bundle at £0.44/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.91,
-   "value": 100,
-   "profit": 33.39,
-   "roi": 3.06,
-   "margin": 0.334,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 478,
-   "flags": [
-    "⚠️ Bundle value is a guess (25 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801007826191?hash=itemba7fc9750f:g:LawAAeSwz7ZrFIaB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Advent%20Calendar%2025%20Games%20Multiplayer%20%20PAL%20%20PEGI%203%20Nintendo%20Switch%202021&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/LawAAeSwz7ZrFIaB/s-l225.jpg",
-   "listed": "2026-12-05T21:48:37.000Z",
-   "sell_costs": 55.7,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-05T21:53:05+00:00"
   }
  ],
- "updated": "2026-12-28T20:25:07+00:00",
- "pushed": "2026-12-28T20:25:07+00:00"
+ "updated": "2026-12-28T20:35:06+00:00",
+ "pushed": "2026-12-28T20:35:06+00:00"
 }
