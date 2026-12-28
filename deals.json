@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336966899088|0",
+   "title": "44 x Joblot PC Games Retro Classic Gaming Bundle",
+   "label": "📦 44-game bundle at £0.69/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.47,
+   "value": 176,
+   "profit": 70.6,
+   "roi": 2.317,
+   "margin": 0.401,
+   "condition": "Very Good",
+   "seller_pct": 99.7,
+   "seller_score": 2302,
+   "flags": [
+    "⚠️ Bundle value is a guess (44 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336966899088?hash=item4e74cad590:g:VPYAAeSwur9rMqFG",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=44%20x%20Joblot%20PC%20Games%20Retro%20Classic%20Gaming%20Bundle&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/VPYAAeSwur9rMqFG/s-l225.jpg",
+   "listed": "2026-12-28T17:54:22.000Z",
+   "sell_costs": 74.93,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 21.22,
+   "platform": "default",
+   "time": "2026-12-28T17:59:05+00:00"
+  },
+  {
    "id": "v1|960360486078|0",
    "title": "Sony PlayStation 4 PS4 500GB Black Console PAL 1080p Wi-Fi CUH-1004A",
    "label": "🔥 PS4 console",
@@ -8425,37 +8452,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-05T10:49:07+00:00"
-  },
-  {
-   "id": "v1|267864101728|0",
-   "title": "Zelda 7 in 1 Collection Gameboy Advance gba Minish cap oracle seasons ages",
-   "label": "🔥 Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 17.99,
-   "value": 50,
-   "profit": 21.31,
-   "roi": 1.185,
-   "margin": 0.426,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 6478,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £66"
-   ],
-   "url": "https://www.ebay.co.uk/itm/267864101728?hash=item3e5df1d360:g:yoYAAeSwID1rE9Hj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Zelda%207%20in%201%20Collection%20Gameboy%20Advance%20gba%20Minish%20cap%20oracle%20seasons%20ages&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/yoYAAeSwID1rE9Hj/s-l225.jpg",
-   "listed": "2026-12-05T09:02:51.000Z",
-   "sell_costs": 10.7,
-   "market_p25": 66.04,
-   "market_n": 16,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-12-05T09:39:54+00:00"
   }
  ],
- "updated": "2026-12-28T17:53:04+00:00",
- "pushed": "2026-12-28T17:53:04+00:00"
+ "updated": "2026-12-28T17:59:05+00:00",
+ "pushed": "2026-12-28T17:59:05+00:00"
 }
