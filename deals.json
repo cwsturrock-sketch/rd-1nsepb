@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|147747457285|0",
+   "title": "Midas Interactive Sony PS1 Family Games Compendium 20 Games PAL 3+ 2001",
+   "label": "📦 20-game bundle at £0.53/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 10.53,
+   "value": 80,
+   "profit": 18.83,
+   "roi": 1.788,
+   "margin": 0.235,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 80,
+   "flags": [
+    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/147747457285?hash=item22666f4905:g:dH4AAeSwHzVrMqTm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Midas%20Interactive%20Sony%20PS1%20Family%20Games%20Compendium%2020%20Games%20PAL%203%20%202001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/dH4AAeSwHzVrMqTm/s-l225.jpg",
+   "listed": "2026-12-28T18:06:50.000Z",
+   "sell_costs": 50.64,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "ps1",
+   "time": "2026-12-28T18:11:05+00:00"
+  },
+  {
    "id": "v1|336966900658|0",
    "title": "Sony PlayStation 4 500 GB Console White UNTESTED",
    "label": "🔥 PS4 console",
@@ -8425,35 +8452,8 @@
    "offer_price": 17.82,
    "platform": "gameboy",
    "time": "2026-12-05T11:39:05+00:00"
-  },
-  {
-   "id": "v1|840194156716|0",
-   "title": "Commodore 64 / 128 C64 Joblot Game Bundle - 24x Game Cassettes",
-   "label": "📦 24-game bundle at £0.93/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 22.25,
-   "value": 96,
-   "profit": 19.06,
-   "roi": 0.857,
-   "margin": 0.199,
-   "condition": "Good",
-   "seller_pct": 99.9,
-   "seller_score": 5738,
-   "flags": [
-    "⚠️ Bundle value is a guess (24 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840194156716?hash=itemc39f7968ac:g:AYoAAeSwZK1p-xeS",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Commodore%2064%20%20%20128%20C64%20Joblot%20Game%20Bundle%20%20%2024x%20Game%20Cassettes&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/AYoAAeSwZK1p-xeS/s-l225.jpg",
-   "listed": "2026-12-05T10:52:44.000Z",
-   "sell_costs": 54.69,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-05T10:57:04+00:00"
   }
  ],
- "updated": "2026-12-28T18:01:05+00:00",
- "pushed": "2026-12-28T18:01:05+00:00"
+ "updated": "2026-12-28T18:11:05+00:00",
+ "pushed": "2026-12-28T18:11:05+00:00"
 }
