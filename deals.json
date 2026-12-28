@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|407462540010|0",
+   "title": "Nintendo Switch Handheld System Console Tablet Only Black USB-C",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 45.24,
+   "value": 120.0,
+   "profit": 50.6,
+   "roi": 1.118,
+   "margin": 0.422,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 2 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407462540010?hash=item5edea8f2ea:g:4H8AAeSwVyVrMtxo",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20System%20Console%20Tablet%20Only%20Black%20USB%20C&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/4H8AAeSwVyVrMtxo/s-l225.jpg",
+   "listed": "2026-12-28T22:04:54.000Z",
+   "sell_costs": 24.16,
+   "market_p25": 120.0,
+   "market_n": 23,
+   "offer_price": 35.95,
+   "platform": "switch",
+   "time": "2026-12-28T22:09:05+00:00"
+  },
+  {
    "id": "v1|168954313395|0",
    "title": "PC CD/DVD-ROM Game bundle Joblot x 57 some doubles ",
    "label": "📦 57-game bundle at £0.65/game",
@@ -8423,37 +8452,8 @@
    "platform": "switch",
    "source": "sweep",
    "time": "2026-12-06T20:16:00+00:00"
-  },
-  {
-   "id": "v1|307320387288|0",
-   "title": "Pokemon HeartGold (Cartridge Only) - Nintendo DS - Free P&P",
-   "label": "🔥 Pokemon HeartGold",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.99,
-   "value": 59.49999999999999,
-   "profit": 25.59,
-   "roi": 1.164,
-   "margin": 0.43,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 128,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £107"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307320387288?hash=item478db8f6d8:g:mK4AAeSwUD9qSB-H",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20HeartGold%20%20Cartridge%20Only%20%20%20%20Nintendo%20DS%20%20%20Free%20P%20P&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/mK4AAeSwUD9qSB-H/s-l225.jpg",
-   "listed": "2026-12-05T22:35:08.000Z",
-   "sell_costs": 11.92,
-   "market_p25": 106.77,
-   "market_n": 16,
-   "offer_price": 18.69,
-   "platform": "ds",
-   "time": "2026-12-05T22:39:09+00:00"
   }
  ],
- "updated": "2026-12-28T21:59:04+00:00",
- "pushed": "2026-12-28T21:59:04+00:00"
+ "updated": "2026-12-28T22:09:05+00:00",
+ "pushed": "2026-12-28T22:09:05+00:00"
 }
