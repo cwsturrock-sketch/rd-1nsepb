@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|307357834128|0",
+   "title": "Sony PlayStation 4 Home Console Black with HDMI Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.47,
+   "value": 82.25,
+   "profit": 29.45,
+   "roi": 0.88,
+   "margin": 0.358,
+   "condition": "For parts or not working",
+   "seller_pct": 97.4,
+   "seller_score": 166,
+   "flags": [
+    "⚠️ Seller trust low (97.4% · 166 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307357834128?hash=item478ff45b90:g:SJ0AAeSwOglrMsGu",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Home%20Console%20Black%20with%20HDMI%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/SJ0AAeSwOglrMsGu/s-l225.jpg",
+   "listed": "2026-12-28T20:08:50.000Z",
+   "sell_costs": 19.33,
+   "market_p25": 82.25,
+   "market_n": 12,
+   "offer_price": 24.02,
+   "platform": "ps4",
+   "time": "2026-12-28T20:13:06+00:00"
+  },
+  {
    "id": "v1|336966915684|0",
    "title": "34 x Joblot PC Games Retro Classic Gaming Bundle Mystery Detective Hidden Mystic",
    "label": "📦 34-game bundle at £0.90/game",
@@ -8423,35 +8452,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-05T21:53:05+00:00"
-  },
-  {
-   "id": "v1|227648019232|0",
-   "title": "megadrive 32x Shell",
-   "label": "📦 32-game bundle at £1.43/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.67,
-   "value": 192,
-   "profit": 75.35,
-   "roi": 1.65,
-   "margin": 0.392,
-   "condition": "Like New",
-   "seller_pct": 100.0,
-   "seller_score": 1065,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227648019232?hash=item3500e11b20:g:8sEAAeSwoG9rE~0G",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=megadrive%2032x%20Shell&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8sEAAeSwoG9rE~0G/s-l225.jpg",
-   "listed": "2026-12-05T12:02:54.000Z",
-   "sell_costs": 70.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 35.95,
-   "platform": "megadrive",
-   "time": "2026-12-05T12:07:07+00:00"
   }
  ],
- "updated": "2026-12-28T20:01:05+00:00",
- "pushed": "2026-12-28T20:01:05+00:00"
+ "updated": "2026-12-28T20:13:06+00:00",
+ "pushed": "2026-12-28T20:13:06+00:00"
 }
