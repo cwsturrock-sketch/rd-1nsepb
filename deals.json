@@ -1,6 +1,60 @@
 {
  "deals": [
   {
+   "id": "v1|336966915684|0",
+   "title": "34 x Joblot PC Games Retro Classic Gaming Bundle Mystery Detective Hidden Mystic",
+   "label": "📦 34-game bundle at £0.90/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 30.47,
+   "value": 136,
+   "profit": 40.72,
+   "roi": 1.336,
+   "margin": 0.299,
+   "condition": "Very Good",
+   "seller_pct": 99.7,
+   "seller_score": 2308,
+   "flags": [
+    "⚠️ Bundle value is a guess (34 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336966915684?hash=item4e74cb1664:g:DZQAAeSwMWVrMqTE",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=34%20x%20Joblot%20PC%20Games%20Retro%20Classic%20Gaming%20Bundle%20Mystery%20Detective%20Hidden%20Mystic&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/DZQAAeSwMWVrMqTE/s-l225.jpg",
+   "listed": "2026-12-28T18:09:23.000Z",
+   "sell_costs": 64.81,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 21.22,
+   "platform": "default",
+   "time": "2026-12-28T18:13:06+00:00"
+  },
+  {
+   "id": "v1|198897956170|0",
+   "title": "Nintendo Switch HAC-001 Console 32GB 720p Neon Red/Blue Joy-Con 2018",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 61.28,
+   "value": 120.0,
+   "profit": 34.56,
+   "roi": 0.564,
+   "margin": 0.288,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 420,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £120"
+   ],
+   "url": "https://www.ebay.co.uk/itm/198897956170?hash=item2e4f3df54a:g:LTkAAeSwSaJrMqVj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Console%2032GB%20720p%20Neon%20Red%20Blue%20Joy%20Con%202018&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/LTkAAeSwSaJrMqVj/s-l225.jpg",
+   "listed": "2026-12-28T18:08:32.000Z",
+   "sell_costs": 24.16,
+   "market_p25": 120.0,
+   "market_n": 23,
+   "offer_price": 49.21,
+   "platform": "switch",
+   "time": "2026-12-28T18:13:06+00:00"
+  },
+  {
    "id": "v1|147747457285|0",
    "title": "Midas Interactive Sony PS1 Family Games Compendium 20 Games PAL 3+ 2001",
    "label": "📦 20-game bundle at £0.53/game",
@@ -8396,64 +8450,8 @@
    "offer_price": 35.95,
    "platform": "megadrive",
    "time": "2026-12-05T12:07:07+00:00"
-  },
-  {
-   "id": "v1|407412721842|0",
-   "title": "Sony PlayStation 4 PS4 Console Black Only ! UNTESTED !",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 42.31,
-   "value": 85.35000000000001,
-   "profit": 23.32,
-   "roi": 0.551,
-   "margin": 0.273,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 155,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £85"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407412721842?hash=item5edbb0c8b2:g:7-YAAeSwLolrE~s6",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20Black%20Only%20%20%20UNTESTED%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/7-YAAeSwLolrE~s6/s-l225.jpg",
-   "listed": "2026-12-05T11:54:58.000Z",
-   "sell_costs": 19.72,
-   "market_p25": 85.35000000000001,
-   "market_n": 13,
-   "offer_price": 31.54,
-   "platform": "ps4",
-   "time": "2026-12-05T11:59:06+00:00"
-  },
-  {
-   "id": "v1|336930125658|0",
-   "title": "The Legend of Zelda: The Minish Cap Nintendo Game Boy Advance GBA PAL Genuine",
-   "label": "🔥 Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 20.96,
-   "value": 50,
-   "profit": 18.34,
-   "roi": 0.875,
-   "margin": 0.367,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 947,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £66"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336930125658?hash=item4e7299b75a:g:8GEAAeSwoqlrE~ao",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo%20Game%20Boy%20Advance%20GBA%20PAL%20Genuine&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8GEAAeSwoqlrE~ao/s-l225.jpg",
-   "listed": "2026-12-05T11:35:35.000Z",
-   "sell_costs": 10.7,
-   "market_p25": 66.04,
-   "market_n": 16,
-   "offer_price": 17.82,
-   "platform": "gameboy",
-   "time": "2026-12-05T11:39:05+00:00"
   }
  ],
- "updated": "2026-12-28T18:11:05+00:00",
- "pushed": "2026-12-28T18:11:05+00:00"
+ "updated": "2026-12-28T18:13:06+00:00",
+ "pushed": "2026-12-28T18:13:06+00:00"
 }
