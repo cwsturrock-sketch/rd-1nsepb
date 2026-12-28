@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|960360486078|0",
+   "title": "Sony PlayStation 4 PS4 500GB Black Console PAL 1080p Wi-Fi CUH-1004A",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.31,
+   "value": 82.25,
+   "profit": 20.61,
+   "roi": 0.487,
+   "margin": 0.251,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 3,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 3 reviews)",
+    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960360486078?hash=itemdf99f214be:g:fHYAAeSwF4lrMoEe",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20500GB%20Black%20Console%20PAL%201080p%20Wi%20Fi%20CUH%201004A&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/fHYAAeSwF4lrMoEe/s-l225.jpg",
+   "listed": "2026-12-28T15:35:26.000Z",
+   "sell_costs": 19.33,
+   "market_p25": 82.25,
+   "market_n": 12,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-28T15:39:06+00:00"
+  },
+  {
    "id": "v1|287821388187|0",
    "title": "Nintendo Switch 2 Dock Black USB-C for Nintendo Switch Console/TV",
    "label": "🔥 Nintendo Switch console",
@@ -8426,37 +8454,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-12-05T09:39:54+00:00"
-  },
-  {
-   "id": "v1|307319016744|0",
-   "title": "Nintendo Gameboy Advance GBA Game Cart Zelda Four Swords Tested & Working",
-   "label": "🔥 Zelda Four Swords Adventures",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.0,
-   "value": 40,
-   "profit": 9.58,
-   "roi": 0.456,
-   "margin": 0.239,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 6218,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £86"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307319016744?hash=item478da40d28:g:GlYAAeSwVH1rEDuI",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gameboy%20Advance%20GBA%20Game%20Cart%20Zelda%20Four%20Swords%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/GlYAAeSwVH1rEDuI/s-l225.jpg",
-   "listed": "2026-12-04T23:14:16.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 85.99,
-   "market_n": 20,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-12-04T23:19:05+00:00"
   }
  ],
- "updated": "2026-12-28T15:33:04+00:00",
- "pushed": "2026-12-28T15:33:04+00:00"
+ "updated": "2026-12-28T15:39:06+00:00",
+ "pushed": "2026-12-28T15:39:06+00:00"
 }
