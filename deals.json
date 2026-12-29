@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377774925451|0",
+   "title": "32X STRIKERS - NEW HOMEBREW GAME FOR 32X  - PAL - FULLY BOXED + TESTED",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 637,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377774925451?hash=item57f523e68b:g:8gEAAeSwqJ9rM9mX",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=32X%20STRIKERS%20%20%20NEW%20HOMEBREW%20GAME%20FOR%2032X%20%20%20%20PAL%20%20%20FULLY%20BOXED%20%20%20TESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/8gEAAeSwqJ9rM9mX/s-l225.jpg",
+   "listed": "2026-12-29T16:05:15.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 25.49,
+   "platform": "default",
+   "time": "2026-12-29T16:09:05+00:00"
+  },
+  {
    "id": "v1|377774901279|0",
    "title": "PACAMAZE 3D - FULLY PORTED GAME FOR 32X  - PAL - FULLY BOXED / NEW ART / TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8420,37 +8447,8 @@
    "offer_price": 18.69,
    "platform": "ds",
    "time": "2026-12-07T17:39:08+00:00"
-  },
-  {
-   "id": "v1|307323144739|0",
-   "title": "Nintendo Gamecube console ONLY UNTESTED SEE DESCRIPTION",
-   "label": "🔥 GameCube console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.49,
-   "value": 60,
-   "profit": 22.03,
-   "roi": 1.025,
-   "margin": 0.367,
-   "condition": "Used",
-   "seller_pct": 98.4,
-   "seller_score": 1487,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £71"
-   ],
-   "url": "https://www.ebay.co.uk/itm/307323144739?hash=item478de30a23:g:ybwAAeSwLnFrFudK",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gamecube%20console%20ONLY%20UNTESTED%20SEE%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ybwAAeSwLnFrFudK/s-l225.jpg",
-   "listed": "2026-12-07T17:05:41.000Z",
-   "sell_costs": 16.48,
-   "market_p25": 71.08,
-   "market_n": 16,
-   "offer_price": 18.27,
-   "platform": "gamecube",
-   "time": "2026-12-07T17:09:06+00:00"
   }
  ],
- "updated": "2026-12-29T16:03:06+00:00",
- "pushed": "2026-12-29T16:03:06+00:00"
+ "updated": "2026-12-29T16:09:05+00:00",
+ "pushed": "2026-12-29T16:09:05+00:00"
 }
