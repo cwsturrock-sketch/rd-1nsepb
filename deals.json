@@ -1,6 +1,63 @@
 {
  "deals": [
   {
+   "id": "v1|860275467440|0",
+   "title": "Sony PlayStation 4 Slim Home Console - Black, USB-A Connectivity",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.31,
+   "value": 90.92999999999999,
+   "profit": 28.18,
+   "roi": 0.666,
+   "margin": 0.31,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 6,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 6 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £91"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860275467440?hash=itemc84c69e4b0:g:yi4AAeSwSxlrNBxr",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20%20%20Black%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/yi4AAeSwSxlrNBxr/s-l225.jpg",
+   "listed": "2026-12-29T20:49:04.000Z",
+   "sell_costs": 20.44,
+   "market_p25": 90.92999999999999,
+   "market_n": 11,
+   "offer_price": 31.54,
+   "platform": "ps4",
+   "time": "2026-12-29T20:53:05+00:00"
+  },
+  {
+   "id": "v1|366911594736|0",
+   "title": "Nintendo Switch Lite 32GB Handheld - Grey (Pokemon Shield cartridge included)",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 42.3,
+   "value": 82.10000000000001,
+   "profit": 20.49,
+   "roi": 0.484,
+   "margin": 0.25,
+   "condition": "Used",
+   "seller_pct": 0.0,
+   "seller_score": 1,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 1 reviews)",
+    "ℹ️ Market check: cheapest quarter of 29 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366911594736?hash=item556da2a0f0:g:mawAAeSwOkhrNBcD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%2032GB%20Handheld%20%20%20Grey%20%20Pokemon%20Shield%20cartridge%20included%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/mawAAeSwOkhrNBcD/s-l225.jpg",
+   "listed": "2026-12-29T20:49:21.000Z",
+   "sell_costs": 19.31,
+   "market_p25": 82.10000000000001,
+   "market_n": 29,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-29T20:53:05+00:00"
+  },
+  {
    "id": "v1|366911579311|0",
    "title": "Nintendo Switch Lite 32GB Handheld - Grey (Pokemon Shield cartridge included)",
    "label": "🔥 Nintendo Switch Lite",
@@ -8384,62 +8441,8 @@
    "offer_price": 38.61,
    "platform": "switch",
    "time": "2026-12-07T21:23:05+00:00"
-  },
-  {
-   "id": "v1|128238990198|0",
-   "title": "Nintendo Switch Lite Blue Handheld Console 32GB 720p Wi-Fi USB-C HDH-001",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 47.84,
-   "value": 88.38,
-   "profit": 20.43,
-   "roi": 0.427,
-   "margin": 0.231,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 71,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128238990198?hash=item1ddba3b376:g:0BkAAeSwauVrFyCj",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Blue%20Handheld%20Console%2032GB%20720p%20Wi%20Fi%20USB%20C%20HDH%20001&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/0BkAAeSwauVrFyCj/s-l225.jpg",
-   "listed": "2026-12-07T21:11:14.000Z",
-   "sell_costs": 20.11,
-   "market_p25": 88.38,
-   "market_n": 20,
-   "offer_price": 38.16,
-   "platform": "switch",
-   "time": "2026-12-07T21:15:06+00:00"
-  },
-  {
-   "id": "v1|227651480243|0",
-   "title": "Nintendo Switch HAC-001(-01) Console 32GB 720p 2019 PLEASE READ DESC",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 57.96,
-   "value": 99.95,
-   "profit": 20.4,
-   "roi": 0.352,
-   "margin": 0.204,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 854,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £100"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227651480243?hash=item350115eab3:g:CSwAAeSwyLNrFxu5",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20%2001%20%20Console%2032GB%20720p%202019%20PLEASE%20READ%20DESC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/CSwAAeSwyLNrFxu5/s-l225.jpg",
-   "listed": "2026-12-07T20:53:01.000Z",
-   "sell_costs": 21.59,
-   "market_p25": 99.95,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-07T20:59:05+00:00"
   }
  ],
- "updated": "2026-12-29T20:47:04+00:00",
- "pushed": "2026-12-29T20:47:04+00:00"
+ "updated": "2026-12-29T20:53:05+00:00",
+ "pushed": "2026-12-29T20:53:05+00:00"
 }
