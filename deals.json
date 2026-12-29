@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|267885393614|0",
+   "title": "Sony PlayStation 1 Console (SCPH-7502) Console Only (Not Playing Games)",
+   "label": "🔥 PS1 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 12.85,
+   "value": 40,
+   "profit": 13.23,
+   "roi": 1.03,
+   "margin": 0.331,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 37512,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £43"
+   ],
+   "url": "https://www.ebay.co.uk/itm/267885393614?hash=item3e5f36b6ce:g:P4wAAeSw9WhrM8gT",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%201%20Console%20%20SCPH%207502%20%20Console%20Only%20%20Not%20Playing%20Games%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/P4wAAeSw9WhrM8gT/s-l225.jpg",
+   "listed": "2026-12-29T14:54:05.000Z",
+   "sell_costs": 13.92,
+   "market_p25": 42.980000000000004,
+   "market_n": 13,
+   "offer_price": null,
+   "platform": "ps1",
+   "time": "2026-12-29T14:59:09+00:00"
+  },
+  {
    "id": "v1|801095410405|0",
    "title": "Nintendo Zelda: The Minish Cap Game Boy Advance Cart AGB-BZMP-EUR",
    "label": "🔥 Zelda Minish Cap",
@@ -8420,36 +8447,8 @@
    "offer_price": 21.25,
    "platform": "default",
    "time": "2026-12-06T20:16:00+00:00"
-  },
-  {
-   "id": "v1|960281229025|0",
-   "title": "Nintendo Switch OLED Console Tablet Only - Tested - Fully Working",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 83.64,
-   "value": 151.44,
-   "profit": 39.62,
-   "roi": 0.474,
-   "margin": 0.262,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1992,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £151"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960281229025?hash=itemdf9538b6e1:g:wl4AAeSwvLlrFbaJ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20Only%20%20%20Tested%20%20%20Fully%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wl4AAeSwvLlrFbaJ/s-l225.jpg",
-   "listed": "2026-12-06T19:25:38.000Z",
-   "sell_costs": 28.18,
-   "market_p25": 151.44,
-   "market_n": 25,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-06T20:16:00+00:00"
   }
  ],
- "updated": "2026-12-29T14:57:04+00:00",
- "pushed": "2026-12-29T14:57:04+00:00"
+ "updated": "2026-12-29T14:59:09+00:00",
+ "pushed": "2026-12-29T14:59:09+00:00"
 }
