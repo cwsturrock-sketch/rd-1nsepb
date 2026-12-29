@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|257923543824|0",
+   "title": "Genuine Pokemon Black 2 Nintendo DS Protective Slip Retro Case 2013 ",
+   "label": "🔥 Pokemon Black 2 / White 2",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.41,
+   "value": 60,
+   "profit": 31.61,
+   "roi": 1.926,
+   "margin": 0.527,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 1311,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257923543824?hash=item3c0d70f310:g:Wl4AAeSwGv1rNA9K",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Genuine%20Pokemon%20Black%202%20Nintendo%20DS%20Protective%20Slip%20Retro%20Case%202013%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Wl4AAeSwGv1rNA9K/s-l225.jpg",
+   "listed": "2026-12-29T19:53:40.000Z",
+   "sell_costs": 11.98,
+   "market_p25": null,
+   "market_n": 1,
+   "offer_price": 11.45,
+   "platform": "ds",
+   "time": "2026-12-29T19:57:07+00:00"
+  },
+  {
    "id": "v1|138039211344|0",
    "title": "40 Best Windows '95 Games",
    "label": "📦 95-game bundle at £0.07/game",
@@ -8410,38 +8439,8 @@
    "offer_price": 21.25,
    "platform": "ds",
    "time": "2026-12-07T20:23:06+00:00"
-  },
-  {
-   "id": "v1|801015850685|0",
-   "title": "Pokemon Emerald Gameboy Advance - NO RTC",
-   "label": "🔥 Pokemon Emerald",
-   "verdict": "🟡 CONSIDER",
-   "cost": 21.33,
-   "value": 45.0,
-   "profit": 13.61,
-   "roi": 0.638,
-   "margin": 0.302,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 11,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 11 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £45"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801015850685?hash=itemba8043e6bd:g:1LoAAeSwR2RrFvyn",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pokemon%20Emerald%20Gameboy%20Advance%20%20%20NO%20RTC&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1LoAAeSwR2RrFvyn/s-l225.jpg",
-   "listed": "2026-12-07T18:37:15.000Z",
-   "sell_costs": 10.06,
-   "market_p25": 45.0,
-   "market_n": 13,
-   "offer_price": 17.36,
-   "platform": "gameboy",
-   "time": "2026-12-07T18:41:06+00:00"
   }
  ],
- "updated": "2026-12-29T19:55:05+00:00",
- "pushed": "2026-12-29T19:55:05+00:00"
+ "updated": "2026-12-29T19:57:07+00:00",
+ "pushed": "2026-12-29T19:57:07+00:00"
 }
