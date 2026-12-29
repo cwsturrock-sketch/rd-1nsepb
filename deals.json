@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|336968457984|0",
+   "title": "Sony PlayStation 4 PS4 500GB Black Blu-Ray Console",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 45.94,
+   "value": 82.25,
+   "profit": 16.98,
+   "roi": 0.37,
+   "margin": 0.206,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 544,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £82"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336968457984?hash=item4e74e29f00:g:TD0AAeSwyTlrM9Y1",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20500GB%20Black%20Blu%20Ray%20Console&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/TD0AAeSwyTlrM9Y1/s-l225.jpg",
+   "listed": "2026-12-29T15:50:35.000Z",
+   "sell_costs": 19.33,
+   "market_p25": 82.25,
+   "market_n": 15,
+   "offer_price": 39.05,
+   "platform": "ps4",
+   "time": "2026-12-29T15:55:06+00:00"
+  },
+  {
    "id": "v1|801096374185|0",
    "title": "Nintendo Mario Party PAL Nintendo 64 N64 Game Pak Cartridge NUS-EUR-1",
    "label": "🔥 Mario Party (N64)",
@@ -8422,35 +8451,8 @@
    "offer_price": 26.23,
    "platform": "ps4",
    "time": "2026-12-07T14:29:05+00:00"
-  },
-  {
-   "id": "v1|960281419666|0",
-   "title": "New Nintendo 3Ds XL",
-   "label": "🔥 New Nintendo 3DS XL",
-   "verdict": "🟡 CONSIDER",
-   "cost": 87.28,
-   "value": 160,
-   "profit": 43.44,
-   "roi": 0.498,
-   "margin": 0.271,
-   "condition": "For parts or not working",
-   "seller_pct": 99.0,
-   "seller_score": 1368,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £214"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960281419666?hash=itemdf953b9f92:g:jW0AAeSwiNBrFcuQ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=New%20Nintendo%203Ds%20XL&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/jW0AAeSwiNBrFcuQ/s-l225.jpg",
-   "listed": "2026-12-06T20:55:05.000Z",
-   "sell_costs": 29.28,
-   "market_p25": 214.5,
-   "market_n": 21,
-   "offer_price": null,
-   "platform": "3ds",
-   "time": "2026-12-06T21:01:07+00:00"
   }
  ],
- "updated": "2026-12-29T15:49:07+00:00",
- "pushed": "2026-12-29T15:49:07+00:00"
+ "updated": "2026-12-29T15:55:06+00:00",
+ "pushed": "2026-12-29T15:55:06+00:00"
 }
