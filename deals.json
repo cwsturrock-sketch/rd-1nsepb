@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|377773223956|0",
+   "title": "SHADOWGATE 32X - FULL  GAME ENHANCED / PORTED TO 32X - PAL - FULLY BOXED TESTED",
+   "label": "📦 32-game bundle at £1.04/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 33.37,
+   "value": 128,
+   "profit": 31.85,
+   "roi": 0.954,
+   "margin": 0.249,
+   "condition": "New",
+   "seller_pct": 99.1,
+   "seller_score": 637,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/377773223956?hash=item57f509f014:g:tUgAAeSwjHBrMxYz",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=SHADOWGATE%2032X%20%20%20FULL%20%20GAME%20ENHANCED%20%20%20PORTED%20TO%2032X%20%20%20PAL%20%20%20FULLY%20BOXED%20TESTED&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/tUgAAeSwjHBrMxYz/s-l225.jpg",
+   "listed": "2026-12-29T02:15:04.000Z",
+   "sell_costs": 62.78,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 25.49,
+   "platform": "default",
+   "time": "2026-12-29T02:19:05+00:00"
+  },
+  {
    "id": "v1|407462540010|0",
    "title": "Nintendo Switch Handheld System Console Tablet Only Black USB-C",
    "label": "🔥 Nintendo Switch console",
@@ -8423,37 +8450,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-12-06T20:16:00+00:00"
-  },
-  {
-   "id": "v1|117559468402|0",
-   "title": "NINTENDO SWITCH LITE",
-   "label": "Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 33.38,
-   "value": 64.98,
-   "profit": 14.48,
-   "roi": 0.434,
-   "margin": 0.223,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 1115,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 26 current UK listings start at £65"
-   ],
-   "url": "https://www.ebay.co.uk/itm/117559468402?_skw=Nintendo+Switch+Lite&hash=item1b5f172172:g:cWoAAeSwNjNrFZGw",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=NINTENDO%20SWITCH%20LITE&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/cWoAAeSwNjNrFZGw/s-l225.jpg",
-   "listed": "2026-12-06T16:48:11.000Z",
-   "sell_costs": 17.12,
-   "market_p25": 64.98,
-   "market_n": 26,
-   "offer_price": null,
-   "platform": "switch",
-   "source": "sweep",
-   "time": "2026-12-06T20:16:00+00:00"
   }
  ],
- "updated": "2026-12-29T02:13:04+00:00",
- "pushed": "2026-12-29T02:13:04+00:00"
+ "updated": "2026-12-29T02:19:05+00:00",
+ "pushed": "2026-12-29T02:19:05+00:00"
 }
