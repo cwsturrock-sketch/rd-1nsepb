@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801096361991|0",
+   "title": "Nintendo Super Mario 64 PAL Nintendo 64 N64 Game Pak Cartridge NUS-006 EUR",
+   "label": "🔥 Super Mario 64",
+   "verdict": "🟡 CONSIDER",
+   "cost": 9.46,
+   "value": 24.490000000000002,
+   "profit": 7.6,
+   "roi": 0.803,
+   "margin": 0.31,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 6,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 6 reviews)",
+    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
+    "ℹ️ Market check: cheapest quarter of 18 current UK listings start at £24"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801096361991?hash=itemba85106807:g:44gAAeSwh8ZrM9NZ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Super%20Mario%2064%20PAL%20Nintendo%2064%20N64%20Game%20Pak%20Cartridge%20NUS%20006%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/44gAAeSwh8ZrM9NZ/s-l225.jpg",
+   "listed": "2026-12-29T15:36:36.000Z",
+   "sell_costs": 7.43,
+   "market_p25": 24.490000000000002,
+   "market_n": 18,
+   "offer_price": 5.54,
+   "platform": "n64",
+   "time": "2026-12-29T15:41:07+00:00"
+  },
+  {
    "id": "v1|377774856046|0",
    "title": "CITY CARNAGE 3D - NEW HOMEBREW 32X GAME - PAL - FULLY BOXED & TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8419,36 +8448,8 @@
    "offer_price": null,
    "platform": "ps2",
    "time": "2026-12-06T20:59:06+00:00"
-  },
-  {
-   "id": "v1|287783760191|0",
-   "title": "Konami Silent Hill 3 Sony PlayStation 2 PS2 PEGI 15 READ DESCRIPTION!!!",
-   "label": "🔥 Silent Hill 3",
-   "verdict": "🟡 CONSIDER",
-   "cost": 34.6,
-   "value": 60,
-   "profit": 13.42,
-   "roi": 0.388,
-   "margin": 0.224,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 27,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £97"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287783760191?hash=item43013fb13f:g:vjcAAeSwqQFrFcTN",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Konami%20Silent%20Hill%203%20Sony%20PlayStation%202%20PS2%20PEGI%2015%20READ%20DESCRIPTION%20%20%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/vjcAAeSwqQFrFcTN/s-l225.jpg",
-   "listed": "2026-12-06T20:28:20.000Z",
-   "sell_costs": 11.98,
-   "market_p25": 97.41,
-   "market_n": 9,
-   "offer_price": null,
-   "platform": "ps2",
-   "time": "2026-12-06T20:33:06+00:00"
   }
  ],
- "updated": "2026-12-29T15:39:05+00:00",
- "pushed": "2026-12-29T15:39:05+00:00"
+ "updated": "2026-12-29T15:41:07+00:00",
+ "pushed": "2026-12-29T15:41:07+00:00"
 }
