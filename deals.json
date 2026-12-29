@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|407463604141|0",
+   "title": "Pc Cd Rom 100 Games",
+   "label": "📦 100-game bundle at £0.07/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 7.32,
+   "value": 400,
+   "profit": 261.08,
+   "roi": 35.667,
+   "margin": 0.653,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 143,
+   "flags": [
+    "⚠️ Bundle value is a guess (100 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407463604141?hash=item5edeb92fad:g:KN4AAeSwC-hrM4Nj",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pc%20Cd%20Rom%20100%20Games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/KN4AAeSwC-hrM4Nj/s-l225.jpg",
+   "listed": "2026-12-29T09:57:38.000Z",
+   "sell_costs": 131.6,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 3.72,
+   "platform": "default",
+   "time": "2026-12-29T10:01:04+00:00"
+  },
+  {
    "id": "v1|377773223956|0",
    "title": "SHADOWGATE 32X - FULL  GAME ENHANCED / PORTED TO 32X - PAL - FULLY BOXED TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8420,38 +8447,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-06T20:16:00+00:00"
-  },
-  {
-   "id": "v1|407415439596|0",
-   "title": "Nintendo The Legend of Zelda: The Minish Cap PAL Game Boy Advance Cartridge",
-   "label": "Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 15.93,
-   "value": 34.62,
-   "profit": 9.96,
-   "roi": 0.625,
-   "margin": 0.288,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 101,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £35"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407415439596?_skw=Zelda+Minish+Cap&hash=item5edbda40ec:g:qYgAAeSwU~VrFbJ5",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20PAL%20Game%20Boy%20Advance%20Cartridge&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/qYgAAeSwU~VrFbJ5/s-l225.jpg",
-   "listed": "2026-12-06T19:09:18.000Z",
-   "sell_costs": 8.73,
-   "market_p25": 34.62,
-   "market_n": 19,
-   "offer_price": 13.54,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-06T20:16:00+00:00"
   }
  ],
- "updated": "2026-12-29T09:57:04+00:00",
- "pushed": "2026-12-29T09:57:04+00:00"
+ "updated": "2026-12-29T10:01:04+00:00",
+ "pushed": "2026-12-29T10:01:04+00:00"
 }
