@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|801095410405|0",
+   "title": "Nintendo Zelda: The Minish Cap Game Boy Advance Cart AGB-BZMP-EUR",
+   "label": "🔥 Zelda Minish Cap",
+   "verdict": "🟡 CONSIDER",
+   "cost": 19.84,
+   "value": 50,
+   "profit": 19.46,
+   "roi": 0.981,
+   "margin": 0.389,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 33,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £71"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801095410405?hash=itemba8501e2e5:g:aKEAAeSwKfZrM4Rb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Zelda%20%20The%20Minish%20Cap%20Game%20Boy%20Advance%20Cart%20AGB%20BZMP%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aKEAAeSwKfZrM4Rb/s-l225.jpg",
+   "listed": "2026-12-29T09:59:06.000Z",
+   "sell_costs": 10.7,
+   "market_p25": 70.99000000000001,
+   "market_n": 15,
+   "offer_price": 15.55,
+   "platform": "gameboy",
+   "time": "2026-12-29T10:05:06+00:00"
+  },
+  {
    "id": "v1|407463604141|0",
    "title": "Pc Cd Rom 100 Games",
    "label": "📦 100-game bundle at £0.07/game",
@@ -8419,36 +8448,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-06T20:16:00+00:00"
-  },
-  {
-   "id": "v1|960281227747|0",
-   "title": "Nintendo Switch OLED Console Tablet Only - Tested - Fully Working",
-   "label": "🔥 Nintendo Switch OLED console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 83.64,
-   "value": 151.44,
-   "profit": 39.62,
-   "roi": 0.474,
-   "margin": 0.262,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1992,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 25 current UK listings start at £151"
-   ],
-   "url": "https://www.ebay.co.uk/itm/960281227747?hash=itemdf9538b1e3:g:yz4AAeSwXIprFbYd",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20OLED%20Console%20Tablet%20Only%20%20%20Tested%20%20%20Fully%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/yz4AAeSwXIprFbYd/s-l225.jpg",
-   "listed": "2026-12-06T19:24:34.000Z",
-   "sell_costs": 28.18,
-   "market_p25": 151.44,
-   "market_n": 25,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-06T20:16:00+00:00"
   }
  ],
- "updated": "2026-12-29T10:01:04+00:00",
- "pushed": "2026-12-29T10:01:04+00:00"
+ "updated": "2026-12-29T10:05:06+00:00",
+ "pushed": "2026-12-29T10:05:06+00:00"
 }
