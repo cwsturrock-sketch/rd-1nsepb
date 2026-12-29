@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|257923526062|0",
+   "title": "Sony PlayStation 4 console no leads",
+   "label": "🔥 PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 34.98,
+   "value": 90.92999999999999,
+   "profit": 35.51,
+   "roi": 1.015,
+   "margin": 0.391,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 251,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £91"
+   ],
+   "url": "https://www.ebay.co.uk/itm/257923526062?hash=item3c0d70adae:g:SmMAAeSwTHVrNAqA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20console%20no%20leads&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/SmMAAeSwTHVrNAqA/s-l225.jpg",
+   "listed": "2026-12-29T19:33:08.000Z",
+   "sell_costs": 20.44,
+   "market_p25": 90.92999999999999,
+   "market_n": 11,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-12-29T19:37:05+00:00"
+  },
+  {
    "id": "v1|860275223200|0",
    "title": "Sony PlayStation 4 Slim Console Black - Error CE-34335-8 System Storage",
    "label": "🔥 PS4 console",
@@ -8416,35 +8443,8 @@
    "offer_price": 17.36,
    "platform": "gameboy",
    "time": "2026-12-07T18:35:05+00:00"
-  },
-  {
-   "id": "v1|860212934960|0",
-   "title": "Sony PlayStation 4 (PS4) Console With About 80 Games On Systerm Low Filmware",
-   "label": "📦 80-game bundle at £1.22/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 97.24,
-   "value": 320,
-   "profit": 111.4,
-   "roi": 1.146,
-   "margin": 0.348,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 199,
-   "flags": [
-    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860212934960?hash=itemc848afb930:g:YA0AAeSwpctrFvma",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20%20PS4%20%20Console%20With%20About%2080%20Games%20On%20Systerm%20Low%20Filmware&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/YA0AAeSwpctrFvma/s-l225.jpg",
-   "listed": "2026-12-07T18:26:11.000Z",
-   "sell_costs": 111.36,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-12-07T18:31:05+00:00"
   }
  ],
- "updated": "2026-12-29T19:27:06+00:00",
- "pushed": "2026-12-29T19:27:06+00:00"
+ "updated": "2026-12-29T19:37:05+00:00",
+ "pushed": "2026-12-29T19:37:05+00:00"
 }
