@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|960368412388|0",
+   "title": "Sony PlayStation 4 Slim Home Console Black for PS4 Platform HDMI USB-A Ports",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 40.75,
+   "value": 90.97999999999999,
+   "profit": 29.78,
+   "roi": 0.731,
+   "margin": 0.327,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 4,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 4 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 7 current UK listings start at £91"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960368412388?hash=itemdf9a6b06e4:g:OlEAAeSwrLlrNT7y",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20Black%20for%20PS4%20Platform%20HDMI%20USB%20A%20Ports&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OlEAAeSwrLlrNT7y/s-l225.jpg",
+   "listed": "2026-12-30T17:29:24.000Z",
+   "sell_costs": 20.45,
+   "market_p25": 90.97999999999999,
+   "market_n": 7,
+   "offer_price": 30.21,
+   "platform": "ps4",
+   "time": "2026-12-30T17:33:06+00:00"
+  },
+  {
    "id": "v1|900210291270|0",
    "title": "Nintendo Switch 32GB Handheld Console HAC-001(-01) | Damaged USB-C Port Read",
    "label": "🔥 Nintendo Switch console",
@@ -8403,38 +8432,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-12-08T22:51:06+00:00"
-  },
-  {
-   "id": "v1|128240963938|0",
-   "title": "The Legend of Zelda: The Minish Cap Nintendo PAL GBA AGB-BZMP-EUR Cart Only",
-   "label": "🔥 Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 17.49,
-   "value": 35.0,
-   "profit": 8.73,
-   "roi": 0.499,
-   "margin": 0.249,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 206,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £66"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128240963938?hash=item1ddbc1d162:g:LTMAAeSw7LtrGIe7",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo%20PAL%20GBA%20AGB%20BZMP%20EUR%20Cart%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/LTMAAeSw7LtrGIe7/s-l225.jpg",
-   "listed": "2026-12-08T22:43:33.000Z",
-   "sell_costs": 8.78,
-   "market_p25": 65.99,
-   "market_n": 17,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-12-08T22:47:06+00:00"
   }
  ],
- "updated": "2026-12-30T17:27:05+00:00",
- "pushed": "2026-12-30T17:27:05+00:00"
+ "updated": "2026-12-30T17:33:06+00:00",
+ "pushed": "2026-12-30T17:33:06+00:00"
 }
