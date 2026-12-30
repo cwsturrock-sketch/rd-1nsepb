@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|327533951393|0",
+   "title": "Nintendo Zelda: A Link to the Past & Four Swords GBA PAL AGB-AZLP-EUR",
+   "label": "🔥 Zelda Four Swords Adventures",
+   "verdict": "🟡 CONSIDER",
+   "cost": 22.51,
+   "value": 40,
+   "profit": 8.07,
+   "roi": 0.359,
+   "margin": 0.202,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 46,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 19 current UK listings start at £81"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327533951393?hash=item4c428b79a1:g:WyEAAeSwSaJrNSYb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Zelda%20%20A%20Link%20to%20the%20Past%20%20%20Four%20Swords%20GBA%20PAL%20AGB%20AZLP%20EUR&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/WyEAAeSwSaJrNSYb/s-l225.jpg",
+   "listed": "2026-12-30T15:42:06.000Z",
+   "sell_costs": 9.42,
+   "market_p25": 81.37,
+   "market_n": 19,
+   "offer_price": 17.82,
+   "platform": "gameboy",
+   "time": "2026-12-30T15:47:07+00:00"
+  },
+  {
    "id": "v1|128277554812|0",
    "title": "Nintendo Super Mario 64 DS Nintendo DS Game Cartridge NTR-ASMP-EUR",
    "label": "🔥 Super Mario 64",
@@ -8407,38 +8436,8 @@
    "platform": "ds",
    "source": "sweep",
    "time": "2026-12-08T21:21:47+00:00"
-  },
-  {
-   "id": "v1|336810868504|546138249359",
-   "title": "Metroid Fusion/Metroid: Zero Mission",
-   "label": "Metroid Zero Mission",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.4,
-   "value": 29.4,
-   "profit": 10.94,
-   "roi": 1.052,
-   "margin": 0.372,
-   "condition": "New",
-   "seller_pct": 98.5,
-   "seller_score": 196,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £29"
-   ],
-   "url": "https://www.ebay.co.uk/itm/336810868504?_skw=Metroid+Zero+Mission&hash=item4e6b7dff18:g:rvYAAeSwXKtqtRJO",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/rvYAAeSwXKtqtRJO/s-l225.jpg",
-   "listed": "2026-09-24T15:18:11.000Z",
-   "sell_costs": 8.06,
-   "market_p25": 29.4,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-08T21:21:47+00:00"
   }
  ],
- "updated": "2026-12-30T15:45:06+00:00",
- "pushed": "2026-12-30T15:45:06+00:00"
+ "updated": "2026-12-30T15:47:07+00:00",
+ "pushed": "2026-12-30T15:47:07+00:00"
 }
