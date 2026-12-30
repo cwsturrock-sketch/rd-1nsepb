@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|801100078838|0",
+   "title": "Pokémon SoulSilver Version Nintendo DS Game Cartridge (Tested & Working)",
+   "label": "🔥 Pokemon SoulSilver",
+   "verdict": "🟡 CONSIDER",
+   "cost": 34.61,
+   "value": 70.38,
+   "profit": 22.46,
+   "roi": 0.649,
+   "margin": 0.319,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 55,
+   "flags": [
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £70"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801100078838?hash=itemba85491ef6:g:MkAAAeSwhIZrNSqJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Pok%C3%A9mon%20SoulSilver%20Version%20Nintendo%20DS%20Game%20Cartridge%20%20Tested%20%20%20Working%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/MkAAAeSwhIZrNSqJ/s-l225.jpg",
+   "listed": "2026-12-30T16:02:33.000Z",
+   "sell_costs": 13.31,
+   "market_p25": 70.38,
+   "market_n": 16,
+   "offer_price": 27.11,
+   "platform": "ds",
+   "time": "2026-12-30T16:07:06+00:00"
+  },
+  {
    "id": "v1|327533951393|0",
    "title": "Nintendo Zelda: A Link to the Past & Four Swords GBA PAL AGB-AZLP-EUR",
    "label": "🔥 Zelda Four Swords Adventures",
@@ -8406,38 +8434,8 @@
    "offer_price": 32.86,
    "platform": "ps4",
    "time": "2026-12-08T22:05:06+00:00"
-  },
-  {
-   "id": "v1|397295058431|665686726527",
-   "title": "Etrian Odyssey/Etrian Odyssey II: Heroes of Lagaard DS Video Game",
-   "label": "Etrian Odyssey (DS)",
-   "verdict": "🟡 CONSIDER",
-   "cost": 13.98,
-   "value": 30,
-   "profit": 7.88,
-   "roi": 0.564,
-   "margin": 0.263,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 856,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 5 current UK listings start at £33"
-   ],
-   "url": "https://www.ebay.co.uk/itm/397295058431?_skw=Etrian+Odyssey++&hash=item5c80a17dff:g:1KoAAeSw40ZpHtBh",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Etrian%20Odyssey%20Etrian%20Odyssey%20II%20%20Heroes%20of%20Lagaard%20DS%20Video%20Game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/1KoAAeSw40ZpHtBh/s-l225.jpg",
-   "listed": "2025-11-20T07:55:14.000Z",
-   "sell_costs": 8.14,
-   "market_p25": 32.71,
-   "market_n": 5,
-   "offer_price": null,
-   "platform": "ds",
-   "source": "sweep",
-   "time": "2026-12-08T21:21:47+00:00"
   }
  ],
- "updated": "2026-12-30T15:59:05+00:00",
- "pushed": "2026-12-30T15:59:05+00:00"
+ "updated": "2026-12-30T16:07:06+00:00",
+ "pushed": "2026-12-30T16:07:06+00:00"
 }
