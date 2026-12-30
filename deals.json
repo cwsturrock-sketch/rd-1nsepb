@@ -1,6 +1,38 @@
 {
  "deals": [
   {
+   "id": "v1|307361032260|607171167224",
+   "title": "Metroid Zero Mission & Metroid Fusion - Game Boy Advance GBA Cart",
+   "label": "🔥 Metroid Fusion",
+   "verdict": "🟡 CONSIDER",
+   "cost": 9.27,
+   "value": 30,
+   "profit": 12.59,
+   "roi": 1.358,
+   "margin": 0.42,
+   "condition": "Brand New",
+   "seller_pct": 94.1,
+   "seller_score": 150,
+   "flags": [
+    "⚠️ Seller trust low (94.1% · 150 reviews)",
+    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
+    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 34 current UK listings start at £34"
+   ],
+   "url": "https://www.ebay.co.uk/itm/307361032260?hash=item4790252844:g:gycAAeSwk3NrNU8p",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Zero%20Mission%20%20%20Metroid%20Fusion%20%20%20Game%20Boy%20Advance%20GBA%20Cart&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gycAAeSwk3NrNU8p/s-l225.jpg",
+   "listed": "2026-12-30T18:42:38.000Z",
+   "sell_costs": 8.14,
+   "market_p25": 34.5,
+   "market_n": 34,
+   "offer_price": null,
+   "platform": "gameboy",
+   "time": "2026-12-30T18:47:06+00:00"
+  },
+  {
    "id": "v1|397295058431|665686726527",
    "title": "Etrian Odyssey/Etrian Odyssey II: Heroes of Lagaard DS Video Game",
    "label": "Etrian Odyssey (DS)",
@@ -8413,36 +8445,8 @@
    "offer_price": 25.34,
    "platform": "megadrive",
    "time": "2026-12-09T14:43:06+00:00"
-  },
-  {
-   "id": "v1|287789190263|0",
-   "title": "Sony PSP 1004 Handheld Game Console - Piano Black",
-   "label": "🔥 PSP console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 24.44,
-   "value": 50,
-   "profit": 10.36,
-   "roi": 0.424,
-   "margin": 0.207,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 538,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £57"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287789190263?hash=item4301928c77:g:Wg4AAeSwnXprGVat",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PSP%201004%20Handheld%20Game%20Console%20%20%20Piano%20Black&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Wg4AAeSwnXprGVat/s-l225.jpg",
-   "listed": "2026-12-09T13:25:36.000Z",
-   "sell_costs": 15.2,
-   "market_p25": 56.980000000000004,
-   "market_n": 21,
-   "offer_price": 18.27,
-   "platform": "psp",
-   "time": "2026-12-09T13:29:06+00:00"
   }
  ],
- "updated": "2026-12-30T18:39:51+00:00",
- "pushed": "2026-12-30T18:39:51+00:00"
+ "updated": "2026-12-30T18:47:06+00:00",
+ "pushed": "2026-12-30T18:47:06+00:00"
 }
