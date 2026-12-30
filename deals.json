@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|940204654627|0",
+   "title": "Nintendo Switch V1 Console Only (Model HAC-001) Mostly Working - See Description",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 39.95,
+   "value": 129.95,
+   "profit": 64.57,
+   "roi": 1.616,
+   "margin": 0.497,
+   "condition": "Used",
+   "seller_pct": 99.9,
+   "seller_score": 16903,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/940204654627?hash=itemdae8908023:g:lPcAAeSwNoxq8xWY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20Console%20Only%20%20Model%20HAC%20001%20%20Mostly%20Working%20%20%20See%20Description&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/lPcAAeSwNoxq8xWY/s-l225.jpg",
+   "listed": "2026-12-30T08:52:58.000Z",
+   "sell_costs": 25.43,
+   "market_p25": 129.95,
+   "market_n": 17,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-30T08:57:05+00:00"
+  },
+  {
    "id": "v1|880247563018|0",
    "title": "Nintendo Switch V1 HAC-001 Console + Joy-Cons Offline only - Read Description",
    "label": "🔥 Nintendo Switch console",
@@ -8406,38 +8433,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-12-08T17:19:46+00:00"
-  },
-  {
-   "id": "v1|178498214557|0",
-   "title": "(DISC ONLY) Shin Megami Tensei III: Lucifer's Call / Nocturne PS2",
-   "label": "Shin Megami Tensei Lucifer's Call",
-   "verdict": "🟡 CONSIDER",
-   "cost": 16.71,
-   "value": 34.6,
-   "profit": 9.16,
-   "roi": 0.548,
-   "margin": 0.265,
-   "condition": "Good",
-   "seller_pct": 100.0,
-   "seller_score": 17,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 17 reviews)",
-    "ℹ️ Loose / incomplete: valued at the loose price",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £35"
-   ],
-   "url": "https://www.ebay.co.uk/itm/178498214557?_skw=Shin+Megami+Tensei+Lucifer%27s+Call&hash=item298f529a9d:g:rpwAAeSwsKFqqRCb",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20DISC%20ONLY%20%20Shin%20Megami%20Tensei%20III%20%20Lucifer%20s%20Call%20%20%20Nocturne%20PS2&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/rpwAAeSwsKFqqRCb/s-l225.jpg",
-   "listed": "2026-09-15T09:41:11.000Z",
-   "sell_costs": 8.73,
-   "market_p25": 34.6,
-   "market_n": 16,
-   "offer_price": 11.91,
-   "platform": "ps2",
-   "source": "sweep",
-   "time": "2026-12-08T17:19:46+00:00"
   }
  ],
- "updated": "2026-12-30T08:55:04+00:00",
- "pushed": "2026-12-30T08:55:04+00:00"
+ "updated": "2026-12-30T08:57:05+00:00",
+ "pushed": "2026-12-30T08:57:05+00:00"
 }
