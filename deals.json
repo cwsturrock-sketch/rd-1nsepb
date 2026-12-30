@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|206800367788|0",
+   "title": "Sony PlayStation 4 Slim 500GB Console - Black",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 47.51,
+   "value": 90.97999999999999,
+   "profit": 23.02,
+   "roi": 0.485,
+   "margin": 0.253,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 2,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 2 reviews)",
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £91"
+   ],
+   "url": "https://www.ebay.co.uk/itm/206800367788?hash=item30264330ac:g:VugAAeSw--xrNPxB",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20500GB%20Console%20%20%20Black&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/VugAAeSw--xrNPxB/s-l225.jpg",
+   "listed": "2026-12-30T12:43:17.000Z",
+   "sell_costs": 20.45,
+   "market_p25": 90.97999999999999,
+   "market_n": 15,
+   "offer_price": 35.95,
+   "platform": "ps4",
+   "time": "2026-12-30T12:47:06+00:00"
+  },
+  {
    "id": "v1|178498214557|0",
    "title": "(DISC ONLY) Shin Megami Tensei III: Lucifer's Call / Nocturne PS2",
    "label": "Shin Megami Tensei Lucifer's Call",
@@ -8407,35 +8436,8 @@
    "offer_price": 14.64,
    "platform": "xbox",
    "time": "2026-12-08T18:35:04+00:00"
-  },
-  {
-   "id": "v1|366868568184|0",
-   "title": "Nintendo Wii Block Party! 20 Games - Pegi 7+ - Used - Very Good Condition",
-   "label": "📦 20-game bundle at £0.30/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 6.01,
-   "value": 80,
-   "profit": 23.35,
-   "roi": 3.885,
-   "margin": 0.292,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 32,
-   "flags": [
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/366868568184?hash=item556b121878:g:WO4AAeSwBSdrGEE9",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20Block%20Party%20%2020%20Games%20%20%20Pegi%207%20%20%20%20Used%20%20%20Very%20Good%20Condition&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/WO4AAeSwBSdrGEE9/s-l225.jpg",
-   "listed": "2026-12-08T17:43:40.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 2.81,
-   "platform": "wii",
-   "time": "2026-12-08T17:49:05+00:00"
   }
  ],
- "updated": "2026-12-30T12:45:04+00:00",
- "pushed": "2026-12-30T12:45:04+00:00"
+ "updated": "2026-12-30T12:47:06+00:00",
+ "pushed": "2026-12-30T12:47:06+00:00"
 }
