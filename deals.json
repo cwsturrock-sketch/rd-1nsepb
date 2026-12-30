@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "id": "v1|178498214557|0",
+   "title": "(DISC ONLY) Shin Megami Tensei III: Lucifer's Call / Nocturne PS2",
+   "label": "Shin Megami Tensei Lucifer's Call",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.71,
+   "value": 34.6,
+   "profit": 9.16,
+   "roi": 0.548,
+   "margin": 0.265,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 18,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 18 reviews)",
+    "ℹ️ Loose / incomplete: valued at the loose price",
+    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £35"
+   ],
+   "url": "https://www.ebay.co.uk/itm/178498214557?_skw=Shin+Megami+Tensei+Lucifer%27s+Call&hash=item298f529a9d:g:rpwAAeSwsKFqqRCb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=%20DISC%20ONLY%20%20Shin%20Megami%20Tensei%20III%20%20Lucifer%20s%20Call%20%20%20Nocturne%20PS2&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/rpwAAeSwsKFqqRCb/s-l225.jpg",
+   "listed": "2026-09-15T09:41:11.000Z",
+   "sell_costs": 8.73,
+   "market_p25": 34.6,
+   "market_n": 16,
+   "offer_price": 11.91,
+   "platform": "ps2",
+   "source": "sweep",
+   "time": "2026-12-30T10:37:45+00:00"
+  },
+  {
    "id": "v1|940204654627|0",
    "title": "Nintendo Switch V1 Console Only (Model HAC-001) Mostly Working - See Description",
    "label": "🔥 Nintendo Switch console",
@@ -8404,37 +8434,8 @@
    "offer_price": 2.81,
    "platform": "wii",
    "time": "2026-12-08T17:49:05+00:00"
-  },
-  {
-   "id": "v1|820220398341|627026806934",
-   "title": "Metroid Fusion/Metroid: Zero Mission",
-   "label": "Metroid Zero Mission",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.49,
-   "value": 29.4,
-   "profit": 9.85,
-   "roi": 0.857,
-   "margin": 0.335,
-   "condition": "New",
-   "seller_pct": 99.1,
-   "seller_score": 411,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £29"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820220398341?_skw=Metroid+Zero+Mission&hash=itembef8f20b05:g:v-MAAeSwrTNqyNco",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Metroid%20Fusion%20Metroid%20%20Zero%20Mission&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/v-MAAeSwrTNqyNco/s-l225.jpg",
-   "listed": "2026-10-09T12:06:05.000Z",
-   "sell_costs": 8.06,
-   "market_p25": 29.4,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-08T17:19:46+00:00"
   }
  ],
- "updated": "2026-12-30T10:33:05+00:00",
- "pushed": "2026-12-30T10:33:05+00:00"
+ "updated": "2026-12-30T10:37:45+00:00",
+ "pushed": "2026-12-30T10:37:45+00:00"
 }
