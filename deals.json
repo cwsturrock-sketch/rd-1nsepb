@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|287825649902|0",
+   "title": "x15 Scratched Mixed Video Games/DVDS Joblot (PS1, PS2, PS4, N64 & Xbox 360)",
+   "label": "📦 15-game bundle at £1.08/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 16.15,
+   "value": 150,
+   "profit": 76.75,
+   "roi": 4.752,
+   "margin": 0.512,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 460,
+   "flags": [
+    "⚠️ Bundle value is a guess (15 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/287825649902?hash=item4303bee0ee:g:TsQAAeSwq1JrNYU-",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=x15%20Scratched%20Mixed%20Video%20Games%20DVDS%20Joblot%20%20PS1%20%20PS2%20%20PS4%20%20N64%20%20%20Xbox%20360%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/TsQAAeSwq1JrNYU-/s-l225.jpg",
+   "listed": "2026-12-30T22:28:46.000Z",
+   "sell_costs": 57.1,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.73,
+   "platform": "n64",
+   "time": "2026-12-30T22:33:05+00:00"
+  },
+  {
    "id": "v1|860278590904|0",
    "title": "Nintendo Wii U 8GB White Console Untested",
    "label": "🔥 Wii U console",
@@ -8420,35 +8447,8 @@
    "offer_price": null,
    "platform": "ps3",
    "time": "2026-12-09T16:19:05+00:00"
-  },
-  {
-   "id": "v1|801023426189|0",
-   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - CRASH BANDICOOT",
-   "label": "📦 32-game bundle at £0.73/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 23.49,
-   "value": 192,
-   "profit": 97.53,
-   "roi": 4.152,
-   "margin": 0.508,
-   "condition": "Good",
-   "seller_pct": 99.2,
-   "seller_score": 1804,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801023426189?hash=itemba80b77e8d:g:3~QAAeSw0R1rGXLs",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20CRASH%20BANDICOOT&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/3~QAAeSw0R1rGXLs/s-l225.jpg",
-   "listed": "2026-12-09T15:25:57.000Z",
-   "sell_costs": 70.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 18.27,
-   "platform": "megadrive",
-   "time": "2026-12-09T15:31:06+00:00"
   }
  ],
- "updated": "2026-12-30T22:31:05+00:00",
- "pushed": "2026-12-30T22:31:05+00:00"
+ "updated": "2026-12-30T22:33:05+00:00",
+ "pushed": "2026-12-30T22:33:05+00:00"
 }
