@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|840260666462|0",
+   "title": "Microsoft Dead Rising 3 Xbox One 2013 PAL PEGI 18 MP Online Play X19-09306-01",
+   "label": "📦 19-game bundle at £0.49/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 9.24,
+   "value": 76,
+   "profit": 17.13,
+   "roi": 1.854,
+   "margin": 0.225,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 493,
+   "flags": [
+    "⚠️ Bundle value is a guess (19 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840260666462?hash=itemc3a370445e:g:3hQAAeSwgFFrNFTD",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Microsoft%20Dead%20Rising%203%20Xbox%20One%202013%20PAL%20PEGI%2018%20MP%20Online%20Play%20X19%2009306%2001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/3hQAAeSwgFFrNFTD/s-l225.jpg",
+   "listed": "2026-12-30T00:49:03.000Z",
+   "sell_costs": 49.63,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 5.54,
+   "platform": "xbox",
+   "time": "2026-12-30T00:55:05+00:00"
+  },
+  {
    "id": "v1|840260618290|0",
    "title": "Forza Motorsport 6 Ten Year Anniversary Edition Xbox One PEGI 3 X20-36774-02",
    "label": "📦 20-game bundle at £0.35/game",
@@ -8410,39 +8437,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-08T10:29:05+00:00"
-  },
-  {
-   "id": "v1|366802863960|636433371373",
-   "title": "pokemon gameboy advance Emerald Firered Sapphire Leaf green Ruby ",
-   "label": "Pokemon Ruby / Sapphire",
-   "verdict": "🟡 CONSIDER",
-   "cost": 10.99,
-   "value": 40,
-   "profit": 19.59,
-   "roi": 1.783,
-   "margin": 0.49,
-   "condition": "New",
-   "seller_pct": 100.0,
-   "seller_score": 27,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 8 current UK listings start at £43"
-   ],
-   "url": "https://www.ebay.co.uk/itm/366802863960?_skw=Pokemon+Ruby+++Sapphire&var=636433371373&hash=item5567278758:g:eAwAAeSwlFtq4vM4",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=pokemon%20gameboy%20advance%20Emerald%20Firered%20Sapphire%20Leaf%20green%20Ruby%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/eAwAAeSwlFtq4vM4/s-l225.jpg",
-   "listed": "2026-11-11T23:22:12.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 42.71,
-   "market_n": 8,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-08T09:15:50+00:00"
   }
  ],
- "updated": "2026-12-30T00:49:04+00:00",
- "pushed": "2026-12-30T00:49:04+00:00"
+ "updated": "2026-12-30T00:55:05+00:00",
+ "pushed": "2026-12-30T00:55:05+00:00"
 }
