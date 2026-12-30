@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|900210291270|0",
+   "title": "Nintendo Switch 32GB Handheld Console HAC-001(-01) | Damaged USB-C Port Read",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 69.9,
+   "value": 124.9,
+   "profit": 30.21,
+   "roi": 0.432,
+   "margin": 0.242,
+   "condition": "Used",
+   "seller_pct": 99.7,
+   "seller_score": 10922,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £125"
+   ],
+   "url": "https://www.ebay.co.uk/itm/900210291270?hash=itemd198b6f246:g:RAMAAeSwNidrNSXJ",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Handheld%20Console%20HAC%20001%20%2001%20%20%20%20Damaged%20USB%20C%20Port%20Read&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/RAMAAeSwNidrNSXJ/s-l225.jpg",
+   "listed": "2026-12-30T16:40:19.000Z",
+   "sell_costs": 24.79,
+   "market_p25": 124.9,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-30T16:45:05+00:00"
+  },
+  {
    "id": "v1|801100078838|0",
    "title": "Pokémon SoulSilver Version Nintendo DS Game Cartridge (Tested & Working)",
    "label": "🔥 Pokemon SoulSilver",
@@ -8406,36 +8433,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-12-08T22:47:06+00:00"
-  },
-  {
-   "id": "v1|147720324600|0",
-   "title": "Sony PlayStation 4 Slim Home Console, Black, HDMI & USB-A Connectivity",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 43.87,
-   "value": 79.99,
-   "profit": 17.08,
-   "roi": 0.389,
-   "margin": 0.214,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 24,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147720324600?hash=item2264d145f8:g:IwcAAeSwOqtrGH3P",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20Slim%20Home%20Console%20%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/IwcAAeSwOqtrGH3P/s-l225.jpg",
-   "listed": "2026-12-08T22:00:49.000Z",
-   "sell_costs": 19.04,
-   "market_p25": 79.99,
-   "market_n": 15,
-   "offer_price": 32.86,
-   "platform": "ps4",
-   "time": "2026-12-08T22:05:06+00:00"
   }
  ],
- "updated": "2026-12-30T16:39:04+00:00",
- "pushed": "2026-12-30T16:39:04+00:00"
+ "updated": "2026-12-30T16:45:05+00:00",
+ "pushed": "2026-12-30T16:45:05+00:00"
 }
