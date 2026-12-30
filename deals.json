@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|840260618290|0",
+   "title": "Forza Motorsport 6 Ten Year Anniversary Edition Xbox One PEGI 3 X20-36774-02",
+   "label": "📦 20-game bundle at £0.35/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 7.1,
+   "value": 80,
+   "profit": 22.26,
+   "roi": 3.135,
+   "margin": 0.278,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 493,
+   "flags": [
+    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/840260618290?hash=itemc3a36f8832:g:CyYAAeSw9nxrNE6B",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Forza%20Motorsport%206%20Ten%20Year%20Anniversary%20Edition%20Xbox%20One%20PEGI%203%20X20%2036774%2002&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/CyYAAeSw9nxrNE6B/s-l225.jpg",
+   "listed": "2026-12-30T00:22:23.000Z",
+   "sell_costs": 50.64,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 3.72,
+   "platform": "xbox",
+   "time": "2026-12-30T00:27:06+00:00"
+  },
+  {
    "id": "v1|860275467440|0",
    "title": "Sony PlayStation 4 Slim Home Console - Black, USB-A Connectivity",
    "label": "🔥 PS4 console",
@@ -8414,35 +8441,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-12-08T09:15:50+00:00"
-  },
-  {
-   "id": "v1|128238996734|0",
-   "title": "Nintendo Switch Console 32GB 1080p Wi-Fi USB-C Neon Red/Green Joy-Con HAC-001",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 48.8,
-   "value": 99.95,
-   "profit": 29.56,
-   "roi": 0.606,
-   "margin": 0.296,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 71,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £100"
-   ],
-   "url": "https://www.ebay.co.uk/itm/128238996734?hash=item1ddba3ccfe:g:V6MAAeSwasFrFyIX",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%2032GB%201080p%20Wi%20Fi%20USB%20C%20Neon%20Red%20Green%20Joy%20Con%20HAC%20001&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/V6MAAeSwasFrFyIX/s-l225.jpg",
-   "listed": "2026-12-07T21:17:45.000Z",
-   "sell_costs": 21.59,
-   "market_p25": 99.95,
-   "market_n": 23,
-   "offer_price": 38.61,
-   "platform": "switch",
-   "time": "2026-12-07T21:23:05+00:00"
   }
  ],
- "updated": "2026-12-30T00:17:05+00:00",
- "pushed": "2026-12-30T00:17:05+00:00"
+ "updated": "2026-12-30T00:27:06+00:00",
+ "pushed": "2026-12-30T00:27:06+00:00"
 }
