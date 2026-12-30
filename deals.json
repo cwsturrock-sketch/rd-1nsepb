@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|366912970488|0",
+   "title": "Nintendo Wii U 32GB Black Home Console PAL 1080p Wi-Fi WUP-101(03)",
+   "label": "🔥 Wii U console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 23.27,
+   "value": 59.08,
+   "profit": 19.45,
+   "roi": 0.836,
+   "margin": 0.329,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 4,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 4 reviews)",
+    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £59"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366912970488?hash=item556db79ef8:g:~DAAAeSwRC1rNQDw",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%2032GB%20Black%20Home%20Console%20PAL%201080p%20Wi%20Fi%20WUP%20101%2003%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/~DAAAeSwRC1rNQDw/s-l225.jpg",
+   "listed": "2026-12-30T13:03:57.000Z",
+   "sell_costs": 16.36,
+   "market_p25": 59.08,
+   "market_n": 22,
+   "offer_price": 16.91,
+   "platform": "wii u",
+   "time": "2026-12-30T13:07:06+00:00"
+  },
+  {
    "id": "v1|206800367788|0",
    "title": "Sony PlayStation 4 Slim 500GB Console - Black",
    "label": "🔥 PS4 console",
@@ -8408,36 +8436,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-08T18:35:04+00:00"
-  },
-  {
-   "id": "v1|407420125200|0",
-   "title": "job lot xbox 360 29 games",
-   "label": "📦 29-game bundle at £0.82/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 23.87,
-   "value": 116,
-   "profit": 32.38,
-   "roi": 1.357,
-   "margin": 0.279,
-   "condition": "Very Good",
-   "seller_pct": 94.0,
-   "seller_score": 44,
-   "flags": [
-    "⚠️ Seller trust low (94.0% · 44 reviews)",
-    "⚠️ Bundle value is a guess (29 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407420125200?hash=item5edc21c010:g:t3oAAeSw~21rGEv7",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=job%20lot%20xbox%20360%2029%20games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/t3oAAeSw~21rGEv7/s-l225.jpg",
-   "listed": "2026-12-08T18:31:03.000Z",
-   "sell_costs": 59.75,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 14.64,
-   "platform": "xbox",
-   "time": "2026-12-08T18:35:04+00:00"
   }
  ],
- "updated": "2026-12-30T12:59:05+00:00",
- "pushed": "2026-12-30T12:59:05+00:00"
+ "updated": "2026-12-30T13:07:06+00:00",
+ "pushed": "2026-12-30T13:07:06+00:00"
 }
