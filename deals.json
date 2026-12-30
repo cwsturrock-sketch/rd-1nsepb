@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|860278590904|0",
+   "title": "Nintendo Wii U 8GB White Console Untested",
+   "label": "🔥 Wii U console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.18,
+   "value": 59.08,
+   "profit": 28.54,
+   "roi": 2.013,
+   "margin": 0.483,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 1062,
+   "flags": [
+    "⚠️ Untested",
+    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £59"
+   ],
+   "url": "https://www.ebay.co.uk/itm/860278590904?hash=itemc84c998db8:g:RsoAAeSwZRdrNWbY",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Wii%20U%208GB%20White%20Console%20Untested&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/RsoAAeSwZRdrNWbY/s-l225.jpg",
+   "listed": "2026-12-30T20:18:26.000Z",
+   "sell_costs": 16.36,
+   "market_p25": 59.08,
+   "market_n": 24,
+   "offer_price": 9.18,
+   "platform": "wii u",
+   "time": "2026-12-30T20:23:06+00:00"
+  },
+  {
    "id": "v1|327534284113|0",
    "title": "Family Games Compendium: 20 Games (Sony PlayStation 1) PAL - Complete in Box ",
    "label": "📦 20-game bundle at £0.41/game",
@@ -8419,36 +8447,8 @@
    "offer_price": 18.27,
    "platform": "megadrive",
    "time": "2026-12-09T15:31:06+00:00"
-  },
-  {
-   "id": "v1|840206190298|0",
-   "title": "Official Nintendo Wii U 32GB Black Console Only WUP-101(03) PAL UK Untested",
-   "label": "🔥 Wii U console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 30.08,
-   "value": 60,
-   "profit": 13.44,
-   "roi": 0.447,
-   "margin": 0.224,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 36,
-   "flags": [
-    "⚠️ Untested",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £88"
-   ],
-   "url": "https://www.ebay.co.uk/itm/840206190298?hash=itemc3a03106da:g:EQ8AAeSw~WRrGXKB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Official%20Nintendo%20Wii%20U%2032GB%20Black%20Console%20Only%20WUP%20101%2003%20%20PAL%20UK%20Untested&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EQ8AAeSw~WRrGXKB/s-l225.jpg",
-   "listed": "2026-12-09T15:26:22.000Z",
-   "sell_costs": 16.48,
-   "market_p25": 87.63,
-   "market_n": 17,
-   "offer_price": 22.7,
-   "platform": "wii u",
-   "time": "2026-12-09T15:31:06+00:00"
   }
  ],
- "updated": "2026-12-30T20:15:05+00:00",
- "pushed": "2026-12-30T20:15:05+00:00"
+ "updated": "2026-12-30T20:23:06+00:00",
+ "pushed": "2026-12-30T20:23:06+00:00"
 }
