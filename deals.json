@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|880247563018|0",
+   "title": "Nintendo Switch V1 HAC-001 Console + Joy-Cons Offline only - Read Description",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 76.87,
+   "value": 129.95,
+   "profit": 27.65,
+   "roi": 0.36,
+   "margin": 0.213,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 204,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/880247563018?hash=itemccf2d7e30a:g:m7UAAeSw2TxrNKLG",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V1%20HAC%20001%20Console%20%20%20Joy%20Cons%20Offline%20only%20%20%20Read%20Description&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/m7UAAeSw2TxrNKLG/s-l225.jpg",
+   "listed": "2026-12-30T06:26:34.000Z",
+   "sell_costs": 25.43,
+   "market_p25": 129.95,
+   "market_n": 17,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-30T06:31:06+00:00"
+  },
+  {
    "id": "v1|377776329582|0",
    "title": "SUPER MARIO BROS 32X - NEW NES PORT FOR 32X  - PAL - FULLY BOXED + TESTED",
    "label": "📦 32-game bundle at £1.04/game",
@@ -8409,36 +8436,8 @@
    "platform": "ps2",
    "source": "sweep",
    "time": "2026-12-08T17:19:46+00:00"
-  },
-  {
-   "id": "v1|227652787351|0",
-   "title": "Sony PS Vita Handheld System Console, Black, ANALOGUE STICK PROBLEM",
-   "label": "🔥 PS Vita console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 62.0,
-   "value": 110,
-   "profit": 25.12,
-   "roi": 0.405,
-   "margin": 0.228,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 67,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 17 current UK listings start at £113"
-   ],
-   "url": "https://www.ebay.co.uk/itm/227652787351?hash=item350129dc97:g:vQsAAeSwWcVrGCvE",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PS%20Vita%20Handheld%20System%20Console%20%20Black%20%20ANALOGUE%20STICK%20PROBLEM&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/vQsAAeSwWcVrGCvE/s-l225.jpg",
-   "listed": "2026-12-08T16:21:40.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 113.49,
-   "market_n": 17,
-   "offer_price": 52.7,
-   "platform": "vita",
-   "time": "2026-12-08T16:27:06+00:00"
   }
  ],
- "updated": "2026-12-30T06:29:04+00:00",
- "pushed": "2026-12-30T06:29:04+00:00"
+ "updated": "2026-12-30T06:31:06+00:00",
+ "pushed": "2026-12-30T06:31:06+00:00"
 }
