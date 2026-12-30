@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|327534284113|0",
+   "title": "Family Games Compendium: 20 Games (Sony PlayStation 1) PAL - Complete in Box ",
+   "label": "📦 20-game bundle at £0.41/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 8.29,
+   "value": 80,
+   "profit": 21.07,
+   "roi": 2.542,
+   "margin": 0.263,
+   "condition": "Acceptable",
+   "seller_pct": 100.0,
+   "seller_score": 1438,
+   "flags": [
+    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327534284113?hash=item4c42908d51:g:C2cAAeSw4iZrNWAm",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Family%20Games%20Compendium%20%2020%20Games%20%20Sony%20PlayStation%201%20%20PAL%20%20%20Complete%20in%20Box%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/C2cAAeSw4iZrNWAm/s-l225.jpg",
+   "listed": "2026-12-30T19:51:36.000Z",
+   "sell_costs": 50.64,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 4.17,
+   "platform": "ps1",
+   "time": "2026-12-30T19:55:05+00:00"
+  },
+  {
    "id": "v1|801100516681|0",
    "title": "WWF Road to Wrestlemania X8 Nintendo Gameboy Advance Cartridge Only Tested PAL",
    "label": "📦 8-game bundle at £0.81/game",
@@ -8420,35 +8447,8 @@
    "offer_price": 22.7,
    "platform": "wii u",
    "time": "2026-12-09T15:31:06+00:00"
-  },
-  {
-   "id": "v1|801023422771|0",
-   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - AVP ALIEN VS PREDATOR - MARINE CAMPAIGN",
-   "label": "📦 32-game bundle at £0.73/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 23.49,
-   "value": 192,
-   "profit": 97.53,
-   "roi": 4.152,
-   "margin": 0.508,
-   "condition": "Good",
-   "seller_pct": 99.2,
-   "seller_score": 1804,
-   "flags": [
-    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801023422771?hash=itemba80b77133:g:MkgAAeSwB1ZrGXKJ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20AVP%20ALIEN%20VS%20PREDATOR%20%20%20MARINE%20CAMPAIGN&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/MkgAAeSwB1ZrGXKJ/s-l225.jpg",
-   "listed": "2026-12-09T15:24:16.000Z",
-   "sell_costs": 70.98,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 18.27,
-   "platform": "megadrive",
-   "time": "2026-12-09T15:29:05+00:00"
   }
  ],
- "updated": "2026-12-30T19:49:05+00:00",
- "pushed": "2026-12-30T19:49:05+00:00"
+ "updated": "2026-12-30T19:55:05+00:00",
+ "pushed": "2026-12-30T19:55:05+00:00"
 }
