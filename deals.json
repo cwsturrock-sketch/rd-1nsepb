@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|327535467287|0",
+   "title": "EA Sports Fifa 20 21 And 22 Game Bundle Playstation 4 PS4 All Three games",
+   "label": "📦 22-game bundle at £0.53/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 11.6,
+   "value": 88,
+   "profit": 23.74,
+   "roi": 2.046,
+   "margin": 0.27,
+   "condition": "Like New",
+   "seller_pct": 100.0,
+   "seller_score": 826,
+   "flags": [
+    "⚠️ Bundle value is a guess (22 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327535467287?hash=item4c42a29b17:g:a~MAAeSwDstrNmFA",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=EA%20Sports%20Fifa%2020%2021%20And%2022%20Game%20Bundle%20Playstation%204%20PS4%20All%20Three%20games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/a~MAAeSwDstrNmFA/s-l225.jpg",
+   "listed": "2026-12-31T14:08:26.000Z",
+   "sell_costs": 52.66,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 7.36,
+   "platform": "ps4",
+   "time": "2026-12-31T14:13:05+00:00"
+  },
+  {
    "id": "v1|168960128846|0",
    "title": "Nintendo Switch HAC-001 32GB Wi‑Fi Console w/ Neon Red/Blue Joy-Cons Dock",
    "label": "🔥 Nintendo Switch console",
@@ -8423,35 +8450,8 @@
    "offer_price": 9.17,
    "platform": "gameboy",
    "time": "2026-12-09T19:21:06+00:00"
-  },
-  {
-   "id": "v1|147721591198|0",
-   "title": "40 Best Windows '95 Games",
-   "label": "📦 95-game bundle at £0.07/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 6.24,
-   "value": 380,
-   "profit": 247.22,
-   "roi": 39.619,
-   "margin": 0.651,
-   "condition": "Good",
-   "seller_pct": 99.8,
-   "seller_score": 344526,
-   "flags": [
-    "⚠️ Bundle value is a guess (95 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/147721591198?hash=item2264e4999e:g:ZUQAAeSwcEtrGaDe",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=40%20Best%20Windows%20%2095%20Games&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ZUQAAeSwcEtrGaDe/s-l225.jpg",
-   "listed": "2026-12-09T18:41:31.000Z",
-   "sell_costs": 126.54,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-09T18:45:05+00:00"
   }
  ],
- "updated": "2026-12-31T14:03:05+00:00",
- "pushed": "2026-12-31T14:03:05+00:00"
+ "updated": "2026-12-31T14:13:05+00:00",
+ "pushed": "2026-12-31T14:13:05+00:00"
 }
