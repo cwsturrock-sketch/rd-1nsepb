@@ -1,6 +1,35 @@
 {
  "deals": [
   {
+   "id": "v1|128279520729|0",
+   "title": "Sony PlayStation 4 PS4 Home Console Black, HDMI & USB-A Connectivity. no leads",
+   "label": "🔥 PS4 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 38.15,
+   "value": 69.99,
+   "profit": 14.08,
+   "roi": 0.369,
+   "margin": 0.201,
+   "condition": "For parts or not working",
+   "seller_pct": 0.0,
+   "seller_score": 0,
+   "flags": [
+    "⚠️ Seller trust low (0.0% · 0 reviews)",
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 11 current UK listings start at £70"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128279520729?hash=item1dde0e25d9:g:QmYAAeSw1YRrNq12",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Home%20Console%20Black%20%20HDMI%20%20%20USB%20A%20Connectivity%20%20no%20leads&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/QmYAAeSw1YRrNq12/s-l225.jpg",
+   "listed": "2026-12-31T19:36:11.000Z",
+   "sell_costs": 17.76,
+   "market_p25": 69.99,
+   "market_n": 11,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2026-12-31T19:41:05+00:00"
+  },
+  {
    "id": "v1|820548945282|627253182487",
    "title": "Ps5 Slim Console Disc Edition 1Tb Ssd White Blu Ray",
    "label": "🔥 PS5 console",
@@ -8423,35 +8452,8 @@
    "offer_price": 11.89,
    "platform": "ps1",
    "time": "2026-12-10T16:07:05+00:00"
-  },
-  {
-   "id": "v1|880195048364|0",
-   "title": "Nintendo N64 Console Unable To Test Missing Leads",
-   "label": "🔥 N64 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 30.08,
-   "value": 60,
-   "profit": 13.44,
-   "roi": 0.447,
-   "margin": 0.224,
-   "condition": "For parts or not working",
-   "seller_pct": 98.4,
-   "seller_score": 381,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £100"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880195048364?hash=itemccefb693ac:g:VTEAAeSwnAFrGqub",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20N64%20Console%20Unable%20To%20Test%20Missing%20Leads&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/VTEAAeSwnAFrGqub/s-l225.jpg",
-   "listed": "2026-12-10T13:40:36.000Z",
-   "sell_costs": 16.48,
-   "market_p25": 100.28999999999999,
-   "market_n": 20,
-   "offer_price": 22.7,
-   "platform": "n64",
-   "time": "2026-12-10T13:45:06+00:00"
   }
  ],
- "updated": "2026-12-31T19:31:06+00:00",
- "pushed": "2026-12-31T19:31:06+00:00"
+ "updated": "2026-12-31T19:41:05+00:00",
+ "pushed": "2026-12-31T19:41:05+00:00"
 }
