@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407468318111|0",
+   "title": "Nintendo Switch Handheld Console Black with Purple/Green Joy-Con, USB-C",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 50.88,
+   "value": 118.80999999999999,
+   "profit": 43.92,
+   "roi": 0.863,
+   "margin": 0.37,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 211,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £119"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407468318111?hash=item5edf011d9f:g:OTwAAeSwzOhrNlDP",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Handheld%20Console%20Black%20with%20Purple%20Green%20Joy%20Con%20%20USB%20C&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/OTwAAeSwzOhrNlDP/s-l225.jpg",
+   "listed": "2026-12-31T12:57:11.000Z",
+   "sell_costs": 24.01,
+   "market_p25": 118.80999999999999,
+   "market_n": 20,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2026-12-31T13:01:07+00:00"
+  },
+  {
    "id": "v1|168959975073|0",
    "title": "56x Empty Video Game Cases ONLY Job Lot PS4 PS3 Xbox Wii Wii U PSP NO DISCS",
    "label": "📦 56-game bundle at £0.77/game",
@@ -8422,35 +8450,8 @@
    "offer_price": null,
    "platform": "megadrive",
    "time": "2026-12-09T18:37:05+00:00"
-  },
-  {
-   "id": "v1|257891912260|0",
-   "title": "ATGames Sega Mega Drive Flashback HD 2017 85 Games Boxed Tested Working",
-   "label": "📦 85-game bundle at £1.11/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 93.98,
-   "value": 510,
-   "profit": 277.84,
-   "roi": 2.956,
-   "margin": 0.545,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1770,
-   "flags": [
-    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257891912260?hash=item3c0b8e4a44:g:H4AAAeSwRC5rGZzx",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=ATGames%20Sega%20Mega%20Drive%20Flashback%20HD%202017%2085%20Games%20Boxed%20Tested%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/H4AAAeSwRC5rGZzx/s-l225.jpg",
-   "listed": "2026-12-09T18:26:23.000Z",
-   "sell_costs": 138.18,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "megadrive",
-   "time": "2026-12-09T18:31:05+00:00"
   }
  ],
- "updated": "2026-12-31T12:51:04+00:00",
- "pushed": "2026-12-31T12:51:04+00:00"
+ "updated": "2026-12-31T13:01:07+00:00",
+ "pushed": "2026-12-31T13:01:07+00:00"
 }
