@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|336972495916|0",
+   "title": "Red Hot Hits 30 (Commodore 64) 30 Games On 4 Cassettes - Tested & Working",
+   "label": "📦 30-game bundle at £0.40/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 12.0,
+   "value": 120,
+   "profit": 47.24,
+   "roi": 3.937,
+   "margin": 0.394,
+   "condition": "Good",
+   "seller_pct": 100.0,
+   "seller_score": 2061,
+   "flags": [
+    "⚠️ Bundle value is a guess (30 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/336972495916?hash=item4e75203c2c:g:W8YAAeSwK8Np1hsq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Red%20Hot%20Hits%2030%20%20Commodore%2064%20%2030%20Games%20On%204%20Cassettes%20%20%20Tested%20%20%20Working&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/W8YAAeSwK8Np1hsq/s-l225.jpg",
+   "listed": "2026-12-31T20:01:01.000Z",
+   "sell_costs": 60.76,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 10.2,
+   "platform": "default",
+   "time": "2026-12-31T20:05:05+00:00"
+  },
+  {
    "id": "v1|128279520729|0",
    "title": "Sony PlayStation 4 PS4 Home Console Black, HDMI & USB-A Connectivity. no leads",
    "label": "🔥 PS4 console",
@@ -8425,35 +8452,8 @@
    "platform": "gameboy",
    "source": "sweep",
    "time": "2026-12-10T17:07:53+00:00"
-  },
-  {
-   "id": "v1|287791325798|0",
-   "title": "Family Games Compendium 20 Games on 3 Discs PlayStation PS1 PAL",
-   "label": "📦 20-game bundle at £0.70/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 13.99,
-   "value": 80,
-   "profit": 15.37,
-   "roi": 1.099,
-   "margin": 0.192,
-   "condition": "Very Good",
-   "seller_pct": 99.7,
-   "seller_score": 7361,
-   "flags": [
-    "⚠️ Bundle value is a guess (20 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/287791325798?hash=item4301b32266:g:QbkAAeSweddrGs1i",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Family%20Games%20Compendium%2020%20Games%20on%203%20Discs%20PlayStation%20PS1%20PAL&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/QbkAAeSweddrGs1i/s-l225.jpg",
-   "listed": "2026-12-10T16:03:44.000Z",
-   "sell_costs": 50.64,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": 11.89,
-   "platform": "ps1",
-   "time": "2026-12-10T16:07:05+00:00"
   }
  ],
- "updated": "2026-12-31T20:03:04+00:00",
- "pushed": "2026-12-31T20:03:04+00:00"
+ "updated": "2026-12-31T20:05:05+00:00",
+ "pushed": "2026-12-31T20:05:05+00:00"
 }
