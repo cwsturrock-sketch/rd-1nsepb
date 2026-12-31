@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168960320559|0",
+   "title": "Nintendo Switch 32GB Version 1 HAC-001 Console Only",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 52.98,
+   "value": 118.80999999999999,
+   "profit": 41.82,
+   "roi": 0.789,
+   "margin": 0.352,
+   "condition": "Used",
+   "seller_pct": 99.6,
+   "seller_score": 8431,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £119"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168960320559?hash=item2756d1e42f:g:FU0AAeSwoqJrNncR",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Version%201%20HAC%20001%20Console%20Only&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/FU0AAeSwoqJrNncR/s-l225.jpg",
+   "listed": "2026-12-31T15:46:03.000Z",
+   "sell_costs": 24.01,
+   "market_p25": 118.80999999999999,
+   "market_n": 20,
+   "offer_price": 42.49,
+   "platform": "switch",
+   "time": "2026-12-31T15:51:05+00:00"
+  },
+  {
    "id": "v1|307362468829|0",
    "title": "Sony PlayStation 1 PS1 Console SCPH-5502 PAL Grey Home Console 1997",
    "label": "🔥 PS1 console",
@@ -8421,36 +8448,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-10T10:59:05+00:00"
-  },
-  {
-   "id": "v1|257892711291|0",
-   "title": "Sony PlayStation 4 PS4 Black Home Console with USB-A Connectivity.",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 48.95,
-   "value": 89.89,
-   "profit": 20.63,
-   "roi": 0.422,
-   "margin": 0.23,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 113,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 15 current UK listings start at £90"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257892711291?hash=item3c0b9a7b7b:g:8P0AAeSwuLprGm3I",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Black%20Home%20Console%20with%20USB%20A%20Connectivity%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/8P0AAeSwuLprGm3I/s-l225.jpg",
-   "listed": "2026-12-10T09:30:01.000Z",
-   "sell_costs": 20.31,
-   "market_p25": 89.89,
-   "market_n": 15,
-   "offer_price": null,
-   "platform": "ps4",
-   "time": "2026-12-10T09:31:06+00:00"
   }
  ],
- "updated": "2026-12-31T15:45:04+00:00",
- "pushed": "2026-12-31T15:45:04+00:00"
+ "updated": "2026-12-31T15:51:05+00:00",
+ "pushed": "2026-12-31T15:51:05+00:00"
 }
