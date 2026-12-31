@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|960371950586|0",
+   "title": "WII PARTY (Nintendo Wii, Rare, 80 Games, Fantastic Fun for Family, Complete)",
+   "label": "📦 80-game bundle at £0.26/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 21.0,
+   "value": 320,
+   "profit": 187.64,
+   "roi": 8.935,
+   "margin": 0.586,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 5201,
+   "flags": [
+    "⚠️ Bundle value is a guess (80 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960371950586?hash=itemdf9aa103fa:g:FA4AAeSw7HVrNoAW",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=WII%20PARTY%20%20Nintendo%20Wii%20%20Rare%20%2080%20Games%20%20Fantastic%20Fun%20for%20Family%20%20Complete%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/FA4AAeSw7HVrNoAW/s-l225.jpg",
+   "listed": "2026-12-31T16:22:40.000Z",
+   "sell_costs": 111.36,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "wii",
+   "time": "2026-12-31T16:27:04+00:00"
+  },
+  {
    "id": "v1|168960320559|0",
    "title": "Nintendo Switch 32GB Version 1 HAC-001 Console Only",
    "label": "🔥 Nintendo Switch console",
@@ -8421,35 +8448,8 @@
    "offer_price": 27.11,
    "platform": "switch",
    "time": "2026-12-10T11:09:06+00:00"
-  },
-  {
-   "id": "v1|940158418623|0",
-   "title": "Nintendo Switch Console Tablet Only Working",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 59.99,
-   "value": 114.9,
-   "profit": 31.4,
-   "roi": 0.523,
-   "margin": 0.273,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 4699,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £115"
-   ],
-   "url": "https://www.ebay.co.uk/itm/940158418623?hash=itemdae5cefebf:g:RV8AAeSw~WRrGoS~",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Console%20Tablet%20Only%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/RV8AAeSw~WRrGoS~/s-l225.jpg",
-   "listed": "2026-12-10T10:55:03.000Z",
-   "sell_costs": 23.51,
-   "market_p25": 114.9,
-   "market_n": 13,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-10T10:59:05+00:00"
   }
  ],
- "updated": "2026-12-31T16:23:04+00:00",
- "pushed": "2026-12-31T16:23:04+00:00"
+ "updated": "2026-12-31T16:27:04+00:00",
+ "pushed": "2026-12-31T16:27:04+00:00"
 }
