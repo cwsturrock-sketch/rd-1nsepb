@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|168960128846|0",
+   "title": "Nintendo Switch HAC-001 32GB Wi‑Fi Console w/ Neon Red/Blue Joy-Cons Dock",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 45.68,
+   "value": 118.80999999999999,
+   "profit": 49.12,
+   "roi": 1.075,
+   "margin": 0.413,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 248,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £119"
+   ],
+   "url": "https://www.ebay.co.uk/itm/168960128846?hash=item2756cef74e:g:P~wAAeSwqeNrNlpE",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%2032GB%20Wi%20Fi%20Console%20w%20%20Neon%20Red%20Blue%20Joy%20Cons%20Dock&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/P~wAAeSwqeNrNlpE/s-l225.jpg",
+   "listed": "2026-12-31T13:37:51.000Z",
+   "sell_costs": 24.01,
+   "market_p25": 118.80999999999999,
+   "market_n": 20,
+   "offer_price": 35.95,
+   "platform": "switch",
+   "time": "2026-12-31T13:41:05+00:00"
+  },
+  {
    "id": "v1|407468318111|0",
    "title": "Nintendo Switch Handheld Console Black with Purple/Green Joy-Con, USB-C",
    "label": "🔥 Nintendo Switch console",
@@ -8423,35 +8450,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-09T18:45:05+00:00"
-  },
-  {
-   "id": "v1|257891922984|0",
-   "title": "AtGames Sega Mega Drive Flashback 2018 85 Games HDMI Console Tested Working",
-   "label": "📦 85-game bundle at £0.75/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 63.98,
-   "value": 510,
-   "profit": 307.84,
-   "roi": 4.812,
-   "margin": 0.604,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 1770,
-   "flags": [
-    "⚠️ Bundle value is a guess (85 games from the title × an average price): check the photos for what's actually in it"
-   ],
-   "url": "https://www.ebay.co.uk/itm/257891922984?hash=item3c0b8e7428:g:IgcAAeSwoZlrGZ4z",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=AtGames%20Sega%20Mega%20Drive%20Flashback%202018%2085%20Games%20HDMI%20Console%20Tested%20Working&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/IgcAAeSwoZlrGZ4z/s-l225.jpg",
-   "listed": "2026-12-09T18:31:56.000Z",
-   "sell_costs": 138.18,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "megadrive",
-   "time": "2026-12-09T18:37:05+00:00"
   }
  ],
- "updated": "2026-12-31T13:35:05+00:00",
- "pushed": "2026-12-31T13:35:05+00:00"
+ "updated": "2026-12-31T13:41:05+00:00",
+ "pushed": "2026-12-31T13:41:05+00:00"
 }
