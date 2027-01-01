@@ -1,6 +1,60 @@
 {
  "deals": [
   {
+   "id": "v1|801106532515|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  DUKE NUKEM",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106532515?hash=itemba85ab98a3:g:xGIAAeSw6eprN7V1",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20DUKE%20NUKEM&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/xGIAAeSw6eprN7V1/s-l225.jpg",
+   "listed": "2027-01-01T14:17:42.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:21:05+00:00"
+  },
+  {
+   "id": "v1|801106530772|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  CITY CARNAGE 2D",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106530772?hash=itemba85ab91d4:g:wi4AAeSwpEprN7Uk",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20CITY%20CARNAGE%202D&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/wi4AAeSwpEprN7Uk/s-l225.jpg",
+   "listed": "2027-01-01T14:16:13.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:21:05+00:00"
+  },
+  {
    "id": "v1|801106528851|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  CITY CARNAGE 3D",
    "label": "📦 32-game bundle at £0.56/game",
@@ -8377,63 +8431,8 @@
    "offer_price": 40.38,
    "platform": "switch",
    "time": "2026-12-11T10:51:05+00:00"
-  },
-  {
-   "id": "v1|407426538148|0",
-   "title": "Nintendo Switch V2 HAC-001(01) - Console Only - Tested & Working 048100232518",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 44.99,
-   "value": 130,
-   "profit": 59.57,
-   "roi": 1.324,
-   "margin": 0.458,
-   "condition": "Used",
-   "seller_pct": 99.9,
-   "seller_score": 5355,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407426538148?hash=item5edc839aa4:g:EkEAAeSwwktrG82Z",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20V2%20HAC%20001%2001%20%20%20%20Console%20Only%20%20%20Tested%20%20%20Working%20048100232518&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EkEAAeSwwktrG82Z/s-l225.jpg",
-   "listed": "2026-12-11T10:17:17.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 169.99,
-   "market_n": 16,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-11T10:21:05+00:00"
-  },
-  {
-   "id": "v1|880197388556|0",
-   "title": "Nintendo Switch Lite Yellow Handheld Console, USB-C, Headphone Jack",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.64,
-   "value": 97.67999999999999,
-   "profit": 20.74,
-   "roi": 0.373,
-   "margin": 0.212,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 390,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 28 current UK listings start at £98"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880197388556?hash=itemccefda490c:g:zkkAAeSwMxprG8wQ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Yellow%20Handheld%20Console%20%20USB%20C%20%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zkkAAeSwMxprG8wQ/s-l225.jpg",
-   "listed": "2026-12-11T10:11:51.000Z",
-   "sell_costs": 21.3,
-   "market_p25": 97.67999999999999,
-   "market_n": 28,
-   "offer_price": 44.8,
-   "platform": "switch",
-   "time": "2026-12-11T10:15:06+00:00"
   }
  ],
- "updated": "2027-01-01T14:19:05+00:00",
- "pushed": "2027-01-01T14:19:05+00:00"
+ "updated": "2027-01-01T14:21:05+00:00",
+ "pushed": "2027-01-01T14:21:05+00:00"
 }
