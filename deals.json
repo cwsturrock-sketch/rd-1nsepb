@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|366916521922|0",
+   "title": "Lexibook JG7400_03. RETRO  TV Game Console, UNUSED boxed complete, 60 games",
+   "label": "📦 60-game bundle at £0.24/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 14.51,
+   "value": 240,
+   "profit": 134.37,
+   "roi": 9.261,
+   "margin": 0.56,
+   "condition": "Opened – never used",
+   "seller_pct": 100.0,
+   "seller_score": 470,
+   "flags": [
+    "⚠️ Bundle value is a guess (60 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366916521922?hash=item556dedcfc2:g:TUsAAeSw1E1rN4l0",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Lexibook%20JG7400_03%20%20RETRO%20%20TV%20Game%20Console%20%20UNUSED%20boxed%20complete%20%2060%20games&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/TUsAAeSw1E1rN4l0/s-l225.jpg",
+   "listed": "2027-01-01T11:18:26.000Z",
+   "sell_costs": 91.12,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": null,
+   "platform": "default",
+   "time": "2027-01-01T11:23:04+00:00"
+  },
+  {
    "id": "v1|327536638453|0",
    "title": "Sony PlayStation 1 PS1 Home Console Grey with AV Multi Out Connectivity",
    "label": "🔥 PS1 console",
@@ -8421,36 +8448,8 @@
    "offer_price": 35.95,
    "platform": "switch",
    "time": "2026-12-10T17:39:07+00:00"
-  },
-  {
-   "id": "v1|820462789426|0",
-   "title": "Sony PlayStation 4 500GB Home Console - White",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 57.91,
-   "value": 109.99,
-   "profit": 29.2,
-   "roi": 0.504,
-   "margin": 0.265,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 17,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 17 reviews)",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £110"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820462789426?hash=itembf0764a332:g:jFEAAeSwcnVrGttg",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20500GB%20Home%20Console%20%20%20White&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/jFEAAeSwcnVrGttg/s-l225.jpg",
-   "listed": "2026-12-10T17:05:57.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 109.99,
-   "market_n": 13,
-   "offer_price": 44.8,
-   "platform": "ps4",
-   "time": "2026-12-10T17:11:06+00:00"
   }
  ],
- "updated": "2027-01-01T11:21:04+00:00",
- "pushed": "2027-01-01T11:21:04+00:00"
+ "updated": "2027-01-01T11:23:04+00:00",
+ "pushed": "2027-01-01T11:23:04+00:00"
 }
