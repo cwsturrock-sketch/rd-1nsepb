@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801106522398|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  VOXELIKE",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106522398?hash=itemba85ab711e:g:HkoAAeSw9FBrN7Pq",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20VOXELIKE&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/HkoAAeSw9FBrN7Pq/s-l225.jpg",
+   "listed": "2027-01-01T14:11:08.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:15:05+00:00"
+  },
+  {
    "id": "v1|801106520596|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - TIDELINE GT",
    "label": "📦 32-game bundle at £0.56/game",
@@ -8406,38 +8433,8 @@
    "offer_price": 40.38,
    "platform": "ps4",
    "time": "2026-12-10T21:53:06+00:00"
-  },
-  {
-   "id": "v1|880195920908|0",
-   "title": "Nintendo Pokémon HeartGold Version for Nintendo DS Game Cartridge (NTR-IPKP-EUR)",
-   "label": "🔥 Pokemon HeartGold",
-   "verdict": "🟡 CONSIDER",
-   "cost": 41.36,
-   "value": 80.0,
-   "profit": 24.1,
-   "roi": 0.583,
-   "margin": 0.301,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 1,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 1 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £80"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880195920908?hash=itemccefc3e40c:g:CpMAAeSwD-xrGx0Y",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Pok%C3%A9mon%20HeartGold%20Version%20for%20Nintendo%20DS%20Game%20Cartridge%20%20NTR%20IPKP%20EUR%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/CpMAAeSwD-xrGx0Y/s-l225.jpg",
-   "listed": "2026-12-10T21:44:10.000Z",
-   "sell_costs": 14.54,
-   "market_p25": 80.0,
-   "market_n": 23,
-   "offer_price": 32.86,
-   "platform": "ds",
-   "time": "2026-12-10T21:49:07+00:00"
   }
  ],
- "updated": "2027-01-01T14:13:06+00:00",
- "pushed": "2027-01-01T14:13:06+00:00"
+ "updated": "2027-01-01T14:15:05+00:00",
+ "pushed": "2027-01-01T14:15:05+00:00"
 }
