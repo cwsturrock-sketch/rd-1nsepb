@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|940209810666|0",
+   "title": "Guardian Heroes PAL Game Boxed For Sega Saturn",
+   "label": "🔥 Guardian Heroes",
+   "verdict": "🟡 CONSIDER",
+   "cost": 87.99,
+   "value": 150,
+   "profit": 38.51,
+   "roi": 0.438,
+   "margin": 0.257,
+   "condition": "Good",
+   "seller_pct": 98.9,
+   "seller_score": 13512,
+   "flags": [
+    "ℹ️ Too few current listings to check the market price"
+   ],
+   "url": "https://www.ebay.co.uk/itm/940209810666?hash=itemdae8df2cea:g:d0AAAeSwAMRrN40g",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Guardian%20Heroes%20PAL%20Game%20Boxed%20For%20Sega%20Saturn&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/d0AAAeSwAMRrN40g/s-l225.jpg",
+   "listed": "2027-01-01T11:25:23.000Z",
+   "sell_costs": 23.5,
+   "market_p25": null,
+   "market_n": 3,
+   "offer_price": null,
+   "platform": "saturn",
+   "time": "2027-01-01T11:29:06+00:00"
+  },
+  {
    "id": "v1|366916521922|0",
    "title": "Lexibook JG7400_03. RETRO  TV Game Console, UNUSED boxed complete, 60 games",
    "label": "📦 60-game bundle at £0.24/game",
@@ -8420,36 +8447,8 @@
    "offer_price": null,
    "platform": "gameboy",
    "time": "2026-12-10T18:15:07+00:00"
-  },
-  {
-   "id": "v1|820462914321|0",
-   "title": "Nintendo Switch Lite Console - Turquoise",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟡 CONSIDER",
-   "cost": 45.24,
-   "value": 100,
-   "profit": 33.16,
-   "roi": 0.733,
-   "margin": 0.332,
-   "condition": "For parts or not working",
-   "seller_pct": 100.0,
-   "seller_score": 16,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 16 reviews)",
-    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £108"
-   ],
-   "url": "https://www.ebay.co.uk/itm/820462914321?hash=itembf07668b11:g:xlEAAeSwFyxrGuF3",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Console%20%20%20Turquoise&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/xlEAAeSwFyxrGuF3/s-l225.jpg",
-   "listed": "2026-12-10T17:35:00.000Z",
-   "sell_costs": 21.6,
-   "market_p25": 108.08,
-   "market_n": 22,
-   "offer_price": 35.95,
-   "platform": "switch",
-   "time": "2026-12-10T17:39:07+00:00"
   }
  ],
- "updated": "2027-01-01T11:23:04+00:00",
- "pushed": "2027-01-01T11:23:04+00:00"
+ "updated": "2027-01-01T11:29:06+00:00",
+ "pushed": "2027-01-01T11:29:06+00:00"
 }
