@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801106606262|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  SAUCER ATTACK -THE REVENGE",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106606262?hash=itemba85acb8b6:g:jdUAAeSwbVBrN71u",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20SAUCER%20ATTACK%20%20THE%20REVENGE&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/jdUAAeSwbVBrN71u/s-l225.jpg",
+   "listed": "2027-01-01T14:51:42.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:55:04+00:00"
+  },
+  {
    "id": "v1|257928204038|0",
    "title": "Pokémon Go Team Rocket Battles x50/Team Rocket Grunts/SEE DESCRIPTION",
    "label": "📦 50-game bundle at £0.11/game",
@@ -8381,36 +8408,8 @@
    "offer_price": 40.38,
    "platform": "switch",
    "time": "2026-12-12T15:19:06+00:00"
-  },
-  {
-   "id": "v1|880200340624|0",
-   "title": "21 x Xbox 360 Games Bundle Most have scratches Untested ",
-   "label": "📦 21-game bundle at £0.69/game",
-   "verdict": "🟡 CONSIDER",
-   "cost": 14.51,
-   "value": 84,
-   "profit": 17.84,
-   "roi": 1.229,
-   "margin": 0.212,
-   "condition": "Acceptable",
-   "seller_pct": 100.0,
-   "seller_score": 2427,
-   "flags": [
-    "⚠️ Bundle value is a guess (21 games from the title × an average price): check the photos for what's actually in it",
-    "⚠️ Untested"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880200340624?hash=itemccf0075490:g:9yMAAeSwCNhrHUhh",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=21%20x%20Xbox%20360%20Games%20Bundle%20Most%20have%20scratches%20Untested%20&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/9yMAAeSwCNhrHUhh/s-l225.jpg",
-   "listed": "2026-12-12T13:19:03.000Z",
-   "sell_costs": 51.65,
-   "market_p25": null,
-   "market_n": null,
-   "offer_price": null,
-   "platform": "xbox",
-   "time": "2026-12-12T13:23:04+00:00"
   }
  ],
- "updated": "2027-01-01T14:53:04+00:00",
- "pushed": "2027-01-01T14:53:04+00:00"
+ "updated": "2027-01-01T14:55:04+00:00",
+ "pushed": "2027-01-01T14:55:04+00:00"
 }
