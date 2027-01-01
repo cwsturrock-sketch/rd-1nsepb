@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|366917023833|0",
+   "title": "PS4 Slim CUH-2216A Console",
+   "label": "🔥 PS4 console",
+   "verdict": "🟢 BUY",
+   "cost": 33.3,
+   "value": 73.50999999999999,
+   "profit": 22.0,
+   "roi": 0.661,
+   "margin": 0.299,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 1271,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 10 current UK listings start at £74"
+   ],
+   "url": "https://www.ebay.co.uk/itm/366917023833?hash=item556df57859:g:KIQAAeSwWgVrN8yc",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PS4%20Slim%20CUH%202216A%20Console&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/KIQAAeSwWgVrN8yc/s-l225.jpg",
+   "listed": "2027-01-01T15:59:30.000Z",
+   "sell_costs": 18.21,
+   "market_p25": 73.50999999999999,
+   "market_n": 10,
+   "offer_price": null,
+   "platform": "ps4",
+   "time": "2027-01-01T16:03:17+00:00"
+  },
+  {
    "id": "v1|206804607985|507563927367",
    "title": "Pokemon NDS Game Card SoulSilver HeartGold Platinum Black 2DS 3DS Game Cartridge",
    "label": "🔥 Pokemon Black 2 / White 2",
@@ -8382,36 +8410,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-12T16:29:07+00:00"
-  },
-  {
-   "id": "v1|377727104027|0",
-   "title": "Nintendo Switch HAC-001(-01) Handheld Console - 32GB",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 62.94,
-   "value": 119.9,
-   "profit": 32.81,
-   "roi": 0.521,
-   "margin": 0.274,
-   "condition": "Used",
-   "seller_pct": 100.0,
-   "seller_score": 202,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £120"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377727104027?hash=item57f24a341b:g:tQYAAeSwhrBrHWrQ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20%2001%20%20Handheld%20Console%20%20%2032GB&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/tQYAAeSwhrBrHWrQ/s-l225.jpg",
-   "listed": "2026-12-12T15:47:44.000Z",
-   "sell_costs": 24.15,
-   "market_p25": 119.9,
-   "market_n": 16,
-   "offer_price": 51.0,
-   "platform": "switch",
-   "time": "2026-12-12T15:53:06+00:00"
   }
  ],
- "updated": "2027-01-01T15:57:17+00:00",
- "pushed": "2027-01-01T15:57:17+00:00"
+ "updated": "2027-01-01T16:03:17+00:00",
+ "pushed": "2027-01-01T16:03:17+00:00"
 }
