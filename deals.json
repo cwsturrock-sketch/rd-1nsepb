@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801106536961|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  TEMPEST 2000",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106536961?hash=itemba85abaa01:g:aw8AAeSwkStrN7Xb",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20TEMPEST%202000&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/aw8AAeSwkStrN7Xb/s-l225.jpg",
+   "listed": "2027-01-01T14:19:19.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:23:05+00:00"
+  },
+  {
    "id": "v1|801106532515|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  DUKE NUKEM",
    "label": "📦 32-game bundle at £0.56/game",
@@ -8404,35 +8431,8 @@
    "offer_price": null,
    "platform": "switch",
    "time": "2026-12-11T11:09:05+00:00"
-  },
-  {
-   "id": "v1|880197455139|0",
-   "title": "Nintendo Switch HAC-001 Handheld Console Tablet Only",
-   "label": "🔥 Nintendo Switch console",
-   "verdict": "🟢 BUY",
-   "cost": 50.44,
-   "value": 130,
-   "profit": 54.12,
-   "roi": 1.073,
-   "margin": 0.416,
-   "condition": "Used",
-   "seller_pct": 98.5,
-   "seller_score": 394,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 16 current UK listings start at £170"
-   ],
-   "url": "https://www.ebay.co.uk/itm/880197455139?hash=itemccefdb4d23:g:FIUAAeSwb5hrG9SE",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20HAC%20001%20Handheld%20Console%20Tablet%20Only&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/FIUAAeSwb5hrG9SE/s-l225.jpg",
-   "listed": "2026-12-11T10:47:45.000Z",
-   "sell_costs": 25.44,
-   "market_p25": 169.99,
-   "market_n": 16,
-   "offer_price": 40.38,
-   "platform": "switch",
-   "time": "2026-12-11T10:51:05+00:00"
   }
  ],
- "updated": "2027-01-01T14:21:05+00:00",
- "pushed": "2027-01-01T14:21:05+00:00"
+ "updated": "2027-01-01T14:23:05+00:00",
+ "pushed": "2027-01-01T14:23:05+00:00"
 }
