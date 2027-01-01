@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|920317041514|0",
+   "title": "Nintendo Switch Lite 32GB Turquoise READ DESCRIPTION",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟢 BUY",
+   "cost": 29.94,
+   "value": 100,
+   "profit": 48.46,
+   "roi": 1.619,
+   "margin": 0.485,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 155,
+   "flags": [
+    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/920317041514?hash=itemd6472b9b6a:g:XrsAAeSwOz1rOBG~",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%2032GB%20Turquoise%20READ%20DESCRIPTION&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/XrsAAeSwOz1rOBG~/s-l225.jpg",
+   "listed": "2027-01-01T20:58:35.000Z",
+   "sell_costs": 21.6,
+   "market_p25": 102.88,
+   "market_n": 24,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2027-01-01T21:03:06+00:00"
+  },
+  {
    "id": "v1|820552583698|0",
    "title": "Nintendo Switch Lite 32GB, Turquoise Blue, Handheld Gaming System",
    "label": "🔥 Nintendo Switch Lite",
@@ -8380,37 +8407,8 @@
    "offer_price": null,
    "platform": "wii",
    "time": "2026-12-13T10:18:03+00:00"
-  },
-  {
-   "id": "v1|407376784784|0",
-   "title": "Power Stone 2 Sega Dreamcast Game",
-   "label": "Power Stone 2",
-   "verdict": "🟡 CONSIDER",
-   "cost": 32.76,
-   "value": 60,
-   "profit": 15.26,
-   "roi": 0.466,
-   "margin": 0.254,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 57,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 9 current UK listings start at £66"
-   ],
-   "url": "https://www.ebay.co.uk/itm/407376784784?_skw=Power+Stone+2&hash=item5ed98c6d90:g:EEYAAeSwI25rADW1",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Power%20Stone%202%20Sega%20Dreamcast%20Game&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EEYAAeSwI25rADW1/s-l225.jpg",
-   "listed": "2026-11-20T11:57:55.000Z",
-   "sell_costs": 11.98,
-   "market_p25": 66.04,
-   "market_n": 9,
-   "offer_price": 25.35,
-   "platform": "dreamcast",
-   "source": "sweep",
-   "time": "2026-12-13T10:18:03+00:00"
   }
  ],
- "updated": "2027-01-01T20:55:05+00:00",
- "pushed": "2027-01-01T20:55:05+00:00"
+ "updated": "2027-01-01T21:03:06+00:00",
+ "pushed": "2027-01-01T21:03:06+00:00"
 }
