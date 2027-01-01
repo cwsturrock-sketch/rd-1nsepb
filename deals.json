@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|128281141175|0",
+   "title": "PlayerUnknown’s Battlegrounds (PUBG) Xbox One PEGI 16 4K HDR X21-83860-01",
+   "label": "📦 21-game bundle at £0.38/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 8.07,
+   "value": 84,
+   "profit": 24.28,
+   "roi": 3.008,
+   "margin": 0.289,
+   "condition": "Very Good",
+   "seller_pct": 100.0,
+   "seller_score": 50,
+   "flags": [
+    "⚠️ Bundle value is a guess (21 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/128281141175?hash=item1dde26dfb7:g:WJEAAeSwg2BrN9rs",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=PlayerUnknown%20s%20Battlegrounds%20%20PUBG%20%20Xbox%20One%20PEGI%2016%204K%20HDR%20X21%2083860%2001&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/WJEAAeSwg2BrN9rs/s-l225.jpg",
+   "listed": "2027-01-01T16:57:49.000Z",
+   "sell_costs": 51.65,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 5.54,
+   "platform": "ds",
+   "time": "2027-01-01T17:03:05+00:00"
+  },
+  {
    "id": "v1|366917033095|0",
    "title": "PS4 CUH-1116A Console",
    "label": "🔥 PS4 console",
@@ -8384,35 +8411,8 @@
    "offer_price": null,
    "platform": "ps5",
    "time": "2026-12-12T21:43:07+00:00"
-  },
-  {
-   "id": "v1|377727723839|0",
-   "title": "Nintendo Switch Lite Yellow Handheld Console 32GB 720p Wi‑Fi USB-C 3.5mm",
-   "label": "🔥 Nintendo Switch Lite",
-   "verdict": "🟢 BUY",
-   "cost": 29.64,
-   "value": 93.38,
-   "profit": 42.99,
-   "roi": 1.45,
-   "margin": 0.46,
-   "condition": "For parts or not working",
-   "seller_pct": 99.7,
-   "seller_score": 388,
-   "flags": [
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £93"
-   ],
-   "url": "https://www.ebay.co.uk/itm/377727723839?hash=item57f253a93f:g:ka4AAeSwPQZrHb2l",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Yellow%20Handheld%20Console%2032GB%20720p%20Wi%20Fi%20USB%20C%203%205mm&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ka4AAeSwPQZrHb2l/s-l225.jpg",
-   "listed": "2026-12-12T21:36:02.000Z",
-   "sell_costs": 20.75,
-   "market_p25": 93.38,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "switch",
-   "time": "2026-12-12T21:41:06+00:00"
   }
  ],
- "updated": "2027-01-01T17:01:05+00:00",
- "pushed": "2027-01-01T17:01:05+00:00"
+ "updated": "2027-01-01T17:03:05+00:00",
+ "pushed": "2027-01-01T17:03:05+00:00"
 }
