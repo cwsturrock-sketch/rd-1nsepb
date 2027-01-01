@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407470921261|0",
+   "title": "Nintendo Switch Lite Yellow Handheld System 32GB Wi‑Fi USB‑C 720p",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 55.64,
+   "value": 100,
+   "profit": 22.76,
+   "roi": 0.409,
+   "margin": 0.228,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 5,
+   "flags": [
+    "⚠️ Seller trust low (100.0% · 5 reviews)",
+    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407470921261?hash=item5edf28d62d:g:D0MAAeSwUK5rN~EU",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%20Yellow%20Handheld%20System%2032GB%20Wi%20Fi%20USB%20C%20720p&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/D0MAAeSwUK5rN~EU/s-l225.jpg",
+   "listed": "2027-01-01T18:34:18.000Z",
+   "sell_costs": 21.6,
+   "market_p25": 102.88,
+   "market_n": 24,
+   "offer_price": 44.8,
+   "platform": "switch",
+   "time": "2027-01-01T18:39:06+00:00"
+  },
+  {
    "id": "v1|128281141175|0",
    "title": "PlayerUnknown’s Battlegrounds (PUBG) Xbox One PEGI 16 4K HDR X21-83860-01",
    "label": "📦 21-game bundle at £0.38/game",
@@ -8382,37 +8410,8 @@
    "platform": "vita",
    "source": "sweep",
    "time": "2026-12-13T10:18:03+00:00"
-  },
-  {
-   "id": "v1|237244835482|0",
-   "title": "Tactics Ogre Reborn PlayStation PS5",
-   "label": "🔥 Tactics Ogre",
-   "verdict": "🟡 CONSIDER",
-   "cost": 14.7,
-   "value": 30,
-   "profit": 7.16,
-   "roi": 0.487,
-   "margin": 0.239,
-   "condition": "Very Good",
-   "seller_pct": 100.0,
-   "seller_score": 1297,
-   "flags": [
-    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 20 current UK listings start at £40"
-   ],
-   "url": "https://www.ebay.co.uk/itm/237244835482?hash=item373ce4e69a:g:ZZ8AAOSw0ydjnGcr",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Tactics%20Ogre%20Reborn%20PlayStation%20PS5&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/ZZ8AAOSw0ydjnGcr/s-l225.jpg",
-   "listed": "2026-12-12T21:38:00.000Z",
-   "sell_costs": 8.14,
-   "market_p25": 40.470000000000006,
-   "market_n": 20,
-   "offer_price": null,
-   "platform": "ps5",
-   "time": "2026-12-12T21:43:07+00:00"
   }
  ],
- "updated": "2027-01-01T18:31:05+00:00",
- "pushed": "2027-01-01T18:31:05+00:00"
+ "updated": "2027-01-01T18:39:06+00:00",
+ "pushed": "2027-01-01T18:39:06+00:00"
 }
