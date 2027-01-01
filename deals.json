@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801106528851|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  CITY CARNAGE 3D",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106528851?hash=itemba85ab8a53:g:Y4AAAeSwmrhrN7S6",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%20%20CITY%20CARNAGE%203D&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Y4AAAeSwmrhrN7S6/s-l225.jpg",
+   "listed": "2027-01-01T14:14:38.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:19:05+00:00"
+  },
+  {
    "id": "v1|801106522398|0",
    "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x -  VOXELIKE",
    "label": "📦 32-game bundle at £0.56/game",
@@ -8405,36 +8432,8 @@
    "offer_price": 44.8,
    "platform": "switch",
    "time": "2026-12-11T10:15:06+00:00"
-  },
-  {
-   "id": "v1|801028495151|0",
-   "title": "Sony PlayStation 4 PS4 Console 500GB Black CUH-1001A HDMI USB-A",
-   "label": "🔥 PS4 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 52.71,
-   "value": 109.99,
-   "profit": 34.4,
-   "roi": 0.653,
-   "margin": 0.313,
-   "condition": "Used",
-   "seller_pct": 0.0,
-   "seller_score": 0,
-   "flags": [
-    "⚠️ Seller trust low (0.0% · 0 reviews)",
-    "ℹ️ Market check: cheapest quarter of 13 current UK listings start at £110"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801028495151?hash=itemba8104d72f:g:D-AAAeSwMBFrGx3S",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%204%20PS4%20Console%20500GB%20Black%20CUH%201001A%20HDMI%20USB%20A&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/D-AAAeSwMBFrGx3S/s-l225.jpg",
-   "listed": "2026-12-10T21:47:53.000Z",
-   "sell_costs": 22.88,
-   "market_p25": 109.99,
-   "market_n": 13,
-   "offer_price": 40.38,
-   "platform": "ps4",
-   "time": "2026-12-10T21:53:06+00:00"
   }
  ],
- "updated": "2027-01-01T14:15:05+00:00",
- "pushed": "2027-01-01T14:15:05+00:00"
+ "updated": "2027-01-01T14:19:05+00:00",
+ "pushed": "2027-01-01T14:19:05+00:00"
 }
