@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|327536638453|0",
+   "title": "Sony PlayStation 1 PS1 Home Console Grey with AV Multi Out Connectivity",
+   "label": "🔥 PS1 console",
+   "verdict": "🟡 CONSIDER",
+   "cost": 13.11,
+   "value": 40,
+   "profit": 12.97,
+   "roi": 0.989,
+   "margin": 0.324,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 121,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £54"
+   ],
+   "url": "https://www.ebay.co.uk/itm/327536638453?hash=item4c42b479f5:g:meYAAeSwX81rN3NT",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%201%20PS1%20Home%20Console%20Grey%20with%20AV%20Multi%20Out%20Connectivity&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/meYAAeSwX81rN3NT/s-l225.jpg",
+   "listed": "2027-01-01T09:42:23.000Z",
+   "sell_costs": 13.92,
+   "market_p25": 53.64,
+   "market_n": 12,
+   "offer_price": 8.27,
+   "platform": "ps1",
+   "time": "2027-01-01T10:03:36+00:00"
+  },
+  {
    "id": "v1|336972495916|0",
    "title": "Red Hot Hits 30 (Commodore 64) 30 Games On 4 Cassettes - Tested & Working",
    "label": "📦 30-game bundle at £0.40/game",
@@ -8421,39 +8449,8 @@
    "offer_price": 44.8,
    "platform": "ps4",
    "time": "2026-12-10T17:11:06+00:00"
-  },
-  {
-   "id": "v1|860137947074|0",
-   "title": "Legend of Zelda: The Minish Cap (Game Boy Advance, 2005) GBA",
-   "label": "Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 11.99,
-   "value": 30.65,
-   "profit": 10.44,
-   "roi": 0.87,
-   "margin": 0.341,
-   "condition": "New",
-   "seller_pct": 96.7,
-   "seller_score": 739,
-   "flags": [
-    "⚠️ Seller trust low (96.7% · 739 reviews)",
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £31"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860137947074?_skw=Zelda+Minish+Cap&hash=itemc844377fc2:g:kvsAAeSwpQ1q9e42",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Legend%20of%20Zelda%20%20The%20Minish%20Cap%20%20Game%20Boy%20Advance%20%202005%20%20GBA&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/kvsAAeSwpQ1q9e42/s-l225.jpg",
-   "listed": "2026-11-12T16:50:36.000Z",
-   "sell_costs": 8.22,
-   "market_p25": 30.65,
-   "market_n": 23,
-   "offer_price": null,
-   "platform": "gameboy",
-   "source": "sweep",
-   "time": "2026-12-10T17:07:53+00:00"
   }
  ],
- "updated": "2026-12-31T23:05:05+00:00",
- "pushed": "2026-12-31T23:05:05+00:00"
+ "updated": "2027-01-01T10:03:36+00:00",
+ "pushed": "2027-01-01T10:03:36+00:00"
 }
