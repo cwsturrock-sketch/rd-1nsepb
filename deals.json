@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|407470114811|0",
+   "title": "Nintendo Switch 32GB Handheld Console Tablet Only Black USB-C",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 50.88,
+   "value": 115.2,
+   "profit": 40.77,
+   "roi": 0.801,
+   "margin": 0.354,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 27,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 23 current UK listings start at £115"
+   ],
+   "url": "https://www.ebay.co.uk/itm/407470114811?hash=item5edf1c87fb:g:Y1wAAeSwC1BrN5Wg",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%2032GB%20Handheld%20Console%20Tablet%20Only%20Black%20USB%20C&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/Y1wAAeSwC1BrN5Wg/s-l225.jpg",
+   "listed": "2027-01-01T12:02:15.000Z",
+   "sell_costs": 23.55,
+   "market_p25": 115.2,
+   "market_n": 23,
+   "offer_price": 40.38,
+   "platform": "switch",
+   "time": "2027-01-01T12:07:05+00:00"
+  },
+  {
    "id": "v1|940209810666|0",
    "title": "Guardian Heroes PAL Game Boxed For Sega Saturn",
    "label": "🔥 Guardian Heroes",
@@ -8416,39 +8444,8 @@
    "offer_price": 124.36,
    "platform": "ps5",
    "time": "2026-12-10T18:25:07+00:00"
-  },
-  {
-   "id": "v1|800896986958|0",
-   "title": "Nintendo Gameboy Game Boy Game Pokemon Red",
-   "label": "🔥 Pokemon Red / Blue / Yellow",
-   "verdict": "🟡 CONSIDER",
-   "cost": 9.99,
-   "value": 40,
-   "profit": 20.59,
-   "roi": 2.061,
-   "margin": 0.515,
-   "condition": "Acceptable",
-   "seller_pct": 99.7,
-   "seller_score": 47221,
-   "flags": [
-    "⚠️ High fake risk: handheld Pokémon/Zelda/Metroid carts are widely reproduced. Check the label print, the code stamped on the back and a photo of the circuit board",
-    "⚠️ Price is far below market: treat as a likely reproduction unless photos prove otherwise",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 5 current UK listings start at £48"
-   ],
-   "url": "https://www.ebay.co.uk/itm/800896986958?hash=itemba792e2f4e:g:Q~wAAeSwSulq8fDh",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Gameboy%20Game%20Boy%20Game%20Pokemon%20Red&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/Q~wAAeSwSulq8fDh/s-l225.jpg",
-   "listed": "2026-12-10T18:14:00.000Z",
-   "sell_costs": 9.42,
-   "market_p25": 47.94,
-   "market_n": 5,
-   "offer_price": null,
-   "platform": "gameboy",
-   "time": "2026-12-10T18:15:07+00:00"
   }
  ],
- "updated": "2027-01-01T12:03:04+00:00",
- "pushed": "2027-01-01T12:03:04+00:00"
+ "updated": "2027-01-01T12:07:05+00:00",
+ "pushed": "2027-01-01T12:07:05+00:00"
 }
