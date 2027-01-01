@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|820552583698|0",
+   "title": "Nintendo Switch Lite 32GB, Turquoise Blue, Handheld Gaming System",
+   "label": "🔥 Nintendo Switch Lite",
+   "verdict": "🟡 CONSIDER",
+   "cost": 46.29,
+   "value": 100,
+   "profit": 32.11,
+   "roi": 0.694,
+   "margin": 0.321,
+   "condition": "For parts or not working",
+   "seller_pct": 100.0,
+   "seller_score": 232,
+   "flags": [
+    "⚠️ Only one photo, which may be a stock image: ask the seller for photos of the actual item",
+    "ℹ️ Market check: cheapest quarter of 24 current UK listings start at £103"
+   ],
+   "url": "https://www.ebay.co.uk/itm/820552583698?hash=itembf0cbeca12:g:YXEAAeSwMDNrN~Je",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20Switch%20Lite%2032GB%20%20Turquoise%20Blue%20%20Handheld%20Gaming%20System&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/YXEAAeSwMDNrN~Je/s-l225.jpg",
+   "listed": "2027-01-01T18:56:13.000Z",
+   "sell_costs": 21.6,
+   "market_p25": 102.88,
+   "market_n": 24,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2027-01-01T19:01:05+00:00"
+  },
+  {
    "id": "v1|407470921261|0",
    "title": "Nintendo Switch Lite Yellow Handheld System 32GB Wi‑Fi USB‑C 720p",
    "label": "🔥 Nintendo Switch Lite",
@@ -8381,37 +8409,8 @@
    "platform": "dreamcast",
    "source": "sweep",
    "time": "2026-12-13T10:18:03+00:00"
-  },
-  {
-   "id": "v1|860207025612|0",
-   "title": "Sony PlayStation Vita PS Vita PCH-1103 Handheld Console Black Headphone Jack",
-   "label": "PS Vita console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 55.64,
-   "value": 103.47999999999999,
-   "profit": 25.79,
-   "roi": 0.464,
-   "margin": 0.249,
-   "condition": "For parts or not working",
-   "seller_pct": 99.9,
-   "seller_score": 1455,
-   "flags": [
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 12 current UK listings start at £103"
-   ],
-   "url": "https://www.ebay.co.uk/itm/860207025612?_skw=PS+Vita+console&hash=itemc848558dcc:g:zJAAAeSwcKdrDYlZ",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%20Vita%20PS%20Vita%20PCH%201103%20Handheld%20Console%20Black%20Headphone%20Jack&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/zJAAAeSwcKdrDYlZ/s-l225.jpg",
-   "listed": "2026-12-05T19:12:38.000Z",
-   "sell_costs": 22.05,
-   "market_p25": 103.47999999999999,
-   "market_n": 12,
-   "offer_price": 44.8,
-   "platform": "vita",
-   "source": "sweep",
-   "time": "2026-12-13T10:18:03+00:00"
   }
  ],
- "updated": "2027-01-01T18:51:04+00:00",
- "pushed": "2027-01-01T18:51:04+00:00"
+ "updated": "2027-01-01T19:01:05+00:00",
+ "pushed": "2027-01-01T19:01:05+00:00"
 }
