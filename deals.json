@@ -1,6 +1,33 @@
 {
  "deals": [
   {
+   "id": "v1|801106494006|0",
+   "title": "OFFERS / COMBINE - SEGA MEGA DRIVE 32x - 32X STRIKERS",
+   "label": "📦 32-game bundle at £0.56/game",
+   "verdict": "🟡 CONSIDER",
+   "cost": 17.79,
+   "value": 192,
+   "profit": 103.23,
+   "roi": 5.803,
+   "margin": 0.538,
+   "condition": "Good",
+   "seller_pct": 99.2,
+   "seller_score": 1870,
+   "flags": [
+    "⚠️ Bundle value is a guess (32 games from the title × an average price): check the photos for what's actually in it"
+   ],
+   "url": "https://www.ebay.co.uk/itm/801106494006?hash=itemba85ab0236:g:BP8AAeSwHj5rN7GS",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=OFFERS%20%20%20COMBINE%20%20%20SEGA%20MEGA%20DRIVE%2032x%20%20%2032X%20STRIKERS&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/BP8AAeSwHj5rN7GS/s-l225.jpg",
+   "listed": "2027-01-01T14:01:24.000Z",
+   "sell_costs": 70.98,
+   "market_p25": null,
+   "market_n": null,
+   "offer_price": 13.72,
+   "platform": "megadrive",
+   "time": "2027-01-01T14:07:05+00:00"
+  },
+  {
    "id": "v1|407470114811|0",
    "title": "Nintendo Switch 32GB Handheld Console Tablet Only Black USB-C",
    "label": "🔥 Nintendo Switch console",
@@ -8415,37 +8442,8 @@
    "offer_price": 124.36,
    "platform": "ps5",
    "time": "2026-12-10T18:43:06+00:00"
-  },
-  {
-   "id": "v1|801027982567|0",
-   "title": "Sony PlayStation 5 PS5 Console 825GB 4K Wi‑Fi White/Black CFI-110A",
-   "label": "🔥 PS5 console",
-   "verdict": "🟡 CONSIDER",
-   "cost": 153.06,
-   "value": 300,
-   "profit": 99.74,
-   "roi": 0.652,
-   "margin": 0.332,
-   "condition": "Opened – never used",
-   "seller_pct": 100.0,
-   "seller_score": 16,
-   "flags": [
-    "⚠️ Seller trust low (100.0% · 16 reviews)",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 31 current UK listings start at £600"
-   ],
-   "url": "https://www.ebay.co.uk/itm/801027982567?hash=itemba80fd04e7:g:EjIAAeSwwcdrGuzB",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony%20PlayStation%205%20PS5%20Console%20825GB%204K%20Wi%20Fi%20White%20Black%20CFI%20110A&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/EjIAAeSwwcdrGuzB/s-l225.jpg",
-   "listed": "2026-12-10T18:19:53.000Z",
-   "sell_costs": 47.2,
-   "market_p25": 599.86,
-   "market_n": 31,
-   "offer_price": 124.36,
-   "platform": "ps5",
-   "time": "2026-12-10T18:25:07+00:00"
   }
  ],
- "updated": "2027-01-01T14:01:05+00:00",
- "pushed": "2027-01-01T14:01:05+00:00"
+ "updated": "2027-01-01T14:07:05+00:00",
+ "pushed": "2027-01-01T14:07:05+00:00"
 }
