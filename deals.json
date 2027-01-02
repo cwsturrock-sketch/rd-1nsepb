@@ -1,6 +1,34 @@
 {
  "deals": [
   {
+   "id": "v1|960378495952|0",
+   "title": "Nintendo SwitchHandheld Console 32GB Tablet Only - Fully Tested ✅",
+   "label": "🔥 Nintendo Switch console",
+   "verdict": "🟢 BUY",
+   "cost": 44.0,
+   "value": 129.95,
+   "profit": 60.52,
+   "roi": 1.375,
+   "margin": 0.466,
+   "condition": "Used",
+   "seller_pct": 100.0,
+   "seller_score": 302,
+   "flags": [
+    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
+    "ℹ️ Market check: cheapest quarter of 21 current UK listings start at £130"
+   ],
+   "url": "https://www.ebay.co.uk/itm/960378495952?hash=itemdf9b04e3d0:g:gC0AAeSwoB5rONrM",
+   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo%20SwitchHandheld%20Console%2032GB%20Tablet%20Only%20%20%20Fully%20Tested%20%20&LH_Sold=1&LH_Complete=1",
+   "image": "https://i.ebayimg.com/images/g/gC0AAeSwoB5rONrM/s-l225.jpg",
+   "listed": "2027-01-02T11:12:27.000Z",
+   "sell_costs": 25.43,
+   "market_p25": 129.95,
+   "market_n": 21,
+   "offer_price": null,
+   "platform": "switch",
+   "time": "2027-01-02T11:17:05+00:00"
+  },
+  {
    "id": "v1|138047027510|0",
    "title": "Nintendo Switch Tablet Only HAC-001(-01) Black 32GB Handheld Console 2021.",
    "label": "🔥 Nintendo Switch console",
@@ -8377,38 +8405,8 @@
    "offer_price": null,
    "platform": "default",
    "time": "2026-12-13T10:23:05+00:00"
-  },
-  {
-   "id": "v1|168924513763|0",
-   "title": "The Legend of Zelda: The Minish Cap Nintendo",
-   "label": "🔥 Zelda Minish Cap",
-   "verdict": "🟡 CONSIDER",
-   "cost": 12.5,
-   "value": 30.95,
-   "profit": 10.19,
-   "roi": 0.815,
-   "margin": 0.329,
-   "condition": "New",
-   "seller_pct": 92.2,
-   "seller_score": 111,
-   "flags": [
-    "⚠️ Seller trust low (92.2% · 111 reviews)",
-    "⚠️ Too few photos to check the cartridge: ask for the label, the back code and the circuit board",
-    "ℹ️ Region not stated: confirm it's a PAL/UK copy before buying",
-    "ℹ️ Market check: cheapest quarter of 22 current UK listings start at £31"
-   ],
-   "url": "https://www.ebay.co.uk/itm/168924513763?hash=item2754af85e3:g:wYgAAeSwcHlrHm-L",
-   "sold_url": "https://www.ebay.co.uk/sch/i.html?_nkw=The%20Legend%20of%20Zelda%20%20The%20Minish%20Cap%20Nintendo&LH_Sold=1&LH_Complete=1",
-   "image": "https://i.ebayimg.com/images/g/wYgAAeSwcHlrHm-L/s-l225.jpg",
-   "listed": "2026-12-13T10:13:50.000Z",
-   "sell_costs": 8.26,
-   "market_p25": 30.95,
-   "market_n": 22,
-   "offer_price": null,
-   "platform": "default",
-   "time": "2026-12-13T10:19:07+00:00"
   }
  ],
- "updated": "2027-01-02T11:07:04+00:00",
- "pushed": "2027-01-02T11:07:04+00:00"
+ "updated": "2027-01-02T11:17:05+00:00",
+ "pushed": "2027-01-02T11:17:05+00:00"
 }
